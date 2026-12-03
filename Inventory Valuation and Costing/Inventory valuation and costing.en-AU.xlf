@@ -2983,11 +2983,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS Production BOM History - Field Cost Management Type - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 487856676 - Field 3887707300 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
-          <source> ,Variant,Lot,Serial</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Production BOM History - Field Cost Management Type - Property OptionCaption</note>
-        </trans-unit>
         <trans-unit id="Table 487856676 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Description</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -4403,6 +4398,31 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Prod. Order Line Buffer - Field Variant Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 4183087910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product Family</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Product Family - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4183087910 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Product Family - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4183087910 - Field 3887707300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Management Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Product Family - Field Cost Management Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4183087910 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Product Family - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4183087910 - Field 1588827764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fiscal cost in Inventory Valuation Report</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS053 Product Family - Field EOS Fiscal Cost - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Codeunit 409564612 - NamedType 1790541129" size-unit="char" translate="yes" xml:space="preserve">
           <source>Max. levels in BOM structure on %1 is too high.\Item No. %2 - BOM Header No. - %3 - Level %4.</source>
           <note from="Developer" annotates="general" priority="2">%1 = 50 max level ; %2 = Top Level Item No. ; %3 = Production BOM No. ; %4 = Current Level</note>
@@ -4498,10 +4518,10 @@
           <note from="Developer" annotates="general" priority="2">%1 = Item No.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS History Calc. Cost Mgt. - Method GetItemSNLotCost - NamedType UnexpectedFunctionErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 3300413541 - Method 3672941353 - NamedType 2014937791" size-unit="char" translate="yes" xml:space="preserve">
+        <trans-unit id="Codeunit 3300413541 - Method 3649806534 - NamedType 2014937791" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item %1 unexpected %2</source>
           <note from="Developer" annotates="general" priority="2">%1 = Item  No. ; %2 = Cost Management Type of Product Family</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS History Calc. Cost Mgt. - Method GetSpecificUnitCostRec - NamedType ItemUnexpectedErr</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS History Calc. Cost Mgt. - Method GetSpecificUnitCostDetail - NamedType ItemUnexpectedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3300413541 - Method 1458666656 - NamedType 903669068" size-unit="char" translate="yes" xml:space="preserve">
           <source>Unexpected %1 type</source>
@@ -9868,6 +9888,31 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS Work Center Prices - Control Work Center No. - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 4183087910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product Family (IVC)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS053 Product Family - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4183087910 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the product family.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS053 Product Family - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4183087910 - Control 3887707300 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which detail level is used to evaluate this item.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS053 Product Family - Control Cost Management Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4183087910 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies a description of the product family.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS053 Product Family - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4183087910 - Control 1588827764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Fiscal cost in Inventory Valuation Report field.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS053 Product Family - Control EOS Fiscal Cost - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Report 543964970 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Archive Item Cost Period Data</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -12543,286 +12588,6 @@
           <note from="Developer" annotates="general" priority="2">%1 = Item No.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 Find Wrong Data - NamedType Text004Lbl</note>
         </trans-unit>
-        <trans-unit id="Report 3278237753 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>LifoFifo Cost Detail (IVC)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 1415054886" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention. Average Cost Material Amount calculated value\</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType CostMaterialAmtLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 497016199" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention. Average Cost Purchase Amount calculated value\</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType CostPurchAmtLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 3482827127" size-unit="char" translate="yes" xml:space="preserve">
-          <source>not inv.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType NotInventoryLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 2294802464" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention. Processed Quantity calculated value\</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType ProcessedQtyLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 2345678846" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention. Purchased Quantity calculated value\</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType PurchQtyLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 1553096716" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Attention. Actual Routing Amount calculated value\</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType RountingAmtLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 1753513791" size-unit="char" translate="yes" xml:space="preserve">
-          <source>has a variance of </source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType Text002Lbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 3779895200" size-unit="char" translate="yes" xml:space="preserve">
-          <source> from the table value.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType Text003Lbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - NamedType 2410138484" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Totals</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - NamedType TotalLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2995042336" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Actual Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Actual_QuantityCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2163987422" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 846126275" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Average Cost</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Average_CostCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2316935576" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Capacity Entries Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Capacity_Entries_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 489039429" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Consumptions Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Consumptions_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3665184208" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Cost Source</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel CostSourceLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 219403692" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Document No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Document_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 5963122" size-unit="char" translate="yes" xml:space="preserve">
-          <source>End Period Inventory</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel End_Period_InventoryCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2915107231" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Entry Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Entry_TypeCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2619593842" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Global Dimension 1 Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Global_Dimension_1_CodeCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1898077902" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Invoiced Qty (Base)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Invoiced_Qty__Base_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1316107868" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Base U.M.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Item_Cost_History_NP__U_M_Base</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 239858598" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Item No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Item_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3521365828" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Ledger Entries Detail - Item Cost</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Ledger_Entries_DetailCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 793536291" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Location Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Location_CodeCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1743008244" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Lot No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Lot_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 581330056" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Material No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Material_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 4225930022" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Material Cost Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Mat__Average_Cost_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1970806151" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Nr_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2067593809" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Overhead Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel OvhdAmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 685375560" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Page</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel PageNoCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1062466071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Posting Date</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Posting_DateCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2593070086" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Prev. Year Weighed Average Cost</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Prev__Year_Weighed_Average_CostCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2862134132" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Processed Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Processed_QuantityCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3557152938" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Production Order Comp. Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Production_Order_Comp__AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 167324888" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Production Order Routing Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Production_Order_Routing_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3579684748" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Prod. Order No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Prod__Order_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1605423711" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Purchased Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Purchased_QuantityCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1728132130" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Purchase Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Purchase_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3446150394" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Purchase Cost Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Purchase_Average_Cost_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 54430663" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel QuantityCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3485063497" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Quantity (Base)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Quantity__Base_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3836909150" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Resource Entries Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Resource_Entries_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3599549071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Resource No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Resource_No_Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 678162563" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Routing Cost Amount</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Routing_Average_Cost_AmountCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1924075859" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Start Period Inventory</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Start_Period_InventoryCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2785976244" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Theoretical Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Theoretical_QuantityCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 2327433114" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel TypeCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 3675848865" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Unit Cost</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel UnitCostLbl</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1285865656" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Variant Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel VariantCodeCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - ReportLabel 1652225805" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Weighed Average Cost</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - ReportLabel Weighed_Average_CostCaption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Options</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - Control Options - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - Control 1557968223 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies if to show processed quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - Control CtrlProdQtyPrint - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Report 3278237753 - Control 1557968223 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Processed Quantity</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report EOS053 LifoFifo Cost Detail - Control CtrlProdQtyPrint - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1059036797 - Control 3571530251 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
-          <source>Specifies the product family that the item belongs to. Product family are used in costing module.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS 18123470 - Control EOS Product Family Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1059036797 - Control 616957740 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
-          <source>Specifies if skip the calculation of item value in the costing module. The cost amount assigned to this item will be the standard cost.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS 18123470 - Control EOS Skip Cost Calc. - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="PageExtension 4286071350 - Action 2456483222 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 955025918">
           <source>View or set up different cost nature of the machine center.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -12862,6 +12627,16 @@
           <source>Specifies the total overhead rate of this work center. This field show the total amount of all cost present in table Production Area Cost Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS Machine Center List EXT - Control EOS Overhead Rate Sum - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2420742467 - Control 3571530251 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Specifies the product family that the item belongs to. Product family are used in costing module.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt18123470 - Control EOS Product Family Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2420742467 - Control 616957740 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Specifies if skip the calculation of item value in the costing module. The cost amount assigned to this item will be the standard cost.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt18123470 - Control EOS Skip Cost Calc. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 2042654482 - Action 2456483222 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2250812146">
           <source>View or set up different cost nature of the work center.</source>
