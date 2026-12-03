@@ -283,6 +283,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method InvoicePostingManagement - NamedType InvoiceRequestQst</note>
         </trans-unit>
+        <trans-unit id="Codeunit 932956645 - Method 49017862 - NamedType 190478488" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to issue a credit memo?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method InvoicePostingManagement - NamedType CrMemoRequestQst</note>
+        </trans-unit>
         <trans-unit id="Codeunit 932956645 - Method 2396271416 - NamedType 1427557634" size-unit="char" translate="yes" xml:space="preserve">
           <source>Do you want to issue a credit memo?</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -292,6 +297,11 @@
           <source>Print fiscal receipt?</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method OnBeforePrintInvoicePOSSlip - NamedType PrintFiscalReceiptQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 932956645 - Method 4080305446 - NamedType 2751084725" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The payment method for this sale posts to customer account. Do you want to print the fiscal receipt?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method OnBeforePrintInvoicePOSSlip - NamedType PrintFiscalReceiptPostToAccountQst</note>
         </trans-unit>
         <trans-unit id="Codeunit 932956645 - Method 1990937279 - NamedType 732564115" size-unit="char" translate="yes" xml:space="preserve">
           <source>Print ZReport?</source>
@@ -307,6 +317,21 @@
           <source>The barcode is too long. Max lenght is %1 chars.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method SearchDocumentUsingBarcode - NamedType BarcodeTooLong</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 932956645 - Method 2774579218 - NamedType 2894182484" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Fiscal Code must be 16 characters long.</source>
+          <note from="Developer" annotates="general" priority="2">ITA = Il Codice Fiscale deve essere lungo 16 caratteri.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method ValidateCodiceFiscale - NamedType InvalidLengthErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 932956645 - Method 2774579218 - NamedType 3197242723" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Fiscal Code contains invalid characters.</source>
+          <note from="Developer" annotates="general" priority="2">ITA = Il Codice Fiscale contiene caratteri non validi.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method ValidateCodiceFiscale - NamedType InvalidStructureErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 932956645 - Method 2774579218 - NamedType 1021993381" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid Fiscal Code. Wrong control character. Expected: %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Expected control character, ITA = Codice Fiscale non valido. Carattere di controllo errato. Atteso: %1</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS081 Italian Loc. Mgmt - Method ValidateCodiceFiscale - NamedType InvalidControlCharErr</note>
         </trans-unit>
         <trans-unit id="Page 3258597213 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fiscal Printer Setup</source>
@@ -324,7 +349,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS081 Fiscal Printer Setups - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1272450242 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Fiscal Printer Receipts</source>
+          <source>Fiscal Printer Receipts (LSI)</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS081 Fiscal Receipt - Property Caption</note>
         </trans-unit>
@@ -369,7 +394,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS081 Input Page - Control General - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3805811629 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>ZReport Receipts</source>
+          <source>ZReport Receipts (LSI)</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS081 ZReport Receipts - Property Caption</note>
         </trans-unit>
@@ -533,10 +558,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624159 - Action EOSAddVATRegistrationNo - Property Caption</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1898878435 - Control 3282894084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 208022942">
+        <trans-unit id="PageExtension 1898878435 - Control 478554387 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 208022942">
           <source>Receipt Barcode</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624159 - Control ReceiptBarcode - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624159 - Control EOSReceiptBarcode - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 3619712965 - Control 3654080156 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1571624823">
           <source>Additional Setup</source>
@@ -557,6 +582,41 @@
           <source>Register POS Actions</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Action EOSCustomPOSActions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Action 1426935126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Fiscal Printer Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Action EOSFiscalPrinterSetup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 2900300684 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Italian Localization</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOSItalianLocGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 3601345030 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Post To Account Fiscal Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOS Post To Acc. Fiscal Descr. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 2074060496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Post To Account Fiscal ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOS Post To Account Fiscal ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 1850629645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Retail Operation Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOS Retail Operation Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 3429585235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Force Workdate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOSForceWorkdate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4257409582 - Control 1606832748 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 546157647">
+          <source>Validate Fiscal Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70624161 - Control EOSValidateFiscalCode - Property Caption</note>
         </trans-unit>
         <trans-unit id="PageExtension 2344319731 - Action 3720208330 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3519893987">
           <source>Fiscal Printer Setup</source>
@@ -767,6 +827,31 @@
           <source>Search Receipt from POS</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624158 - Field EOS Search Receipt from POS - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 363186568 - Field 2623487643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 546157647">
+          <source>Force Workdate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624159 - Field EOS Force Workdate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 363186568 - Field 3601345030 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 546157647">
+          <source>Fiscal Description</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624159 - Field EOS Post To Acc. Fiscal Descr. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 363186568 - Field 2074060496 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 546157647">
+          <source>Fiscal ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624159 - Field EOS Post To Account Fiscal ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 363186568 - Field 1850629645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 546157647">
+          <source>Retail Operation Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624159 - Field EOS Retail Operation Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 363186568 - Field 220092380 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 546157647">
+          <source>Validate Fiscal Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70624159 - Field EOS Validate Fiscal Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2587537640 - EnumValue 492662474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CODE128</source>
