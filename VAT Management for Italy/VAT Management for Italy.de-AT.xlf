@@ -3,6 +3,26 @@
   <file datatype="xml" source-language="en-US" target-language="de-AT" original="">
     <body>
       <group id="body">
+        <trans-unit id="Codeunit 2631654537 - NamedType 1889479259" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Field %1 for Vendor %2 exceeded the maximum length of %3 characters.</source>
+          <target>Das Feld %1 des Kreditors %2 überschreitet die maximale Länge von %3 Zeichen.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 705706385 - Method 1933743917 - NamedType 104601688" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The message '%1' does not contain the string '%2'.</source>
+          <target>Die Meldung '%1' enthält die Zeichenfolge '%2' nicht.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 705706385 - Method 3296097769 - NamedType 2299868608" translate="yes" size-unit="char" xml:space="preserve">
+          <source>VAT Exemption Count must be %1</source>
+          <target>Die Anzahl der MwSt.-Befreiungen muss %1 betragen</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 705706385 - Method 4061286768 - NamedType 926127583" translate="yes" size-unit="char" xml:space="preserve">
+          <source>No VAT Entry found.</source>
+          <target>Kein MwSt.-Posten gefunden.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 3584813484 - NamedType 3658603865" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Plafond amount must have increased by %1</source>
+          <target>Der Plafondbetrag muss sich um %1 erhöht haben</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption</source>
           <target>MwSt.-Befreiung</target>
@@ -10,6 +30,10 @@
         <trans-unit id="Table 3644807301 - Method 804474859 - NamedType 3481077568" translate="yes" size-unit="char" xml:space="preserve">
           <source>You cannot rename a '%1'</source>
           <target>Sie können '%1' nicht umbenennen.</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 592951229 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the maximum VAT exemption amount in local currency.</source>
+          <target>Gibt den Höchstbetrag der Umsatzsteuerbefreiung in Mandantenwährung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 592951229 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Amount (LCY)</source>
@@ -19,13 +43,25 @@
           <source>Amount Curr. Document (LCY)</source>
           <target>Betrag Akt. Beleg (MW)</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 3745120690 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the annual VAT statement has been submitted.</source>
+          <target>Gibt an, ob die jährliche Umsatzsteuererklärung eingereicht wurde.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 3745120690 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Annual VAT Statement Submitted</source>
           <target>MwSt.-Jahreserklärung übermittelt</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 3147527694 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether assimilated operations are covered by this declaration.</source>
+          <target>Gibt an, ob gleichgestellte Vorgänge von dieser Erklärung abgedeckt werden.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 3147527694 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Assimilated Operations</source>
           <target>Ähnliche Vorgänge</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1005905148 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies how the VAT exemption declaration defines its covered amount or period.</source>
+          <target>Gibt an, wie in der Umsatzsteuerbefreiungserklärung der abgedeckte Betrag oder Zeitraum definiert wird.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1005905148 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Declaration Type</source>
@@ -39,37 +75,73 @@
           <source>Description</source>
           <target>Beschreibung</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 486908828 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the document number assigned to this declaration.</source>
+          <target>Gibt die dieser Erklärung zugewiesene Belegnummer an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 486908828 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>Nr. MwSt.-Befreiung</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 458406397 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the ending date of the period covered by this declaration.</source>
+          <target>Gibt das Enddatum des von dieser Erklärung abgedeckten Zeitraums an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 458406397 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Ending Date</source>
           <target>Enddatum</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 390351561 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether exports are covered by this declaration.</source>
+          <target>Gibt an, ob Ausfuhren von dieser Erklärung abgedeckt werden.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 390351561 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Exports</source>
           <target>Exporte</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 2323676015 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether extraordinary operations are covered by this declaration.</source>
+          <target>Gibt an, ob außerordentliche Vorgänge von dieser Erklärung abgedeckt werden.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 2323676015 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Extra-ordinary Operations</source>
           <target>Extraordinäre Operationen</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 2041684578 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first protocol number for the integrated declaration submission.</source>
+          <target>Gibt die erste Protokollnummer für die integrierte Übermittlung der Erklärung an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 2041684578 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Integr. Sending Protocol 1</source>
           <target>Integr. Sendeprotokoll 1</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 128594727 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the second protocol number for the integrated declaration submission.</source>
+          <target>Gibt die zweite Protokollnummer für die integrierte Übermittlung der Erklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 128594727 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Integr. Sending Protocol 2</source>
           <target>Integr. Sendeprotokoll 2</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 2674874308 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether intra-community services are covered by this declaration.</source>
+          <target>Gibt an, ob innergemeinschaftliche Dienstleistungen von dieser Erklärung abgedeckt werden.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 2674874308 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Intra-Community Services</source>
           <target>Innergemeinschaftliche Leistungen</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 202173808 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption declaration is valid for the selected document.</source>
+          <target>Gibt an, ob die Umsatzsteuerbefreiungserklärung für den ausgewählten Beleg gültig ist.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 202173808 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Is Valid</source>
           <target>Gültig</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 219695063 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date this VAT exemption declaration was issued.</source>
+          <target>Gibt das Ausstellungsdatum dieser Umsatzsteuerbefreiungserklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 219695063 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Issue Date</source>
@@ -79,6 +151,10 @@
           <source>Last Export Date</source>
           <target>Letztes Export-Datum</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 4200184881 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number of the VAT exemption declaration.</source>
+          <target>Gibt die Nummer der Umsatzsteuerbefreiungserklärung an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 4200184881 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>No.</source>
           <target>Nr.</target>
@@ -86,6 +162,10 @@
         <trans-unit id="Table 3644807301 - Field 2825457368 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Old Entry No.</source>
           <target>Alte Lfd.-Nr.</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 108234354 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT plafond is calculated using a fixed or a rolling period.</source>
+          <target>Gibt an, ob der Umsatzsteuerplafond anhand eines festen oder eines gleitenden Zeitraums berechnet wird.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 108234354 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Plafond Type</source>
@@ -95,41 +175,81 @@
           <source>Fixed,Mobile</source>
           <target>Fix,Mobil</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 3691695011 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether this declaration covers purchases or importations.</source>
+          <target>Gibt an, ob diese Erklärung Einkäufe oder Einfuhren abdeckt.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 3691695011 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Purchasing/Importation</source>
           <target>Einkauf/Import</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 358029708 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date this VAT exemption declaration was received.</source>
+          <target>Gibt das Eingangsdatum dieser Umsatzsteuerbefreiungserklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 358029708 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Receipt Date</source>
           <target>Eingangsdatum</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1221660829 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the reference associated with this declaration.</source>
+          <target>Gibt das dieser Erklärung zugeordnete Referenzkennzeichen an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1221660829 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Reference</source>
           <target>Referenz</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 3926896108 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date this VAT exemption declaration was revoked, if applicable.</source>
+          <target>Gibt gegebenenfalls das Widerrufsdatum dieser Umsatzsteuerbefreiungserklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 3926896108 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Revoked Date</source>
           <target>Widerrufsdatum</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1759997893 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first protocol number for the declaration submission.</source>
+          <target>Gibt die erste Protokollnummer für die Übermittlung der Erklärung an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1759997893 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Sending Protocol 1</source>
           <target>Sendeprotokoll 1</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1122301276 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the second protocol number for the declaration submission.</source>
+          <target>Gibt die zweite Protokollnummer für die Übermittlung der Erklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1122301276 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Sending Protocol 2</source>
           <target>Sendeprotokoll 2</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1500534449 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether services to San Marino are covered by this declaration.</source>
+          <target>Gibt an, ob Dienstleistungen nach San Marino von dieser Erklärung abgedeckt werden.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1500534449 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Services to San Marino</source>
           <target>Leistungen nach San Marino</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1882905478 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the customer or vendor associated with this declaration.</source>
+          <target>Gibt den Debitor oder Kreditor an, der dieser Erklärung zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1882905478 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Source No.</source>
           <target>Herkunftsnr.</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 460889064 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the starting date of the period covered by this declaration.</source>
+          <target>Gibt das Startdatum des von dieser Erklärung abgedeckten Zeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 460889064 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Starting Date</source>
           <target>Startdatum</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 513339096 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the current status of the VAT exemption declaration.</source>
+          <target>Gibt den aktuellen Status der Umsatzsteuerbefreiungserklärung an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 513339096 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Status</source>
@@ -139,6 +259,10 @@
           <source>New,Released,Closed,Revoked</source>
           <target>Neu,Freigegeben,Geschlossen,Widerrufen</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1878130204 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption declaration applies to a customer or a vendor.</source>
+          <target>Gibt an, ob die Umsatzsteuerbefreiungserklärung für einen Debitor oder einen Kreditor gilt.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1878130204 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Type</source>
           <target>Art</target>
@@ -147,13 +271,25 @@
           <source>Customer,Vendor</source>
           <target>Debitor,Kreditor</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 3943662944 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the amount already used from this VAT exemption in local currency.</source>
+          <target>Gibt den bereits in Anspruch genommenen Betrag dieser Umsatzsteuerbefreiung in Mandantenwährung an.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 3943662944 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (LCY)</source>
           <target>Verbrauchter Betrag (MW)</target>
         </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 1534776796 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number assigned to this declaration by the VAT bureau.</source>
+          <target>Gibt die Nummer an, die dieser Erklärung vom Umsatzsteuerbüro zugewiesen wurde.</target>
+        </trans-unit>
         <trans-unit id="Table 3644807301 - Field 1534776796 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Bureau No.</source>
           <target>MwSt.-Zuständigkeitsnr.</target>
+        </trans-unit>
+        <trans-unit id="Table 3644807301 - Field 236064653 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT product posting group covered by this declaration.</source>
+          <target>Gibt die von dieser Erklärung abgedeckte Umsatzsteuerproduktsachkontogruppe an.</target>
         </trans-unit>
         <trans-unit id="Table 3644807301 - Field 236064653 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Prod. Posting Group</source>
@@ -163,29 +299,57 @@
           <source>Setup VMI</source>
           <target>Einrichtung VMI</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2038666630 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the appointment code of the tax representative.</source>
+          <target>Gibt den Ernennungscode des Steuervertreters an.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2038666630 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Appointment Code</source>
           <target>Appointment Code</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 935455650 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the vendor acting as business consultant for VAT exemption declarations.</source>
+          <target>Gibt den Kreditor an, der als Unternehmensberater für Umsatzsteuerbefreiungserklärungen tätig ist.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 935455650 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Bus. Consultant Vendor No.</source>
           <target>Berater-Kreditorennr.</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 1125337225 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date of the commitment for the tax representative appointment.</source>
+          <target>Gibt das Datum der Verpflichtung zur Ernennung des Steuervertreters an.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 1125337225 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Commitment Date</source>
           <target>Verpflichtungsdatum</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2894553745 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to skip checking the reverse charge sales number series during posting.</source>
+          <target>Gibt an, ob die Prüfung der Nummernserie für Umsatzsteuer-Verkaufsrechnungen bei der Buchung übersprungen werden soll.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2894553745 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Disable Check Reverse Charge No. Series</source>
           <target>Erwerbsbesteuerung-Nummernserienprüfung deaktivieren</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 1080201040 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether pro-rata VAT calculation is enabled.</source>
+          <target>Gibt an, ob die Pro-rata-Umsatzsteuerberechnung aktiviert ist.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 1080201040 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Enable Pro-Rata</source>
           <target>Pro-Rata aktivieren</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 19196629 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether quarterly VAT settlement interest is enabled.</source>
+          <target>Gibt an, ob Zinsen für die vierteljährliche Umsatzsteuerabrechnung aktiviert sind.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 19196629 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Enable VAT Settl. Interests</source>
           <target>MwSt.-Abrechnungszinsen aktivieren</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 1066680167 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the G/L Book progressive number is assigned per entry or per document.</source>
+          <target>Gibt an, ob die fortlaufende Nummer des Sachbuchs je Sachposten oder je Beleg vergeben wird.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 1066680167 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>G/L Book Progressive No.</source>
@@ -195,9 +359,17 @@
           <source>Per Entry,Per Document</source>
           <target>Pro Posten,Pro Beleg</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 108234354 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the type of VAT plafond calculation: fixed or rolling monthly.</source>
+          <target>Gibt die Art der Umsatzsteuerplafondberechnung an: fest oder gleitend monatlich.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 108234354 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Plafond Type</source>
           <target>Plafond-Art</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 3268709882 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the description format used for posted VAT settlement entries.</source>
+          <target>Gibt das Beschreibungsformat für gebuchte Umsatzsteuerabrechnungsposten an.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 3268709882 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Posting Description</source>
@@ -207,41 +379,81 @@
           <source>Primary Key</source>
           <target>Primärschlüssel</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2270692045 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the G/L account used to post the pro-rata VAT amount.</source>
+          <target>Gibt das Sachkonto an, auf das der Pro-rata-Umsatzsteuerbetrag gebucht wird.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2270692045 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Pro-Rata VAT Account No.</source>
           <target>Anteiliges MwSt.-Konto Nr.</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 301418081 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the percentage of input VAT that is deductible under the pro-rata calculation.</source>
+          <target>Gibt den Prozentsatz der Vorsteuer an, der gemäß der Pro-rata-Berechnung abzugsfähig ist.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 301418081 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Pro-Rata VAT Perc.</source>
           <target>Anteilige MwSt.</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 1640159196 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number series used to assign purchase VAT exemption protocol numbers.</source>
+          <target>Gibt die Nummernserie an, die zum Zuweisen von Protokollnummern für Einkaufsumsatzsteuerbefreiungen verwendet wird.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 1640159196 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Purch. Protocol Nos.</source>
           <target>Protokollnummern (Einkauf)</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2669345966 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number series used to assign sales VAT exemption protocol numbers.</source>
+          <target>Gibt die Nummernserie an, die zum Zuweisen von Protokollnummern für Verkaufsumsatzsteuerbefreiungen verwendet wird.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2669345966 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Sales Protocol Nos.</source>
           <target>Protokollnummern (Verkauf)</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2989078580 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first authorized signature for VAT exemption declarations.</source>
+          <target>Gibt die erste autorisierte Unterschrift für Umsatzsteuerbefreiungserklärungen an.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2989078580 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Signature 1 Code</source>
           <target>Unterschriftscode 1</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 262494645 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the second authorized signature for VAT exemption declarations.</source>
+          <target>Gibt die zweite autorisierte Unterschrift für Umsatzsteuerbefreiungserklärungen an.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 262494645 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Signature 2 Code</source>
           <target>Unterschriftscode 2</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 99839565 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the vendor assigned as the tax representative for VAT exemption declarations.</source>
+          <target>Gibt den Kreditor an, der als Steuervertreter für Umsatzsteuerbefreiungserklärungen eingesetzt ist.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 99839565 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Tax Repres. Vendor No.</source>
           <target>Steuervertreter-Kreditorennr.</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 2495401230 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the G/L account used to post quarterly VAT settlement interest.</source>
+          <target>Gibt das Sachkonto an, auf das die Zinsen für die vierteljährliche Umsatzsteuerabrechnung gebucht werden.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 2495401230 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Quart. VAT Settl. Interests Acc. No.</source>
           <target>Vierteljährl. MwSt.-Abrechnungszinsen Kto.-Nr.</target>
         </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 4016821108 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the interest percentage applied to quarterly VAT settlements.</source>
+          <target>Gibt den Zinssatz an, der auf vierteljährliche Umsatzsteuerabrechnungen angewendet wird.</target>
+        </trans-unit>
         <trans-unit id="Table 3444279080 - Field 4016821108 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Quart. VAT Settl. Interests Perc.</source>
           <target>Vierteljährl. MwSt.-Abrechnungszinsen %</target>
+        </trans-unit>
+        <trans-unit id="Table 3444279080 - Field 688637832 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the vendor type used for VAT exemption declarations.</source>
+          <target>Gibt die für Umsatzsteuerbefreiungserklärungen verwendete Kreditorenart an.</target>
         </trans-unit>
         <trans-unit id="Table 3444279080 - Field 688637832 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Vendor Type</source>
@@ -251,17 +463,33 @@
           <source>VAT Plafond Entry</source>
           <target>MwSt.-Plafondposten</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 592951229 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the transaction amount in local currency.</source>
+          <target>Gibt den Transaktionsbetrag in Mandantenwährung an.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 592951229 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Amount (LCY)</source>
           <target>Betrag (MW)</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 302213550 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the amount per unit in local currency.</source>
+          <target>Gibt den Betrag pro Einheit in Mandantenwährung an.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 302213550 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Amount per Unit (LCY)</source>
           <target>Betrag pro Einheit (MW)</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 3461834954 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies a description of the VAT plafond transaction.</source>
+          <target>Gibt eine Beschreibung der MwSt.-Plafondbuchung an.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 3461834954 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Description</source>
           <target>Beschreibung</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 580412389 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the document date of the transaction.</source>
+          <target>Gibt das Belegdatum der Buchung an.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 580412389 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Document Date</source>
@@ -271,6 +499,10 @@
           <source>Document Line No.</source>
           <target>Belegzeilennr.</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 486908828 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number of the document that created this plafond entry.</source>
+          <target>Gibt die Nummer des Belegs an, der diesen Plafondposten erstellt hat.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 486908828 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Document No.</source>
           <target>Belegnr.</target>
@@ -279,21 +511,41 @@
           <source>Document Type</source>
           <target>Belegart</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 883711285 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the unique entry number of the VAT plafond transaction.</source>
+          <target>Gibt die eindeutige Postennummer der MwSt.-Plafondbuchung an.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 883711285 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Entry No.</source>
           <target>Lfd. Nr.</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 149522872 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the type of VAT plafond transaction recorded.</source>
+          <target>Gibt die Art der erfassten MwSt.-Plafondbuchung an.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 149522872 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Entry Type</source>
           <target>Postenart</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 520511952 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the document date of the invoice applied to this plafond entry.</source>
+          <target>Gibt das Belegdatum der Rechnung an, die diesem Plafondposten zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 520511952 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inv. Document Date</source>
           <target>Rechnungsbelegdatum</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 1080585217 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the invoice number applied to this plafond entry.</source>
+          <target>Gibt die Rechnungsnummer an, die diesem Plafondposten zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 1080585217 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inv. Document No.</source>
           <target>Rechnungsbelegnr.</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 2396062461 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the posting date of the invoice applied to this plafond entry.</source>
+          <target>Gibt das Buchungsdatum der Rechnung an, die diesem Plafondposten zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 2396062461 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inv. Posting Date</source>
@@ -303,6 +555,10 @@
           <source>Original Entry No.</source>
           <target>Original Lfd.-Nr.</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 3710982960 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the posting date of the document that created this plafond entry.</source>
+          <target>Gibt das Buchungsdatum des Belegs an, der diesen Plafondposten erstellt hat.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 3710982960 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Posting Date</source>
           <target>Buchungsdatum</target>
@@ -310,6 +566,10 @@
         <trans-unit id="Table 1858228028 - Field 806193894 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Qty. per Unit of Measure</source>
           <target>Menge pro Einheit</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 2704404533 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the quantity associated with this plafond entry.</source>
+          <target>Gibt die diesem Plafondposten zugeordnete Menge an.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 2704404533 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Quantity</source>
@@ -319,13 +579,25 @@
           <source>Quantity (Base)</source>
           <target>Menge (Basis)</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 1047007766 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the transaction amount is subject to the VAT plafond.</source>
+          <target>Gibt an, ob der Buchungsbetrag dem MwSt.-Plafond unterliegt.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 1047007766 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Subject to VAT Plafond</source>
           <target>MwSt.-Plafond unterworfen</target>
         </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 2980383716 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the transaction supplies VAT plafond for the next year.</source>
+          <target>Gibt an, ob die Buchung MwSt.-Plafond für das nächste Jahr bereitstellt.</target>
+        </trans-unit>
         <trans-unit id="Table 1858228028 - Field 2980383716 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Supplies Next Year VAT Plafond</source>
           <target>Zulauf Plafond Folgejahr</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 3319631365 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the related VAT transaction number.</source>
+          <target>Gibt die zugehörige MwSt.-Buchungsnummer an.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 3319631365 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Transaction No.</source>
@@ -334,6 +606,10 @@
         <trans-unit id="Table 1858228028 - Field 3118186836 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Entry No.</source>
           <target>MwSt.-Posten Lfd. Nr.</target>
+        </trans-unit>
+        <trans-unit id="Table 1858228028 - Field 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate this plafond entry.</source>
+          <target>Gibt die MwSt.-Kennung an, die zur Berechnung dieses Plafondpostens verwendet wird.</target>
         </trans-unit>
         <trans-unit id="Table 1858228028 - Field 2534656220 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Identifier</source>
@@ -567,9 +843,17 @@
           <source>Month value must be between 1 and 12.</source>
           <target>Der Monatswert muss zwischen 1 und 12 liegen.</target>
         </trans-unit>
+        <trans-unit id="Table 2387819139 - Field 3729444585 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the name of the month in this VAT plafond period.</source>
+          <target>Gibt den Namen des Monats in diesem MwSt.-Plafondzeitraum an.</target>
+        </trans-unit>
         <trans-unit id="Table 2387819139 - Field 3729444585 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Month Name</source>
           <target>Monatsname</target>
+        </trans-unit>
+        <trans-unit id="Table 2387819139 - Field 3504864960 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT plafond amount available for use in the current month.</source>
+          <target>Gibt den im aktuellen Monat verfügbaren MwSt.-Plafondbetrag an.</target>
         </trans-unit>
         <trans-unit id="Table 2387819139 - Field 3504864960 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Plafond Available Current Month</source>
@@ -578,6 +862,10 @@
         <trans-unit id="Table 2387819139 - Field 3516819387 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Plafond Available Early Next Month</source>
           <target>Verfügbarer Plafond Anfang nächster Monat</target>
+        </trans-unit>
+        <trans-unit id="Table 2387819139 - Field 4281411130 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT plafond amount used during this month.</source>
+          <target>Gibt den in diesem Monat verwendeten MwSt.-Plafondbetrag an.</target>
         </trans-unit>
         <trans-unit id="Table 2387819139 - Field 4281411130 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Plafond Monthly usage</source>
@@ -759,6 +1047,10 @@
           <source>DI.zip</source>
           <target>DI.zip</target>
         </trans-unit>
+        <trans-unit id="Codeunit 1664094146 - Method 249118604 - NamedType 839920809" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The selected VAT Exemption does not apply to the current Vendor.</source>
+          <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Lieferanten.</target>
+        </trans-unit>
         <trans-unit id="Codeunit 323566111 - Method 4145220843 - NamedType 3856061630" translate="yes" size-unit="char" xml:space="preserve">
           <source>An EOS version of report %1 was found. Do you want to use this one?</source>
           <target>Eine EOS-Version des Berichts %1 wurde gefunden. Möchten Sie diese verwenden?</target>
@@ -823,9 +1115,17 @@
           <source>Select VAT Exemption</source>
           <target>Dich. d'Intento auswählen</target>
         </trans-unit>
+        <trans-unit id="Page 2519871709 - Control 3969965802 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the VAT exemption amount remaining in local currency.</source>
+          <target>Zeigt den verbleibenden MwSt.-Befreiungsbetrag in Landeswährung an.</target>
+        </trans-unit>
         <trans-unit id="Page 2519871709 - Control 3969965802 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Remaining Amount (LCY)</source>
           <target>Restbetrag (MW)</target>
+        </trans-unit>
+        <trans-unit id="Page 2519871709 - Control 2079267223 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the amount already used from this VAT exemption in local currency.</source>
+          <target>Zeigt den Betrag in Landeswährung an, der bereits aus dieser MwSt.-Befreiung verwendet wurde.</target>
         </trans-unit>
         <trans-unit id="Page 2519871709 - Control 2079267223 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (LCY)</source>
@@ -835,6 +1135,10 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Page 2519871709 - Control 2800403110 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to show only VAT exemption declarations that are valid for the selected document.</source>
+          <target>Gibt an, ob nur MwSt.-Befreiungserklärungen angezeigt werden sollen, die für den ausgewählten Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="Page 2519871709 - Control 2800403110 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Valid Only</source>
           <target>Nur gültige</target>
@@ -842,6 +1146,10 @@
         <trans-unit id="Page 2519871709 - Action 1752265646 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Card</source>
           <target>Karte</target>
+        </trans-unit>
+        <trans-unit id="Page 2519871709 - Action 4125097576 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption card for the selected declaration.</source>
+          <target>Öffnet die MwSt.-Befreiungskarte für die ausgewählte Erklärung.</target>
         </trans-unit>
         <trans-unit id="Page 2519871709 - Action 4125097576 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Card</source>
@@ -867,17 +1175,33 @@
           <source>Amounts / Period</source>
           <target>Beträge / Periode</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Control 2789422819 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the total amount used against this declaration.</source>
+          <target>Zeigt den Gesamtbetrag an, der für diese Erklärung verwendet wurde.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Control 2789422819 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (Total, LCY)</source>
           <target>Verbrauchter Betrag (Gesamt, MW)</target>
+        </trans-unit>
+        <trans-unit id="Page 3777841161 - Control 2832340769 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the year covered by this VAT exemption declaration.</source>
+          <target>Gibt das Jahr an, für das diese MwSt.-Befreiungserklärung gilt.</target>
         </trans-unit>
         <trans-unit id="Page 3777841161 - Control 2832340769 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Year</source>
           <target>Jahr</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Control 689227302 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the name of the customer or vendor associated with this declaration.</source>
+          <target>Gibt den Namen des Debitors oder Kreditors an, der dieser Erklärung zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Control 689227302 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Name</source>
           <target>Name</target>
+        </trans-unit>
+        <trans-unit id="Page 3777841161 - Control 4095455897 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT registration number of the customer or vendor.</source>
+          <target>Gibt die USt-IdNr. des Debitors oder Kreditors an.</target>
         </trans-unit>
         <trans-unit id="Page 3777841161 - Control 4095455897 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Registration No.</source>
@@ -923,29 +1247,57 @@
           <source>Last Name</source>
           <target>Nachname</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 956727360 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the VAT entries linked to this declaration.</source>
+          <target>Zeigt die mit dieser Erklärung verknüpften MwSt.-Posten an.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Action 956727360 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Entries</source>
           <target>Posten</target>
+        </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 1080453686 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Changes the status of this VAT exemption declaration.</source>
+          <target>Ändert den Status dieser MwSt.-Befreiungserklärung.</target>
         </trans-unit>
         <trans-unit id="Page 3777841161 - Action 1080453686 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Change Status</source>
           <target>Status ändern</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 4254856415 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a copy of this VAT exemption declaration.</source>
+          <target>Erstellt eine Kopie dieser MwSt.-Befreiungserklärung.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Action 4254856415 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Copy</source>
           <target>Kopieren</target>
+        </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 3251345226 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a new VAT exemption declaration.</source>
+          <target>Erstellt eine neue MwSt.-Befreiungserklärung.</target>
         </trans-unit>
         <trans-unit id="Page 3777841161 - Action 3251345226 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>New</source>
           <target>Neu</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 2665042526 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Exports this VAT exemption declaration to a file.</source>
+          <target>Exportiert diese MwSt.-Befreiungserklärung in eine Datei.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Action 2665042526 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Export File</source>
           <target>Datei exportieren</target>
         </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 925742266 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates and downloads a PDF of this VAT exemption declaration.</source>
+          <target>Erstellt ein PDF dieser MwSt.-Befreiungserklärung und lädt es herunter.</target>
+        </trans-unit>
         <trans-unit id="Page 3777841161 - Action 925742266 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Open PDF</source>
           <target>PDF öffnen</target>
+        </trans-unit>
+        <trans-unit id="Page 3777841161 - Action 1002420131 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Prints this VAT exemption declaration.</source>
+          <target>Druckt diese MwSt.-Befreiungserklärung.</target>
         </trans-unit>
         <trans-unit id="Page 3777841161 - Action 1002420131 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>&amp;Print</source>
@@ -1031,17 +1383,33 @@
           <source>VAT Exemptions (VMI)</source>
           <target>MwSt.-Befreiungen (VMI)</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Control 3053294288 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the name of the customer or vendor associated with this declaration.</source>
+          <target>Gibt den Namen des Debitors oder Kreditors an, der dieser Erklärung zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Control 3053294288 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Name</source>
           <target>Name</target>
+        </trans-unit>
+        <trans-unit id="Page 1531592316 - Control 4039652239 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT registration number of the customer or vendor.</source>
+          <target>Gibt die USt-IdNr. des Debitors oder Kreditors an.</target>
         </trans-unit>
         <trans-unit id="Page 1531592316 - Control 4039652239 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Registration No.</source>
           <target>USt-IdNr.</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Control 3969965802 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the VAT exemption amount remaining in local currency.</source>
+          <target>Zeigt den verbleibenden MwSt.-Befreiungsbetrag in Landeswährung an.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Control 3969965802 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Remaining Amount (LCY)</source>
           <target>Restbetrag (MW)</target>
+        </trans-unit>
+        <trans-unit id="Page 1531592316 - Control 2079267223 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the amount already used from this VAT exemption in local currency.</source>
+          <target>Zeigt den Betrag in Landeswährung an, der bereits aus dieser MwSt.-Befreiung verwendet wurde.</target>
         </trans-unit>
         <trans-unit id="Page 1531592316 - Control 1759997893 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the Sending Protocol 1 for the VAT Exemption.</source>
@@ -1055,29 +1423,57 @@
           <source>Used Amount (LCY)</source>
           <target>Verbrauchter Betrag (MW)</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Control 2832340769 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the year covered by this VAT exemption declaration.</source>
+          <target>Gibt das Jahr an, für das diese MwSt.-Befreiungserklärung gilt.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Control 2832340769 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Year</source>
           <target>Jahr</target>
+        </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 1080453686 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Changes the status of the selected VAT exemption declarations.</source>
+          <target>Ändert den Status der ausgewählten MwSt.-Befreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="Page 1531592316 - Action 1080453686 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Change Status</source>
           <target>Status ändern</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 4254856415 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a new declaration by copying a selected VAT exemption declaration.</source>
+          <target>Erstellt eine neue Erklärung durch Kopieren einer ausgewählten MwSt.-Befreiungserklärung.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Action 4254856415 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Copy</source>
           <target>Kopieren</target>
+        </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 3251345226 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a new VAT exemption declaration.</source>
+          <target>Erstellt eine neue MwSt.-Befreiungserklärung.</target>
         </trans-unit>
         <trans-unit id="Page 1531592316 - Action 3251345226 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>New</source>
           <target>Neu</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 2665042526 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Exports the selected vendor VAT exemption declarations to a file.</source>
+          <target>Exportiert die ausgewählten MwSt.-Befreiungserklärungen für Kreditoren in eine Datei.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Action 2665042526 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Export File</source>
           <target>Datei exportieren</target>
         </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 925742266 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates and downloads PDFs of the selected VAT exemption declarations.</source>
+          <target>Erstellt PDFs der ausgewählten MwSt.-Befreiungserklärungen und lädt sie herunter.</target>
+        </trans-unit>
         <trans-unit id="Page 1531592316 - Action 925742266 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Open PDF</source>
           <target>PDF öffnen</target>
+        </trans-unit>
+        <trans-unit id="Page 1531592316 - Action 1002420131 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Prints the selected VAT exemption declarations.</source>
+          <target>Druckt die ausgewählten MwSt.-Befreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="Page 1531592316 - Action 1002420131 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>&amp;Print</source>
@@ -1099,6 +1495,10 @@
           <source>All Customers</source>
           <target>Alle Debitoren</target>
         </trans-unit>
+        <trans-unit id="Page 2065315311 - Control 4022117298 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the total VAT exemption amount used by all customers in local currency.</source>
+          <target>Zeigt den Gesamtbetrag der von allen Debitoren verwendeten MwSt.-Befreiungen in Landeswährung an.</target>
+        </trans-unit>
         <trans-unit id="Page 2065315311 - Control 4022117298 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (LCY)</source>
           <target>Verbrauchter Betrag (MW)</target>
@@ -1106,6 +1506,10 @@
         <trans-unit id="Page 2065315311 - Control 4269609330 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>All Vendors</source>
           <target>Alle Kreditoren</target>
+        </trans-unit>
+        <trans-unit id="Page 2065315311 - Control 3898414330 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the total VAT exemption amount used by all vendors in local currency.</source>
+          <target>Zeigt den Gesamtbetrag der von allen Kreditoren verwendeten MwSt.-Befreiungen in Landeswährung an.</target>
         </trans-unit>
         <trans-unit id="Page 2065315311 - Control 3898414330 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (LCY)</source>
@@ -1115,13 +1519,25 @@
           <source>Customer / Vendor</source>
           <target>Debitor / Kreditor</target>
         </trans-unit>
+        <trans-unit id="Page 2065315311 - Control 34717358 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the name of the customer or vendor for which usage is shown.</source>
+          <target>Zeigt den Namen des Debitors oder Kreditors an, für den die Verwendung angezeigt wird.</target>
+        </trans-unit>
         <trans-unit id="Page 2065315311 - Control 34717358 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Name</source>
           <target>Name</target>
         </trans-unit>
+        <trans-unit id="Page 2065315311 - Control 2166807233 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Shows the total VAT exemption amount used for this customer or vendor in local currency.</source>
+          <target>Zeigt den Gesamtbetrag der für diesen Debitor oder Kreditor verwendeten MwSt.-Befreiungen in Landeswährung an.</target>
+        </trans-unit>
         <trans-unit id="Page 2065315311 - Control 2166807233 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Used Amount (LCY)</source>
           <target>Verbrauchter Betrag (MW)</target>
+        </trans-unit>
+        <trans-unit id="Page 2065315311 - Control 2832340769 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the year for which VAT exemption usage is shown.</source>
+          <target>Gibt das Jahr an, für das die Verwendung von MwSt.-Befreiungen angezeigt wird.</target>
         </trans-unit>
         <trans-unit id="Page 2065315311 - Control 2832340769 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Year</source>
@@ -1130,6 +1546,10 @@
         <trans-unit id="Page 2638965362 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Plafond Entries</source>
           <target>MwSt.-Plafondposten</target>
+        </trans-unit>
+        <trans-unit id="Page 2638965362 - Action 3538210097 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the Navigate page to view entries related to this document.</source>
+          <target>Öffnet die Seite Navigation, um die mit diesem Beleg verknüpften Posten anzuzeigen.</target>
         </trans-unit>
         <trans-unit id="Page 2638965362 - Action 3538210097 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Navigate</source>
@@ -1391,6 +1811,102 @@
           <source>Show VAT Entries</source>
           <target>Umsatzsteuer-Einträge anzeigen</target>
         </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3182922080 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date included in the VAT settlement calculation.</source>
+          <target>Gibt das erste Datum an, das in die Umsatzsteuerabrechnung einbezogen wird.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3161596229 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date included in the VAT settlement calculation.</source>
+          <target>Gibt das letzte Datum an, das in die Umsatzsteuerabrechnung einbezogen wird.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1589386854 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include purchase or sales VAT registers.</source>
+          <target>Gibt an, ob Einkaufs- oder Verkaufsumsatzsteuerregister einbezogen werden.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 4262959878 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT registers to include in the calculation.</source>
+          <target>Gibt die in die Berechnung einzubeziehenden Umsatzsteuerregister an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 475914988 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifiers to include in the calculation.</source>
+          <target>Gibt die in die Berechnung einzubeziehenden Umsatzsteuer-IDs an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3573676582 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the type of the VAT register.</source>
+          <target>Zeigt den Typ des Umsatzsteuerregisters an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1076509073 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the code of the VAT register.</source>
+          <target>Zeigt den Code des Umsatzsteuerregisters an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 2593905520 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the description of the VAT register.</source>
+          <target>Zeigt die Beschreibung des Umsatzsteuerregisters an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the VAT identifier.</source>
+          <target>Zeigt die Umsatzsteuer-ID an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 2977475786 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the description of the VAT identifier.</source>
+          <target>Zeigt die Beschreibung der Umsatzsteuer-ID an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1246077090 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the VAT percentage.</source>
+          <target>Zeigt den Umsatzsteuersatz an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3000963108 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the deductible VAT percentage.</source>
+          <target>Zeigt den abzugsfähigen Umsatzsteuersatz an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 971814160 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the deductible taxable base recorded in the VAT register.</source>
+          <target>Zeigt die im Umsatzsteuerregister gebuchte abzugsfähige Bemessungsgrundlage an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1278430807 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the deductible VAT amount recorded in the VAT register.</source>
+          <target>Zeigt den im Umsatzsteuerregister gebuchten abzugsfähigen Steuerbetrag an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 4151075965 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the nondeductible taxable base recorded in the VAT register.</source>
+          <target>Zeigt die im Umsatzsteuerregister gebuchte nicht abzugsfähige Bemessungsgrundlage an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3072134294 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the nondeductible VAT amount recorded in the VAT register.</source>
+          <target>Zeigt den im Umsatzsteuerregister gebuchten nicht abzugsfähigen Steuerbetrag an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 3187484028 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the deductible taxable base included in the VAT settlement.</source>
+          <target>Zeigt die in der Umsatzsteuerabrechnung enthaltene abzugsfähige Bemessungsgrundlage an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 2625850675 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the deductible VAT amount included in the VAT settlement.</source>
+          <target>Zeigt den in der Umsatzsteuerabrechnung enthaltenen abzugsfähigen Steuerbetrag an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1037401361 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the nondeductible taxable base included in the VAT settlement.</source>
+          <target>Zeigt die in der Umsatzsteuerabrechnung enthaltene nicht abzugsfähige Bemessungsgrundlage an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Control 1316195450 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the nondeductible VAT amount included in the VAT settlement.</source>
+          <target>Zeigt den in der Umsatzsteuerabrechnung enthaltenen nicht abzugsfähigen Steuerbetrag an.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Action 1592581304 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Calculates VAT settlement amounts for the selected filters.</source>
+          <target>Berechnet die Umsatzsteuerabrechnungsbeträge anhand der ausgewählten Filter.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Action 3602709280 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Deletes the calculated VAT settlement lines.</source>
+          <target>Löscht die berechneten Umsatzsteuerabrechnungszeilen.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Action 587448222 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT entries included in the settlement.</source>
+          <target>Öffnet die in der Umsatzsteuerabrechnung enthaltenen Umsatzsteuerposten.</target>
+        </trans-unit>
+        <trans-unit id="Page 2554900007 - Action 1968632624 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks document number sequences for the selected VAT register.</source>
+          <target>Prüft die Belegnummernsequenzen für das ausgewählte Umsatzsteuerregister.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Calc. and Post VAT Settlement (VMI)</source>
           <target>MwSt. abrechnen und buchen (VMI)</target>
@@ -1611,33 +2127,65 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 2042695142 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company name to display in the report.</source>
+          <target>Gibt den Firmennamen an, der im Bericht angezeigt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 2042695142 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Name</source>
           <target>Name</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 129605291 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company address to display in the report.</source>
+          <target>Gibt die Firmenadresse an, die im Bericht angezeigt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 129605291 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Address</source>
           <target>Adresse</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 767301908 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company postal code, city, and county to display in the report.</source>
+          <target>Gibt die Postleitzahl, den Ort und den Landkreis des Unternehmens an, die im Bericht angezeigt werden sollen.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 767301908 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Post Code  City  County</source>
           <target>PLZ  Ort  Region</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3149179353 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company registration number to display in the report.</source>
+          <target>Gibt die Handelsregisternummer des Unternehmens an, die im Bericht angezeigt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3149179353 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Register Company No.</source>
           <target>Firmenregisternr.</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3786875970 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company VAT registration number to display in the report.</source>
+          <target>Gibt die MwSt.-Identifikationsnummer des Unternehmens an, die im Bericht angezeigt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3786875970 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Registration No.</source>
           <target>USt-IdNr.</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 1873786119 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the company fiscal code to display in the report.</source>
+          <target>Gibt die Steuernummer des Unternehmens an, die im Bericht angezeigt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 1873786119 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Fiscal Code</source>
           <target>Steuernummer</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3117834186 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the document number to assign to the VAT settlement.</source>
+          <target>Gibt die Belegnummer an, die der MwSt.-Abrechnung zugewiesen werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3117834186 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Document No.</source>
           <target>Belegnr.</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3592094765 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date of the VAT settlement period.</source>
+          <target>Gibt das letzte Datum des MwSt.-Abrechnungszeitraums an.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3592094765 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Ending Date</source>
@@ -1655,29 +2203,57 @@
           <source>Label Of Page</source>
           <target>Seitenüberschrift</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 1966572419 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the initial page number to print.</source>
+          <target>Gibt die erste zu druckende Seitenzahl an.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 1966572419 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Start Number</source>
           <target>Anfangszähler</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3208336839 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the custom label to print on each page.</source>
+          <target>Gibt die benutzerdefinierte Beschriftung an, die auf jeder Seite gedruckt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3208336839 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Label</source>
           <target>Beschriftung</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3633979340 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date on which the VAT settlement will be posted.</source>
+          <target>Gibt das Datum an, an dem die MwSt.-Abrechnung gebucht wird.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3633979340 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Posting Date</source>
           <target>Buchungsdatum</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 4093351679 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to post the calculated VAT settlement.</source>
+          <target>Gibt an, ob die berechnete MwSt.-Abrechnung gebucht werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 4093351679 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Post</source>
           <target>Buchen</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 3677675339 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include company information in the report.</source>
+          <target>Gibt an, ob Unternehmensinformationen in den Bericht aufgenommen werden sollen.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 3677675339 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print Company Informations</source>
           <target>Drucken der Unternehmensinformationen</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 1151930393 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include VAT plafond details in the settlement report.</source>
+          <target>Gibt an, ob Details zum MwSt.-Plafond in den Abrechnungsbericht aufgenommen werden sollen.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 1151930393 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print VAT Plafond</source>
           <target>MwSt.-Plafond Drucken</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 912842434 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to reprint a previously posted VAT settlement.</source>
+          <target>Gibt an, ob eine bereits gebuchte MwSt.-Abrechnung erneut gedruckt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 912842434 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Reprint</source>
@@ -1687,9 +2263,17 @@
           <source>Settlement Account</source>
           <target>Ausgleichskonto</target>
         </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 587448222 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print the VAT entries included in the settlement.</source>
+          <target>Gibt an, ob die in der Abrechnung enthaltenen MwSt.-Posten gedruckt werden sollen.</target>
+        </trans-unit>
         <trans-unit id="Report 1810182298 - Control 587448222 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Show VAT Entries</source>
           <target>MwSt.-Posten anzeigen</target>
+        </trans-unit>
+        <trans-unit id="Report 1810182298 - Control 543275552 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date of the VAT settlement period.</source>
+          <target>Gibt das erste Datum des MwSt.-Abrechnungszeitraums an.</target>
         </trans-unit>
         <trans-unit id="Report 1810182298 - Control 543275552 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Starting Date</source>
@@ -1706,6 +2290,10 @@
         <trans-unit id="Report 3604962370 - Control 2346885236 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Options</source>
           <target>Optionen</target>
+        </trans-unit>
+        <trans-unit id="Report 3604962370 - Control 489126886 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date formula to apply to the exemption declaration dates being copied.</source>
+          <target>Gibt die Datumsformel an, die auf die zu kopierenden Befreiungserklärungsdaten angewendet werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 3604962370 - Control 489126886 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Date Formula</source>
@@ -1735,6 +2323,10 @@
           <source>Type</source>
           <target>Art</target>
         </trans-unit>
+        <trans-unit id="Report 1642445425 - Control 1224700384 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to assign a specific protocol number to the new VAT exemption declaration.</source>
+          <target>Gibt an, ob der neuen MwSt.-Befreiungserklärung eine bestimmte Protokollnummer zugewiesen werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1642445425 - Control 1224700384 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Use Specific Protocol No.</source>
           <target>Spezifische Protokollnr. verwenden</target>
@@ -1754,6 +2346,10 @@
         <trans-unit id="Report 1993057593 - Control 2346885236 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Options</source>
           <target>Optionen</target>
+        </trans-unit>
+        <trans-unit id="Report 1993057593 - Control 1910272769 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to export each VAT exemption declaration to a separate file.</source>
+          <target>Gibt an, ob jede MwSt.-Befreiungserklärung in eine separate Datei exportiert werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1993057593 - Control 1910272769 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Split Files</source>
@@ -1895,29 +2491,57 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 3592094765 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date of the G/L Book period to print.</source>
+          <target>Gibt das letzte Datum des zu druckenden Sachkontenbuchzeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Report 1347818540 - Control 3592094765 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Ending Date</source>
           <target>Enddatum</target>
+        </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 3128608060 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the initial page number to print.</source>
+          <target>Gibt die erste zu druckende Seitenzahl an.</target>
         </trans-unit>
         <trans-unit id="Report 1347818540 - Control 3128608060 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Initial Page No.</source>
           <target>Erste Seite</target>
         </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 3441726610 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first progressive number to include when printing.</source>
+          <target>Gibt die erste fortlaufende Nummer an, die beim Drucken berücksichtigt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1347818540 - Control 3441726610 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>From Progressive No.</source>
           <target>Von progressiver Nr.</target>
+        </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 3918023457 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the last page number printed for the G/L Book.</source>
+          <target>Zeigt die letzte für das Sachkontenbuch gedruckte Seitenzahl an.</target>
         </trans-unit>
         <trans-unit id="Report 1347818540 - Control 3918023457 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Last Printed G/L Book Page</source>
           <target>Letzte Seite FiBu-Journal</target>
         </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 1375435215 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the prefix to use for printed page labels.</source>
+          <target>Gibt das Präfix für gedruckte Seitenbeschriftungen an.</target>
+        </trans-unit>
         <trans-unit id="Report 1347818540 - Control 1375435215 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Label</source>
           <target>Beschriftung</target>
         </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 2937449465 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include TEST text on the printed G/L Book.</source>
+          <target>Gibt an, ob der gedruckte Sachkontenbuchausdruck den Text TEST enthalten soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1347818540 - Control 2937449465 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print TEST text</source>
           <target>TEST Druck</target>
+        </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 3115007730 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print a test copy, final copy, or reprint of the G/L Book.</source>
+          <target>Gibt an, ob ein Testausdruck, ein endgültiger Ausdruck oder ein Neudruck des Sachkontenbuchs erstellt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1347818540 - Control 3115007730 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Report Type</source>
@@ -1926,6 +2550,10 @@
         <trans-unit id="Report 1347818540 - Control 3115007730 - Property 62802879" translate="yes" size-unit="char" xml:space="preserve">
           <source>Test Print,Final Print,Reprint</source>
           <target>TestDruck, Final Print, Nachdruck</target>
+        </trans-unit>
+        <trans-unit id="Report 1347818540 - Control 543275552 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date of the G/L Book period to print.</source>
+          <target>Gibt das erste Datum des zu druckenden Sachkontenbuchzeitraums an.</target>
         </trans-unit>
         <trans-unit id="Report 1347818540 - Control 543275552 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Starting Date</source>
@@ -2019,9 +2647,17 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 145377428 - Control 3592094765 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the ending date for the VAT plafond summary.</source>
+          <target>Gibt das Enddatum für die MwSt.-Plafondübersicht an.</target>
+        </trans-unit>
         <trans-unit id="Report 145377428 - Control 3592094765 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Ending Date</source>
           <target>Enddatum</target>
+        </trans-unit>
+        <trans-unit id="Report 145377428 - Control 543275552 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the starting date for the VAT plafond summary.</source>
+          <target>Gibt das Startdatum für die MwSt.-Plafondübersicht an.</target>
         </trans-unit>
         <trans-unit id="Report 145377428 - Control 543275552 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Starting Date</source>
@@ -2038,10 +2674,6 @@
         <trans-unit id="Report 3911460565 - NamedType 749171078" translate="yes" size-unit="char" xml:space="preserve">
           <source>Reprint is possible only for printed period or all year</source>
           <target>Nachdruck ist nur für gedruckte Zeiträume oder für das ganze Jahr möglich</target>
-        </trans-unit>
-        <trans-unit id="Report 3911460565 - NamedType 430088010" translate="yes" size-unit="char" xml:space="preserve">
-          <source>First VAT entry found: %1 %2, %3 %4, %5 %6</source>
-          <target>Erstes MwSt Auftreten des Posten: %1 %2, %3 %4, %5 %6</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - NamedType 3933596798" translate="yes" size-unit="char" xml:space="preserve">
           <source>Page %1/</source>
@@ -2143,9 +2775,17 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 3882449426 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to check the document number sequence before printing.</source>
+          <target>Gibt an, ob die Belegnummernfolge vor dem Drucken überprüft werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 3911460565 - Control 3882449426 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Check Document Sequence</source>
           <target>Prüfen von Protokollsequenzen</target>
+        </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 3687532899 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the last page number printed for the selected VAT register.</source>
+          <target>Zeigt die letzte für das ausgewählte MwSt.-Register gedruckte Seitenzahl an.</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - Control 3687532899 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Last Printed VAT Register Page</source>
@@ -2155,25 +2795,49 @@
           <source>Page Label</source>
           <target>Seitenüberschrift</target>
         </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 1966572419 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the initial page number to print.</source>
+          <target>Gibt die erste zu druckende Seitenzahl an.</target>
+        </trans-unit>
         <trans-unit id="Report 3911460565 - Control 1966572419 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Initial number</source>
           <target>Anfangszähler</target>
+        </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 3208336839 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the custom page label to print.</source>
+          <target>Gibt die benutzerdefinierte Seitenbeschriftung an, die gedruckt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - Control 3208336839 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Page label</source>
           <target>Seitenüberschrift</target>
         </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 1602970674 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print a custom page label.</source>
+          <target>Gibt an, ob eine benutzerdefinierte Seitenbeschriftung gedruckt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 3911460565 - Control 1602970674 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Use page label</source>
           <target>Seitenüberschrift verwenden</target>
+        </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 56877914 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date of the VAT register period to print.</source>
+          <target>Gibt das letzte Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - Control 56877914 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Ending Date</source>
           <target>Periodenenddatum</target>
         </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 4013105843 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date of the VAT register period to print.</source>
+          <target>Gibt das erste Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Report 3911460565 - Control 4013105843 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Starting Date</source>
           <target>Periodenstartdatum</target>
+        </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 4109906139 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print a test copy or reprint the VAT register.</source>
+          <target>Gibt an, ob ein Testausdruck des MwSt.-Registers gedruckt oder das Register erneut gedruckt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - Control 4109906139 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Printing Type</source>
@@ -2183,9 +2847,17 @@
           <source>Test,,Reprint</source>
           <target>Test,,Nachdruck</target>
         </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 2937449465 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include TEST text on the printed VAT register.</source>
+          <target>Gibt an, ob der gedruckte MwSt.-Registerausdruck den Text TEST enthalten soll.</target>
+        </trans-unit>
         <trans-unit id="Report 3911460565 - Control 2937449465 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print TEST text</source>
           <target>TEST Druck</target>
+        </trans-unit>
+        <trans-unit id="Report 3911460565 - Control 1121622326 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT register to print.</source>
+          <target>Gibt das zu druckende MwSt.-Register an.</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - Control 1121622326 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Register</source>
@@ -2367,17 +3039,33 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 2055944108 - Control 3592094765 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date of the VAT register period to print.</source>
+          <target>Gibt das letzte Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Report 2055944108 - Control 3592094765 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Ending Date</source>
           <target>Periodenenddatum</target>
+        </trans-unit>
+        <trans-unit id="Report 2055944108 - Control 1151930393 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include VAT plafond details in the report.</source>
+          <target>Gibt an, ob Details zum MwSt.-Plafond in den Bericht aufgenommen werden sollen.</target>
         </trans-unit>
         <trans-unit id="Report 2055944108 - Control 1151930393 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print VAT Plafond</source>
           <target>MwSt.-Plafond Drucken</target>
         </trans-unit>
+        <trans-unit id="Report 2055944108 - Control 543275552 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date of the VAT register period to print.</source>
+          <target>Gibt das erste Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Report 2055944108 - Control 543275552 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Starting Date</source>
           <target>Periodenstartdatum</target>
+        </trans-unit>
+        <trans-unit id="Report 2055944108 - Control 214596916 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the initial page number to print.</source>
+          <target>Gibt die erste zu druckende Seitenzahl an.</target>
         </trans-unit>
         <trans-unit id="Report 2055944108 - Control 214596916 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Start Page Number</source>
@@ -2391,6 +3079,10 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 3882449426 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to check the document number sequence before printing.</source>
+          <target>Gibt an, ob die Belegnummernfolge vor dem Drucken überprüft werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 4167835328 - Control 3882449426 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Check Document Sequence</source>
           <target>Prüfen von Protokollsequenzen</target>
@@ -2399,25 +3091,49 @@
           <source>Page Label</source>
           <target>Seitenüberschrift</target>
         </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 4132507918 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the initial page number to print.</source>
+          <target>Gibt die erste zu druckende Seitenzahl an.</target>
+        </trans-unit>
         <trans-unit id="Report 4167835328 - Control 4132507918 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Initial number</source>
           <target>Anfangszähler</target>
+        </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 2199099092 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the custom page label to print.</source>
+          <target>Gibt die benutzerdefinierte Seitenbeschriftung an, die gedruckt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 4167835328 - Control 2199099092 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Page label</source>
           <target>Seitenüberschrift</target>
         </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 1602970674 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print a custom page label.</source>
+          <target>Gibt an, ob eine benutzerdefinierte Seitenbeschriftung gedruckt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 4167835328 - Control 1602970674 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Use page label</source>
           <target>Seitenüberschrift verwenden</target>
+        </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 56877914 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the last date of the VAT register period to print.</source>
+          <target>Gibt das letzte Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
         </trans-unit>
         <trans-unit id="Report 4167835328 - Control 56877914 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Ending Date</source>
           <target>Periodenenddatum</target>
         </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 4013105843 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the first date of the VAT register period to print.</source>
+          <target>Gibt das erste Datum des zu druckenden MwSt.-Registerzeitraums an.</target>
+        </trans-unit>
         <trans-unit id="Report 4167835328 - Control 4013105843 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Starting Date</source>
           <target>Periodenstartdatum</target>
+        </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 4109906139 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print a test copy, definitive copy, or reprint.</source>
+          <target>Gibt an, ob ein Testausdruck, ein endgültiger Ausdruck oder ein Neudruck erstellt werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 4167835328 - Control 4109906139 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Printing Type</source>
@@ -2427,9 +3143,17 @@
           <source>Test,Definitive,Reprint</source>
           <target>Test,Definitiv,Nachdruck</target>
         </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 2937449465 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include TEST text on the printed VAT registers.</source>
+          <target>Gibt an, ob der TEST-Text in die gedruckten MwSt.-Register aufgenommen werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 4167835328 - Control 2937449465 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print TEST text</source>
           <target>TEST Druck</target>
+        </trans-unit>
+        <trans-unit id="Report 4167835328 - Control 1507703596 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Displays the VAT registers selected for printing.</source>
+          <target>Zeigt die zum Drucken ausgewählten MwSt.-Register an.</target>
         </trans-unit>
         <trans-unit id="Report 4167835328 - Control 1507703596 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Registers</source>
@@ -2451,13 +3175,25 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 1096059801 - Control 44936261 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print page 1 of the vendor VAT exemption declaration.</source>
+          <target>Gibt an, ob Seite 1 der Umsatzsteuerbefreiungserklärung des Lieferanten gedruckt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1096059801 - Control 44936261 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print Page 1</source>
           <target>Seite 1 drucken</target>
         </trans-unit>
+        <trans-unit id="Report 1096059801 - Control 3702206940 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to print page 2 of the vendor VAT exemption declaration.</source>
+          <target>Gibt an, ob Seite 2 der Umsatzsteuerbefreiungserklärung des Lieferanten gedruckt werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 1096059801 - Control 3702206940 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print Page 2</source>
           <target>Seite 2 drucken</target>
+        </trans-unit>
+        <trans-unit id="Report 1096059801 - Control 1358687159 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to use the 2020 declaration background in the PDF.</source>
+          <target>Gibt an, ob der Hintergrund der Erklärung von 2020 in der PDF verwendet werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 1096059801 - Control 1358687159 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Use 2020 PDF background</source>
@@ -2475,13 +3211,25 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 1669729626 - Control 1479319754 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number of monthly VAT plafond periods to create.</source>
+          <target>Gibt die Anzahl der zu erstellenden monatlichen MwSt.-Plafondperioden an.</target>
+        </trans-unit>
         <trans-unit id="Report 1669729626 - Control 1479319754 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>No. of Periods</source>
           <target>Anzahl Perioden</target>
         </trans-unit>
+        <trans-unit id="Report 1669729626 - Control 74453990 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the period type for the generated VAT plafond periods.</source>
+          <target>Gibt den Periodentyp der generierten MwSt.-Plafondperioden an.</target>
+        </trans-unit>
         <trans-unit id="Report 1669729626 - Control 74453990 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Period Name</source>
           <target>Periodenname</target>
+        </trans-unit>
+        <trans-unit id="Report 1669729626 - Control 3137564313 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the year for which monthly VAT plafond periods are created.</source>
+          <target>Gibt das Jahr an, für das monatliche MwSt.-Plafondperioden erstellt werden.</target>
         </trans-unit>
         <trans-unit id="Report 1669729626 - Control 3137564313 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Year</source>
@@ -2495,13 +3243,25 @@
           <source>Options</source>
           <target>Optionen</target>
         </trans-unit>
+        <trans-unit id="Report 2755303636 - Control 44936261 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include page 1 in the VAT exemption declaration PDF.</source>
+          <target>Gibt an, ob Seite 1 in die PDF der Umsatzsteuerbefreiungserklärung aufgenommen werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 2755303636 - Control 44936261 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print Page 1</source>
           <target>Seite 1 drucken</target>
         </trans-unit>
+        <trans-unit id="Report 2755303636 - Control 3702206940 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to include page 2 in the VAT exemption declaration PDF.</source>
+          <target>Gibt an, ob Seite 2 in die PDF der Umsatzsteuerbefreiungserklärung aufgenommen werden soll.</target>
+        </trans-unit>
         <trans-unit id="Report 2755303636 - Control 3702206940 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print Page 2</source>
           <target>Seite 2 drucken</target>
+        </trans-unit>
+        <trans-unit id="Report 2755303636 - Control 1358687159 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether to use the 2020 declaration background in the PDF.</source>
+          <target>Gibt an, ob der Hintergrund der Erklärung von 2020 in der PDF verwendet werden soll.</target>
         </trans-unit>
         <trans-unit id="Report 2755303636 - Control 1358687159 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Use 2020 PDF background</source>
@@ -2510,6 +3270,10 @@
         <trans-unit id="PageExtension 1336076155 - Control 1504784143 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Invoicing</source>
           <target>Rechnungsstellung</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3045535844 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 1336076155 - Control 513532385 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the VAT specification of the involved customer or vendor to link transactions made for this record with the appropriate general ledger account according to the VAT posting setup.</source>
@@ -2531,77 +3295,153 @@
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3045535844 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3045535844 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3683232461 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 3683232461 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3683232461 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3683232461 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3345414415 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 3345414415 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3345414415 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3345414415 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3983111032 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 3983111032 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3983111032 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3983111032 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3892283786 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 3892283786 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3892283786 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3892283786 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 3254587169 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 3254587169 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 3254587169 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3254587169 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 2616890552 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 2616890552 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 2616890552 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 2616890552 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 1979193935 - Action 960421677 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations linked to this document.</source>
+          <target>Öffnet die mit diesem Beleg verknüpften Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 1979193935 - Action 960421677 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 1979193935 - Action 4148988817 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Checks that the VAT exemption declarations on this document are valid.</source>
+          <target>Prüft, ob die Umsatzsteuerbefreiungserklärungen in diesem Beleg gültig sind.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 1979193935 - Action 4148988817 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Verify VAT Exemptions</source>
           <target>MwSt.-Befreiungen prüfen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 2148102958 - Action 2914028689 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations registered for the selected customer.</source>
+          <target>Öffnet die für den ausgewählten Debitor registrierten Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 2148102958 - Action 2914028689 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 1510406341 - Action 2914028689 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations registered for this customer.</source>
+          <target>Öffnet die für diesen Debitor registrierten Umsatzsteuerbefreiungserklärungen.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 1510406341 - Action 2914028689 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
         </trans-unit>
+        <trans-unit id="PageExtension 872709724 - Action 2914028689 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations registered for this vendor.</source>
+          <target>Öffnet die für diesen Kreditor registrierten Umsatzsteuerbefreiungserklärungen.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 872709724 - Action 2914028689 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
           <target>MwSt.-Befreiungen</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 235013107 - Action 2914028689 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT exemption declarations registered for the selected vendor.</source>
+          <target>Öffnet die für den ausgewählten Kreditor registrierten Umsatzsteuerbefreiungserklärungen.</target>
         </trans-unit>
         <trans-unit id="PageExtension 235013107 - Action 2914028689 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemptions</source>
@@ -2611,13 +3451,33 @@
           <source>Print</source>
           <target>Drucken</target>
         </trans-unit>
+        <trans-unit id="PageExtension 403922130 - Action 1513778958 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the VAT register PDF report for the selected registers.</source>
+          <target>Öffnet den PDF-Bericht zum MwSt.-Register für die ausgewählten Register.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 403922130 - Action 1513778958 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print VAT Registers</source>
           <target>MwSt.-Register drucken</target>
         </trans-unit>
+        <trans-unit id="PageExtension 403922130 - Action 2234337304 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Opens the grouped VAT register print report.</source>
+          <target>Öffnet den Bericht zum gruppierten Druck des MwSt.-Registers.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 403922130 - Action 2234337304 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Print VAT Register (Grouped)</source>
           <target>MwSt.-Register (gruppiert) drucken</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3956848273 - Change 1844012642 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT business posting group associated with this entry.</source>
+          <target>Gibt die mit diesem Posten verknüpfte MwSt.-Geschäftsbuchungsgruppe an.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3956848273 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier associated with this entry.</source>
+          <target>Gibt das mit diesem Posten verknüpfte MwSt.-Kennzeichen an.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1280877424 - Field 1219187711 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the Reverse Charge VAT % field.</source>
+          <target>Gibt den Wert des Felds „MwSt. % für Umkehrung der Steuerschuldnerschaft“ an.</target>
         </trans-unit>
         <trans-unit id="PageExtension 1223273239 - Control 2614126101 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies if VAT exemption should be ignored using this setup.</source>
@@ -2627,6 +3487,10 @@
           <source>Reverse Charge VAT %</source>
           <target>% MwSt. Reverse Charge</target>
         </trans-unit>
+        <trans-unit id="TableExtension 1280877424 - Field 725763032 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the Reverse Charge VAT Amount field.</source>
+          <target>Gibt den Wert des Felds „MwSt.-Betrag für Umkehrung der Steuerschuldnerschaft“ an.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 1280877424 - Field 725763032 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Reverse Charge VAT Amount</source>
           <target>Reverse Charge VAT Amount</target>
@@ -2635,9 +3499,17 @@
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 2556270658 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this document line.</source>
+          <target>Gibt an, ob die Prüfung der Umsatzsteuerbefreiung für diese Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 2556270658 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2556270658 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration applied to this document line.</source>
+          <target>Gibt die auf diese Belegzeile angewendete Umsatzsteuerbefreiungserklärung an.</target>
         </trans-unit>
         <trans-unit id="TableExtension 2556270658 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
@@ -2647,6 +3519,14 @@
           <source>The selected VAT Exemption does not apply to the current Customer.</source>
           <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Debitor.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 2556270658 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1918574041 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der Umsatzsteuerbefreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 2556270658 - Field 563575836 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>EOS VED OVPPG</source>
           <target>EOS VED OVPPG</target>
@@ -2655,49 +3535,137 @@
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
         </trans-unit>
+        <trans-unit id="TableExtension 1918574041 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der Umsatzsteuerbefreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 1918574041 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1918574041 - Change 1844012642 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT business posting group used to calculate VAT for this posted document line.</source>
+          <target>Gibt die MwSt.-Geschäftsbuchungsgruppe an, die zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1918574041 - Change 236064653 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT product posting group used to calculate VAT for this posted document line.</source>
+          <target>Gibt die MwSt.-Produktbuchungsgruppe an, die zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3831663892 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der Umsatzsteuerbefreiung für diese gebuchte Belegzeile erzwungen wird.</target>
         </trans-unit>
         <trans-unit id="TableExtension 3831663892 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
         </trans-unit>
+        <trans-unit id="TableExtension 3831663892 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der Umsatzsteuerbefreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 3831663892 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3831663892 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3193967275 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der Umsatzsteuerbefreiung für diese gebuchte Belegzeile erzwungen wird.</target>
         </trans-unit>
         <trans-unit id="TableExtension 3193967275 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
         </trans-unit>
+        <trans-unit id="TableExtension 3193967275 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der Umsatzsteuerbefreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 3193967275 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3193967275 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
         </trans-unit>
         <trans-unit id="TableExtension 1384903042 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration linked to this VAT entry.</source>
+          <target>Gibt die MwSt.-Befreiungserklärung an, die mit diesem MwSt.-Posten verknüpft ist.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 747206425 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 952633700 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the activity code associated with this VAT entry.</source>
+          <target>Gibt den Tätigkeitscode an, der diesem MwSt.-Posten zugeordnet ist.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 3792756061 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the customer or vendor on whose behalf this transaction was posted.</source>
+          <target>Gibt den Debitor oder Kreditor an, in dessen Namen diese Transaktion gebucht wurde.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 698931418 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT amount that is not deductible.</source>
+          <target>Gibt den nicht abzugsfähigen MwSt.-Betrag an.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 1940360449 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the portion of the VAT base that is not deductible.</source>
+          <target>Gibt den nicht abzugsfähigen Teil der MwSt.-Bemessungsgrundlage an.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 3192268718 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the date the VAT transaction occurred for VAT reporting.</source>
+          <target>Gibt das Datum an, an dem der MwSt.-Umsatz für die MwSt.-Meldung stattgefunden hat.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 747206425 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to classify this VAT entry.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Klassifizierung dieses MwSt.-Postens verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1853690636 - Field 454851672 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether this VAT identifier supplies the next year's VAT plafond.</source>
+          <target>Gibt an, ob dieses MwSt.-Kennzeichen das MwSt.-Plafond des nächsten Jahres bereitstellt.</target>
         </trans-unit>
         <trans-unit id="TableExtension 1853690636 - Field 454851672 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Supply Next Year Plafond</source>
           <target>Zulauf Plafond Folgejahr</target>
         </trans-unit>
+        <trans-unit id="TableExtension 1215994019 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 1215994019 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1215994019 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 1215994019 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 1215994019 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2936828549 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 2936828549 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2936828549 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration applied to this document line.</source>
+          <target>Gibt die MwSt.-Befreiungserklärung an, die auf diese Belegzeile angewendet wird.</target>
         </trans-unit>
         <trans-unit id="TableExtension 2936828549 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
@@ -2707,6 +3675,18 @@
           <source>The selected VAT Exemption does not apply to the current Customer.</source>
           <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Debitor.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 2936828549 - Change 1844012642 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT business posting group used to calculate VAT for this document line.</source>
+          <target>Gibt die MwSt.-Geschäftsbuchungsgruppe an, die zur Berechnung der MwSt. für diese Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2936828549 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3574525166 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 2936828549 - Field 563575836 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>EOS VED OVPPG</source>
           <target>EOS VED OVPPG</target>
@@ -2714,6 +3694,10 @@
         <trans-unit id="TableExtension 3574525166 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3574525166 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 3574525166 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
@@ -2727,17 +3711,37 @@
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 2299131932 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 2299131932 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2299131932 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 2299131932 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 2299131932 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 386042081 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 386042081 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 386042081 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration assigned to this document line.</source>
+          <target>Gibt die MwSt.-Befreiungserklärung an, die dieser Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 386042081 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
@@ -2747,6 +3751,18 @@
           <source>The selected VAT Exemption does not apply to the current Vendor.</source>
           <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Lieferanten.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 386042081 - Change 1844012642 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT business posting group used to calculate VAT for this document line.</source>
+          <target>Gibt die MwSt.-Geschäftsbuchungsgruppe an, die zur Berechnung der MwSt. für diese Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 386042081 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1023738698 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 386042081 - Field 563575836 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>EOS VED OVPPG</source>
           <target>EOS VED OVPPG</target>
@@ -2754,6 +3770,10 @@
         <trans-unit id="TableExtension 1023738698 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 1023738698 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 1023738698 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
@@ -2767,25 +3787,57 @@
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 4043312760 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 4043312760 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 4043312760 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 4043312760 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 4043312760 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3743434189 - Field 3555836978 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the VAT exemption check is forced for this posted document line.</source>
+          <target>Gibt an, ob die Prüfung der MwSt.-Befreiung für diese gebuchte Belegzeile erzwungen wird.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 3743434189 - Field 3555836978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Force VAT Exemption</source>
           <target>MwSt.-Befreiung erzwingen</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3743434189 - Field 3803707464 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT exemption declaration entry associated with this posted document line.</source>
+          <target>Gibt den Eintrag der MwSt.-Befreiungserklärung an, der dieser gebuchten Belegzeile zugeordnet ist.</target>
         </trans-unit>
         <trans-unit id="TableExtension 3743434189 - Field 3803707464 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Exemption No.</source>
           <target>MwSt.-Befreiungsnr.</target>
         </trans-unit>
+        <trans-unit id="TableExtension 3743434189 - Change 2534656220 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT identifier used to calculate VAT for this posted document line.</source>
+          <target>Gibt das MwSt.-Kennzeichen an, das zur Berechnung der MwSt. für diese gebuchte Belegzeile verwendet wird.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 86163510 - Field 2614126101 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies if VAT exemption should be ignored using this setup.</source>
+          <target>Gibt an, ob die MwSt.-Exeption mit diesem Setup ignoriert werden soll.</target>
+        </trans-unit>
         <trans-unit id="TableExtension 86163510 - Field 2614126101 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Ignore VAT Exemption</source>
           <target>Ignorieren der Mehrwertsteuerbefreiung</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 2144816086 - Field 513532385 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the VAT specification of the involved customer or vendor to link transactions made for this record with the appropriate general ledger account according to the VAT posting setup.</source>
+          <target>Gibt die MwSt.-Erklärung des beteiligten Debitors oder Kreditors an, um Transaktionen für diesen Datensatz mit dem entsprechenden Sachkonto entsprechend der MwSt.-Buchungsmatrix Einrichtung zu verknüpfen.</target>
         </trans-unit>
         <trans-unit id="TableExtension 2144816086 - Field 513532385 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>VAT Bus. Posting Group</source>
@@ -2824,12 +3876,20 @@
           <target>Monatliche</target>
         </trans-unit>
         <trans-unit id="Report 3911460565 - NamedType 3477590040" translate="yes" size-unit="char" xml:space="preserve">
-          <source>There are entries in the previous period that were not printed.\</source>
-          <target>Es gibt Posten in der vorherigeren Periode die nicht gedruckt wurden.\</target>
+          <source>There are entries in the previous period that were not printed.\First VAT entry found: %1 %2, %3 %4, %5 %6</source>
+          <target>Es gibt Posten in der vorherigeren Periode die nicht gedruckt wurden.\Erstes MwSt Auftreten des Posten: %1 %2, %3 %4, %5 %6</target>
         </trans-unit>
         <trans-unit id="Codeunit 1846124879 - NamedType 1213427492" size-unit="char" translate="yes" xml:space="preserve">
           <source>The customer cannot be changed because the document contains one or more lines that are valid for VAT Exemption %1. Delete those lines before changing the customer.</source>
           <target>Der Kunde kann nicht geändert werden, da das Dokument eine oder mehrere Zeilen enthält, die für die Mehrwertsteuerbefreiung %1 gültig sind. Löschen Sie diese Zeilen, bevor Sie den Kunden ändern.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 1846124879 - Method 249118604 - NamedType 2303190706" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected VAT Exemption does not apply to the current Customer.</source>
+          <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Debitor.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2426106004 - Method 249118604 - NamedType 3750027638" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The selected VAT Exemption does not apply to the current Customer.</source>
+          <target>Die ausgewählte Mehrwertsteuerbefreiung gilt nicht für den aktuellen Debitor.</target>
         </trans-unit>
         <trans-unit id="Codeunit 1664094146 - NamedType 1974583900" size-unit="char" translate="yes" xml:space="preserve">
           <source>The vendor cannot be changed because the document contains one or more lines that are valid for VAT Exemption %1. Delete those lines before changing the vendor.</source>
