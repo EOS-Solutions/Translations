@@ -33,6 +33,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2903840611 - NamedType 1563107526" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 %2 is blocked.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - NamedType BankAccountBlockedErr</note>
+        </trans-unit>
+        <trans-unit id="Table 2903840611 - NamedType 1060944478" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You cannot change the Bank Account No. because there are customer transfer bill lines associated to this customer transfer bill header.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - NamedType BankAccountErr</note>
+        </trans-unit>
         <trans-unit id="Table 2903840611 - NamedType 1004168115" size-unit="char" translate="yes" xml:space="preserve">
           <source>You cannot change the Beneficiary Value Date because there are customer transfer bill lines associated to this customer transfer bill header.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -92,6 +102,16 @@
           <source>Credit Transfer Cumulative Debit</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - Field EOS Credit Transfer Cum. Debit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2903840611 - Field 797310625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit Transfer Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - Field EOS Credit Transfer Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2903840611 - Field 797310625 - Method 2126772001 - NamedType 916947527" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the bank account %1 of the customer %2 %3 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Header - Field EOS Credit Transfer Type - Method OnValidate - NamedType InstantCustomerBankAccErr</note>
         </trans-unit>
         <trans-unit id="Table 2903840611 - Field 1503443540 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Exported to file</source>
@@ -177,6 +197,11 @@
           <source>Customer Bank Acc. No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Line - Field Customer Bank Acc. No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 22211772 - Field 3102131854 - Method 2126772001 - NamedType 529955236" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the customer bank account %1 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Cust. Transfer Bill Line - Field Customer Bank Acc. No. - Method OnValidate - NamedType InstantCustBankAccErr</note>
         </trans-unit>
         <trans-unit id="Table 22211772 - Field 253274036 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer Bill No.</source>
@@ -312,6 +337,11 @@
           <source>Currency Code</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS Posted Cust. Tr. Bill Hdr. - Field Currency Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2219122728 - Field 797310625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Credit Transfer Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS Posted Cust. Tr. Bill Hdr. - Field EOS Credit Transfer Type - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2219122728 - Field 1503443540 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Exported to file</source>
@@ -538,6 +568,21 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method OnBeforeInsertPaymentExportData - NamedType InvoiceLbl</note>
         </trans-unit>
+        <trans-unit id="Codeunit 830595890 - Method 4278907469 - NamedType 837344339" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the posting date must be today.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method SEPA CT-Check Line_OnAfterCheckGenJnlLine - NamedType InstantTransferDateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 830595890 - Method 4278907469 - NamedType 609356748" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the bank account %1 of the vendor %2 %3 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method SEPA CT-Check Line_OnAfterCheckGenJnlLine - NamedType InstantVendBankAccErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 830595890 - Method 4278907469 - NamedType 529955236" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the bank account %1 of the customer %2 %3 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method SEPA CT-Check Line_OnAfterCheckGenJnlLine - NamedType InstantCustBankAccErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 830595890 - Method 4000578893 - NamedType 885110970" size-unit="char" translate="yes" xml:space="preserve">
           <source>The amount must be positive.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -552,6 +597,11 @@
           <source>Only transactions in euro (EUR) are allowed, because the %1 bank account is set up to use the %2 export format.</source>
           <note from="Developer" annotates="general" priority="2">%1= bank account No, %2 export format; Example: Only transactions in euro (EUR) are allowed, because the GIRO bank account is set up to use the SEPACT export format.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method SEPACTCheckLine_OnBeforeCheckGenJnlLine - NamedType EuroCurrErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 830595890 - Method 2945563359 - NamedType 4155639030" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the bank account %1 of the vendor %2 %3 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS Bank Files Export Handler - Method VendorBillLine_OnBeforeInsertEvent - NamedType InstantVendBankAccManualErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2363666059 - NamedType 4128705988" size-unit="char" translate="yes" xml:space="preserve">
           <source>No subscription for %1 present!</source>
@@ -998,6 +1048,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS Cust. Transfer Bill Card - Control EOS Credit Transfer Cum. Debit - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 504306158 - Control 797310625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether this is an ordinary or instant credit transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS Cust. Transfer Bill Card - Control EOS Credit Transfer Type - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 504306158 - Control 971131010 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the date when the bill is created.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1378,6 +1433,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS Manual Cust. Payment Line - Action InsertLine - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 621546780 - Action 241994019 - Method 1377591017 - NamedType 529955236" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For instant credit transfers, the customer bank account %1 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS Manual Cust. Payment Line - Action InsertLine - Method OnAction - NamedType InstantCustBankAccErr</note>
+        </trans-unit>
         <trans-unit id="Page 621546780 - Action 3383493608 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Process</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1652,6 +1712,11 @@
           <source>Specifies the Beneficiary Value Date.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS Posted Cust. Tr. Bill Card - Control Beneficiary Value Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2054431940 - Control 797310625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether this is an ordinary or instant credit transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS Posted Cust. Tr. Bill Card - Control EOS Credit Transfer Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2054431940 - Control 971131010 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the date that the Posted customer bill list is created.</source>
@@ -2523,10 +2588,20 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123334 - Control EOS Credit Transfer Cum. Debit - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 3023010517 - Control 797310625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2663019695">
+          <source>Specifies whether this is an ordinary or instant credit transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123334 - Control EOS Credit Transfer Type - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3660707134 - Control 3812388078 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 242100862">
           <source>Specify whether the beneficiary of the payment is a vendor, a G/L account, or a bank account.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123335 - Control EOS Beneficiary Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3660707134 - Control 797310625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 242100862">
+          <source>Specifies whether this is an ordinary or instant credit transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123335 - Control EOS Credit Transfer Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 1747617283 - Control 921335466 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2599854480">
           <source>Specifies the Bank Charges</source>
@@ -2617,6 +2692,16 @@
           <source>Specifies whether the bank file for payments by bank transfer should have the cumulative debit on the bank statement (Ref. TAG BtchBookg)</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123337 - Control EOS Credit Transfer Cum. Debit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2385313900 - Control 797310625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1828546621">
+          <source>Specifies whether this is an ordinary or instant credit transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123337 - Control EOS Credit Transfer Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1278829689 - Control 883927296 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 697379313">
+          <source>Specifies whether the vendor bank account supports SEPA Instant Credit Transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123338 - Control EOS SEPA Instant Credit Trans. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 1278829689 - Control 3209415478 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 697379313">
           <source>Transferee</source>
@@ -2717,6 +2802,11 @@
           <source>Export RIBA to file</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123341 - Change ExportIssuedBillToFloppyFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 419336278 - Control 883927296 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2603476233">
+          <source>Specifies whether the customer bank account supports SEPA Instant Credit Transfer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS005 PageExt18123342 - Control EOS SEPA Instant Credit Trans. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="TableExtension 278821350 - Field 639471373 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4148176377">
           <source>UIC Country Code</source>
@@ -2858,6 +2948,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123333 - Field EOS Reason CVS - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 2660698795 - Change 943996694 - Method 3059879501 - NamedType 3911045663" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 2660698795">
+          <source>For instant credit transfers, the vendor bank account %1 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123333 - Change Vendor Bank Acc. No. - Method OnAfterValidate - NamedType InstantVendorBankAccErr</note>
+        </trans-unit>
         <trans-unit id="TableExtension 2023002178 - Field 1434097083 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1825092972">
           <source>Amount to Pay (LCY)</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -2953,6 +3048,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123335 - Field EOS Credit Transfer Cum. Debit - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 1385305561 - Field 797310625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1862904868">
+          <source>Credit Transfer Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123335 - Field EOS Credit Transfer Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1385305561 - Field 797310625 - Method 2126772001 - NamedType 3911045663" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 1385305561">
+          <source>For instant credit transfers, the bank account %1 of the vendor %2 %3 must have SEPA Instant Credit Transfer enabled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123335 - Field EOS Credit Transfer Type - Method OnValidate - NamedType InstantVendorBankAccErr</note>
+        </trans-unit>
         <trans-unit id="TableExtension 1385305561 - Change 4198939294 - Method 3279464882 - NamedType 2107753250" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 1385305561">
           <source>You cannot set a Currency Code because there are lines with Withholding Tax Amount in the bill.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -2962,6 +3067,11 @@
           <source>Beneficiary Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123336 - Field EOS Beneficiary Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 747608944 - Field 797310625 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3560086835">
+          <source>Credit Transfer Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123336 - Field EOS Credit Transfer Type - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 109912327 - Method 1206637924 - NamedType 560954013" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 109912327">
           <source>The details of the bank will be cleaned. Confirm ?</source>
@@ -2977,6 +3087,11 @@
           <source>Credit Transfer</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123337 - Field EOS Credit Transfer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 109912327 - Field 883927296 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4231435149">
+          <source>SEPA Instant Credit Transfer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123337 - Field EOS SEPA Instant Credit Trans. - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 109912327 - Field 2530828613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4231435149">
           <source>Transferee Country/Region Code</source>
@@ -3043,6 +3158,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123338 - Field EOS Credit Transfer - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 3129486389 - Field 883927296 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 785108357">
+          <source>SEPA Instant Credit Transfer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS005 TableExt18123339 - Field EOS SEPA Instant Credit Trans. - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Enum 3812388078 - EnumValue 1682139193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Bank Account</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -3057,6 +3177,16 @@
           <source>Vendor</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS Beneficiary Type - EnumValue Vendor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 797310625 - EnumValue 2518952573 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instant</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS Credit Transfer Type - EnumValue Instant - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 797310625 - EnumValue 153631080 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ordinary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS Credit Transfer Type - EnumValue Ordinary - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3756234243 - EnumValue 4259830144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open</source>
