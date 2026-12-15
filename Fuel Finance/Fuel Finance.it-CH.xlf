@@ -399,15 +399,15 @@
         </trans-unit>
         <trans-unit id="Table 4278310066 - Field 487419971 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Delivery Place Post Code</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Table 4278310066 - Field 741328822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Delivery Place Street No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Table 4278310066 - Field 1570636767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Delivery Place Trader ID</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Table 4278310066 - Field 328540646 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>New Delivery Place Address</source>
@@ -6220,6 +6220,18 @@
           <target>Nomenclatura combinata</target>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Tariff No. - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 3133491120 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Quantità documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field Document Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 953730804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Unità di misura documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field Document Unit of Measure - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1593753621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Inbound CTD Journal Line</source>
           <target>Riga reg. DMF in-entrata</target>
@@ -10304,11 +10316,17 @@
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType NotPostedErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 1084110971" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Change destination document (DE813) created for Entry No. %1.</source>
-          <target>Documento di modifica destinazione (DE813) creato per il Nr. Movimento %1.</target>
-          <note from="Developer" annotates="general" priority="2">%1 = param1</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType ChangeDestCreatedMsg</note>
+        <trans-unit id="Codeunit 1680984637 - Method 3227834788 - NamedType 2145290342" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change destination communication %1 (CTD %2) was created for parent CTD %3. Current status: %4. Open it now?</source>
+          <target>Comunicazione di cambio destinazione %1 (CTD %2) creata dal CTD padre %3. Stato attuale: %4. Vuoi aprirla ora?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = message code, %2 = new CTD entry no., %3 = parent CTD entry no., %4 = current status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ShowChangeDestinationResult - NamedType CreatedPromptQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 3227834788 - NamedType 884914171" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change destination communication %1 (CTD %2) was created for parent CTD %3, but processing failed. Current status: %4. Open it to review the log?</source>
+          <target>La comunicazione di cambio destinazione %1 (CTD %2) è stata creata dal CTD padre %3, ma l'elaborazione non è riuscita. Stato attuale: %4. Vuoi aprirla per consultare il log?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = message code, %2 = new CTD entry no., %3 = parent CTD entry no., %4 = current status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ShowChangeDestinationResult - NamedType FailedPromptQst</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 3442838395" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination: the parent document ADM Status must be "e-Das Received" or "Change Locations". Current status: %1.</source>
@@ -10332,12 +10350,6 @@
           <target>Impossibile modificare la destinazione (DE813): esiste già un rapporto di ricezione (DE818) per il Nr. Movimento %1. Il ciclo di vita DAS è chiuso.</target>
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType DE818ExistsErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 1387564370" size-unit="char" translate="yes" xml:space="preserve">
-          <source>A manual destination cannot be used in the automated 813 flow. Select a customer and ship-to address or a configured location.</source>
-          <target>Non è possibile utilizzare una destinazione manuale nel flusso 813 automatizzato. Selezionare un cliente e un indirizzo di spedizione oppure un'ubicazione configurata.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType ManualDestinationUnsupportedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 1022146444" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination: no parent eAD document found with Entry No. %1.</source>
@@ -10368,12 +10380,6 @@
           <target>Il documento correlato %1 deve essere registrato (nessuna spedizione registrata trovata).</target>
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeEadDestination - NamedType NotPostedErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 1084110971" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Change destination document (IE813) created for Entry No. %1.</source>
-          <target>Documento di modifica destinazione (IE813) creato per il Nr. Movimento %1.</target>
-          <note from="Developer" annotates="general" priority="2">%1 = param1</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeEadDestination - NamedType ChangeDestCreatedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 3442838395" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination (IE813): the parent document ADM Status must be "e-Das Received" or "Change Locations". Current status: %1.</source>
@@ -10496,7 +10502,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialEadErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 2874203187 - NamedType 3386124178" size-unit="char" translate="yes" xml:space="preserve">
-          <source>A change to a deposit destination must include the complete quantity on every source line.</source>
+          <source>A change to a deposit destination must include the complete quantity on every source line. Source line %1 has %2 redirected and %3 available (base units).</source>
           <target>Una modifica a una destinazione di deposito deve includere la quantità completa di ogni riga di origine.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialDepositErr</note>
@@ -10586,7 +10592,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 2320076451 - Method 3610019188 - NamedType 3141782899" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD entry no. %1 cannot be aborted because child CTD entry no. %2 is in status %3.</source>
-          <target>Impossibile abortire il CTD n. %1 perché il CTD figlio n. %2 è nello stato %3.</target>
+          <target>Impossibile abortire il DMF n. %1 perché il DMF figlio n. %2 è nello stato %3.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Parent Entry No., %2 = Child Entry No., %3 = Child Status</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Create - Method CheckChildDocumentsCanBeAborted - NamedType ChildNotAbortedErr</note>
         </trans-unit>
@@ -10646,7 +10652,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 2320076451 - Method 2949279038 - NamedType 2798383400" size-unit="char" translate="yes" xml:space="preserve">
           <source>Reserve CTD No. %1 is still in status %2.</source>
-          <target>La CTD di riserva n. %1 è ancora nello stato %2.</target>
+          <target>La DMF di riserva n. %1 è ancora nello stato %2.</target>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = CTD status</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Create - Method CreateYesNo - NamedType FallbackInProgressLbl</note>
         </trans-unit>
@@ -10658,7 +10664,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 2320076451 - Method 4091755753 - NamedType 3488974364" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fallback DAS for CTD entry no. %1 cannot be split because it has %2 linked source lines and %3 DAS item lines.</source>
-          <target>Il DAS di riserva per il movimento CTD n. %1 non può essere suddiviso perché contiene %2 righe di origine collegate e %3 righe articolo DAS.</target>
+          <target>Il DAS di riserva per il movimento DMF n. %1 non può essere suddiviso perché contiene %2 righe di origine collegate e %3 righe articolo DAS.</target>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = linked source line count, %3 = DAS item line count</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Create - Method MapFallbackLineDetailLinksToDASItems - NamedType FallbackLineCountMismatchErr</note>
         </trans-unit>
@@ -11379,13 +11385,13 @@
         </trans-unit>
         <trans-unit id="Codeunit 2044773125 - NamedType 3614864877" size-unit="char" translate="yes" xml:space="preserve">
           <source>The document cannot be modified. Reason: %1 Blocking CTD entries: %2.</source>
-          <target>Impossibile modificare il documento. Motivo: %1 Voci CTD bloccanti: %2.</target>
+          <target>Impossibile modificare il documento. Motivo: %1 Voci DMF bloccanti: %2.</target>
           <note from="Developer" annotates="general" priority="2">%1 = reason, %2 = CTD entry numbers</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Editing - NamedType CannotModifyDocumentErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2044773125 - NamedType 2636344435" size-unit="char" translate="yes" xml:space="preserve">
           <source>A linked CTD is completed and the logistics data must remain unchanged.</source>
-          <target>Un CTD collegato è completato e i dati logistici devono rimanere invariati.</target>
+          <target>Un DMF collegato è completato e i dati logistici devono rimanere invariati.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Editing - NamedType CompletedCtdLockReason</note>
         </trans-unit>
@@ -11403,13 +11409,13 @@
         </trans-unit>
         <trans-unit id="Codeunit 2044773125 - NamedType 1260148773" size-unit="char" translate="yes" xml:space="preserve">
           <source>No linked CTD.</source>
-          <target>Nessun CTD collegato.</target>
+          <target>Nessun DMF collegato.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Editing - NamedType NoLinkedCtdTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 2044773125 - NamedType 1644461593" size-unit="char" translate="yes" xml:space="preserve">
           <source>A linked CTD has passed the source-data recovery step and the logistics data must remain unchanged.</source>
-          <target>Un CTD collegato ha superato la fase di recupero dei dati sorgente e i dati logistici devono rimanere invariati.</target>
+          <target>Un DMF collegato ha superato la fase di recupero dei dati sorgente e i dati logistici devono rimanere invariati.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Editing - NamedType RecoveredDataCtdLockReason</note>
         </trans-unit>
@@ -11437,7 +11443,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 351134396 - Method 4184784543 - NamedType 2051207863" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD data validation failed for document %1. Correct the validation errors before releasing the document.</source>
-          <target>La convalida dei dati CTD non è riuscita per il documento %1. Correggere gli errori di convalida prima di rilasciare il documento.</target>
+          <target>La convalida dei dati DMF non è riuscita per il documento %1. Correggere gli errori di convalida prima di rilasciare il documento.</target>
           <note from="Developer" annotates="general" priority="2">%1 is the document number.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Field Subscriber - Method ValidateCTDDataOnRelease - NamedType CTDDataValidationErr</note>
         </trans-unit>
@@ -11554,7 +11560,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 510670001 - Method 438862732 - NamedType 385299901" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fallback DAS entry no. %1 has invalid item range %2-%3.</source>
-          <target>Il DAS di riserva con movimento CTD n. %1 ha un intervallo di articoli non valido: %2-%3.</target>
+          <target>Il DAS di riserva con movimento DMF n. %1 ha un intervallo di articoli non valido: %2-%3.</target>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = first item no., %3 = last item no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Line Detail Mgt. - Method MakeFallbackCtdEffective - NamedType InvalidFallbackSegmentErr</note>
         </trans-unit>
@@ -11702,7 +11708,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 2454022793 - Method 4184784543 - NamedType 2051207863" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD data validation failed for document %1. Correct the validation errors before releasing the document.</source>
-          <target>La convalida dei dati CTD non è riuscita per il documento %1. Correggere gli errori di convalida prima di rilasciare il documento.</target>
+          <target>La convalida dei dati DMF non è riuscita per il documento %1. Correggere gli errori di convalida prima di rilasciare il documento.</target>
           <note from="Developer" annotates="general" priority="2">%1 is the document number.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Customs Travel Doc Sub - Method ValidateCTDDataOnRelease - NamedType CTDDataValidationErr</note>
         </trans-unit>
@@ -11923,7 +11929,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 1486991768 - NamedType 2919755844" size-unit="char" translate="yes" xml:space="preserve">
           <source>Deposit account location %1 cannot be used while the CTD feature is deactivated.</source>
-          <target>L'ubicazione conto deposito %1 non può essere utilizzata quando la funzionalità CTD è disattivata.</target>
+          <target>L'ubicazione conto deposito %1 non può essere utilizzata quando la funzionalità DMF è disattivata.</target>
           <note from="Developer" annotates="general" priority="2">%1 = Location Code</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Deposit Account Mgt - NamedType DepositLocationNotEnabledErr</note>
         </trans-unit>
@@ -11961,7 +11967,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 1486991768 - Method 1860164540 - NamedType 2553789969" size-unit="char" translate="yes" xml:space="preserve">
           <source>The deposit account cannot be set up on a location while the CTD feature is deactivated.</source>
-          <target>Il conto deposito non può essere impostato su una ubicazione mentre la funzione CTD è disattivata.</target>
+          <target>Il conto deposito non può essere impostato su una ubicazione mentre la funzione DMF è disattivata.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Deposit Account Mgt - Method Location_OnAfterValidate_DepositAccContractor - NamedType CTDNotActiveErr</note>
         </trans-unit>
@@ -11972,7 +11978,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 1486991768 - Method 3386888193 - NamedType 2553789969" size-unit="char" translate="yes" xml:space="preserve">
           <source>The deposit account cannot be set up on a location while the CTD feature is deactivated.</source>
-          <target>Il conto deposito non può essere impostato su una ubicazione mentre la funzione CTD è disattivata.</target>
+          <target>Il conto deposito non può essere impostato su una ubicazione mentre la funzione DMF è disattivata.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Deposit Account Mgt - Method Location_OnAfterValidate_DepositAccountType - NamedType CTDNotActiveErr</note>
         </trans-unit>
@@ -12008,79 +12014,79 @@
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 545459256" size-unit="char" translate="yes" xml:space="preserve">
           <source>Certificate Files (*.pfx;*.p12)|*.pfx;*.p12|All Files (*.*)|*.*</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 4036820363" size-unit="char" translate="yes" xml:space="preserve">
           <source>Select the ADM certificate file (.pfx / .p12)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 4012344453" size-unit="char" translate="yes" xml:space="preserve">
           <source>Certificate uploaded successfully: %1</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 2083611022" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD/EAD created from Sales Order %1.\CTD Entry No.: %2\Type: %3\Status: %4</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 1857367767" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test environment has been cleaned up. All setup data has been removed.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 2563560353" size-unit="char" translate="yes" xml:space="preserve">
           <source>All EAD 815 test data has been cleaned up.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 2021645317" size-unit="char" translate="yes" xml:space="preserve">
           <source>EAD 815 test data created successfully.\Sales Order: %1\Customer: %2\Item: %3\Location: %4</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 3086248115" size-unit="char" translate="yes" xml:space="preserve">
           <source>No CTD document found for Sales Order %1.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 3203099930" size-unit="char" translate="yes" xml:space="preserve">
           <source>No test data found. Please generate test data first.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 4150713841" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Order %1 status: %2. Must be Released before creating CTD.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 3103172710" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Order %1 released successfully.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 469809907" size-unit="char" translate="yes" xml:space="preserve">
           <source>Real test environment configured with ADM SOAP Test transport. Certificate uploaded. You can now run the EAD test flow.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 1991702174" size-unit="char" translate="yes" xml:space="preserve">
           <source>HandleResponse result: Success=%1, ARC=%2, SeqNo=%3</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 3566830967" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Flow Step advanced. Current status: %1</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 2873187275" size-unit="char" translate="yes" xml:space="preserve">
           <source>HandleTokenResponse result: Success=%1, IUT=%2</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 50789343" size-unit="char" translate="yes" xml:space="preserve">
           <source>IE815 XML generated and downloaded successfully.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - NamedType 3242831402" size-unit="char" translate="yes" xml:space="preserve">
           <source>XML content generated. Size: %1 bytes.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - Method 1331909299 - NamedType 2019215114" size-unit="char" translate="yes" xml:space="preserve">
           <source>GetSchema result: Found=%1, Schema size=%2 bytes</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3224539801 - Method 4202101669 - NamedType 1257772195" size-unit="char" translate="yes" xml:space="preserve">
           <source>GetTransportServiceId returns: %1</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3892123997 - Method 2040107929 - NamedType 1639018069" size-unit="char" translate="yes" xml:space="preserve">
           <source>ADM Error %1: %2</source>
@@ -12559,7 +12565,7 @@
         </trans-unit>
         <trans-unit id="Codeunit 2366703262 - NamedType 16567166" size-unit="char" translate="yes" xml:space="preserve">
           <source>Mock: DE815 XML payload replaced with known-working version (DE815_63449_1).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 3230865453 - NamedType 499173098" size-unit="char" translate="yes" xml:space="preserve">
           <source>Verify the field value complies with EAD/EDAS requirements.</source>
@@ -13201,6 +13207,18 @@
           <note from="Developer" annotates="general" priority="2">%1 = Customer number</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType ReleasedCustomerShipToWriteErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2798390011 - NamedType 2803032793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the reductions for an existing customer before entering a reduction.</source>
+          <target>Aprire le riduzioni di un cliente esistente prima di inserirne una.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType CustomerReductionContextErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2798390011 - NamedType 1811107052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reductions cannot be changed for released customers. Reopen the customer first.</source>
+          <target>Non è possibile modificare le riduzioni dei clienti rilasciati. Riaprire prima il cliente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType ReleasedCustomerReductionWriteErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 495779719 - Method 2669401678 - NamedType 2465987912" size-unit="char" translate="yes" xml:space="preserve">
           <source>Activate '%1' on %2</source>
           <target>Attiva '%1' su %2</target>
@@ -13505,31 +13523,31 @@
         </trans-unit>
         <trans-unit id="Codeunit 1282128155 - NamedType 3692121872" size-unit="char" translate="yes" xml:space="preserve">
           <source>Creating</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 1282128155 - NamedType 4202296303" size-unit="char" translate="yes" xml:space="preserve">
           <source>Posting</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 1282128155 - Method 359261301 - NamedType 2568225563" size-unit="char" translate="yes" xml:space="preserve">
           <source>Inventory Valuation disabled in Petroliferous Setup</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 520616556 - NamedType 3692121872" size-unit="char" translate="yes" xml:space="preserve">
           <source>Creating</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 520616556 - NamedType 4202296303" size-unit="char" translate="yes" xml:space="preserve">
           <source>Posting</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 520616556 - NamedType 1634366168" size-unit="char" translate="yes" xml:space="preserve">
           <source>Release</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Codeunit 520616556 - NamedType 542370130" size-unit="char" translate="yes" xml:space="preserve">
           <source>Reopen</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 1268616096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>ADM-EDI Reason Codes</source>
@@ -15185,7 +15203,7 @@
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 331094305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Net Weight</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 1478443645 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the number of packages.</source>
@@ -15239,7 +15257,7 @@
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 2704404533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Quantity</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 3748021935 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the number of sub-details related to the selected item.</source>
@@ -22526,419 +22544,419 @@
         </trans-unit>
         <trans-unit id="Page 2801478795 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>EAD 815 Test Console</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3992534069 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>EAD Header (after CTD creation)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3409358591 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The consignor excise number populated from Deposit Profile.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3409358591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Consignor Excise No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2002734761 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Name of the dispatching trader from Company Information.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2002734761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Dispatch Trader</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 970547019 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Driver name populated by event subscriber.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 970547019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Driver</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 309813033 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Guarantor type for the movement guarantee.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 309813033 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Guarantor Type</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1925137652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Transport mode set on the Sales Order.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1925137652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Transport Mode</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3643250056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Mock Response Settings</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2740551636 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Enter the password for the .pfx/.p12 certificate file before using Upload Certificate or Setup Real Environment actions.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2740551636 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Certificate Password</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1016498954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Controls the mock RetrieveResult outcome. ON = Esito 200: processing completed successfully (returns ARC and PDF). OFF = Esito 502: document rejected by customs authorities.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1016498954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Mock: Accept Retrieve Result</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1323255784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Controls the mock SendDocument outcome. ON = Esito 20: request accepted for async processing (returns IUT token). OFF = Esito 99: validation error, document rejected.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1323255784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Mock: Accept Send Request</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 608540918 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the Service Configuration code with Aruba signing credentials. Set together with Use Real Signing to sign the EAD XML with a real Aruba digital signature.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 608540918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sign. Provider Config.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2256234924 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>When enabled, uses the Aruba signing provider with the specified Service Configuration. Can be used with mock transport to test signing independently.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2256234924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Use Real Signing (Aruba)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3385643924 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>When enabled, uses the real ADM SOAP Test endpoint instead of Mock. Enable only if you have real ADM test credentials configured in CTD Setup.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3385643924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Use Real Transport (ADM SOAP Test)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3399340224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Order Details</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3689535207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The customer used in the test Sales Order.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3689535207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 332802016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The fuel item used in the test Sales Order.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 332802016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Item No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 39415292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The warehouse location used for the shipment.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 39415292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Location Code</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3430512774 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The responsibility center with CTD Setup.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3430512774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Responsibility Center</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 472626167 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The vehicle assigned to the Sales Order.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 472626167 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Vehicle</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 583923399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Log</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 166774738 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shows the last test execution output.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 166774738 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Output</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3692365350 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Status</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3955722840 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Entry No. of the created CTD/EAD document.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3955722840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Entry No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2522154287 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Current flow step of the CTD document.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2522154287 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Flow Status</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 573443811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The type of the created CTD document (should be E-AD).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 573443811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Type</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3426627628 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Indicates if mock test data is currently loaded.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 3426627628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Data Available</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2579675396 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Current status of the Sales Order (must be Released before CTD creation).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 2579675396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Order Status</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1583619111 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Sales Order number created for testing.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Control 1583619111 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales Order No.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3633869752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Response Testing</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 170934095 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Tests HandleResponse with a mock response containing ARC number, sequence, and PDF.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 170934095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test ARC Response</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 277072764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Tests HandleTokenResponse with a mock error SOAP response (esito 99).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 277072764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Token Response (Error)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1560530875 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Tests HandleTokenResponse with a mock successful SOAP response (esito 20).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1560530875 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Token Response (OK)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1125777186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>0. Real Test Setup</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2205446767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Removes all setup data created for testing: CTD Setup, Deposit Profile, Fuel Setup flags, and test data.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2205446767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cleanup Test Env.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3977572788 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Creates all test data, switches transport to ADM SOAP Test, and prompts you to upload the .pfx certificate. Enter the certificate password in the field above before running this action.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3977572788 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Setup Real Test Env.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1416426252 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Uploads a .pfx/.p12 certificate to the global CTD Setup for real ADM SOAP communication. Enter the certificate password in the field above before running this action.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1416426252 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Upload Certificate</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 727404968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>1. Setup</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1652112876 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Deletes all test data (CTD, DAS records, etc.). Sales Order remains.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1652112876 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cleanup All Data</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 897577811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Creates Customer, Item (OLIMOP deposit for E-AD), Sales Order with all required setup data.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 897577811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>1. Generate Test Data</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2967517294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Opens the Sales Order page to inspect or modify it before proceeding.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2967517294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open Sales Order</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 328238763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>2. Release</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1165982305 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Releases the Sales Order. Required before CTD creation.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1165982305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>2. Release Sales Order</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1932418702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>3. Create CTD</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3784343905 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Creates the CTD/EAD from the Sales Order. Uses the same production code as the "Create Transport Document" action. Since the Deposit Profile is OLIMOP, it creates an E-AD document.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3784343905 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>3. Create CTD (E-AD)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 820079687 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Opens the list of CTD documents linked to this Sales Order.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 820079687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>View CTD Entries</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1371820764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Opens the EAD Card page for the created CTD document.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1371820764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Open EAD Card</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1685588272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>4. Flow Steps</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2999552355 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Aborts the current CTD document, moving it from Error (or any status) to Aborted. No confirmation dialog is shown.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2999552355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Abort CTD</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1780219300 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Advances the CTD to the next flow step (one step at a time for debugging).</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1780219300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Advance One Step</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1732968774 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Runs the complete test: generates data → releases order → creates CTD → runs full flow. Uses mock response settings to simulate positive or negative responses.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1732968774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Run End-to-End (All Steps)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 747695652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Runs the full CTD flow with auto-continue: Data Uploaded → XML Generated → ... → Completed. Uses the production UpdateStatus method.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 747695652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Run Full Flow (Auto)</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3239558297 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Utilities</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3597963681 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shows a detailed summary of all test data.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3597963681 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Show Summary</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 354180273 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Tests that GetSchema loads the ie815 XSD schema.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 354180273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Schema Loading</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3167948863 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Tests that GetTransportServiceId returns invioIE815.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 3167948863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Test Transport Service ID</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2538548858 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>XML</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2894793807 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Generates the CD815A XML and downloads it as a file.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 2894793807 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Download XML</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1350251741 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Generates the CD815A XML and shows a size summary.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 2801478795 - Action 1350251741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Preview XML</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Page 1752430792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD eAD Item Sub-Details (FUF)</source>
@@ -23257,6 +23275,32 @@
           <source>Open CTD List</source>
           <target>Apri lista DMF</target>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action EOS112OpenCTDList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 2809835729 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exports the PDF attached to the accepted inbound DE801.</source>
+          <target>Esporta il PDF allegato al DE801 in entrata accettato.</target>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenAcceptedDE801Pdf - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 2809835729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Attached PDF</source>
+          <target>Esporta PDF allegato</target>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenAcceptedDE801Pdf - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 1002197418 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the customs travel document associated with the current journal line.</source>
+          <target>Apre il DMF associato alla riga corrente del giornale.</target>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenCurrentCTD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 1002197418 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open CTD</source>
+          <target>Apri DMF</target>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenCurrentCTD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Method 4243419113 - NamedType 1061121529" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The accepted PDF for this inbound DE801 is not available.</source>
+          <target>Il PDF accettato per questo DE801 in entrata non è disponibile.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Method ExportAcceptedDE801Pdf - NamedType FileNotAvailableErr</note>
         </trans-unit>
         <trans-unit id="Page 3161527926 - Action 1021998513 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Downloads the CTD of the selected lines from the customs authority system.</source>
@@ -33081,7 +33125,7 @@
         </trans-unit>
         <trans-unit id="PageExtension 1789162630 - Control 2274706056 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies whether a CTD is required when receiving items.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="PageExtension 1789162630 - Control 2830931358 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the value of the Packing Type field.</source>
@@ -35662,7 +35706,7 @@
         </trans-unit>
         <trans-unit id="TableExtension 2621630548 - NamedType 3657423296" size-unit="char" translate="yes" xml:space="preserve">
           <source>The CTD Required on Receipt flag can only be enabled when CTD Format Type is Electronic.</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="TableExtension 2621630548 - Field 1045777893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Format Type</source>
@@ -35671,7 +35715,7 @@
         </trans-unit>
         <trans-unit id="TableExtension 2621630548 - Field 2274706056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD Required on Receipt</source>
-          <target>Obbligatorio DMF in </target>
+          <target>Obbligatorio DMF in Reg. Carico</target>
         </trans-unit>
         <trans-unit id="TableExtension 2621630548 - Field 2830931358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Packing Type</source>
@@ -39427,38 +39471,6 @@
         </trans-unit>
         <trans-unit id="Enum 1439002724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Costing Inventory Method</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 1144685116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Average Cost</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 2358504474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CMP</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 1597496930 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>FIFO</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 4130424291 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Last Purchase</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 3011415368 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>LIFO</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 429211767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>LIFO a Scatti</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - EnumValue 2672704373 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Standard</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1439002724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Costing Inventory Method</source>
           <target>[NAB: SUGGESTION]Metodo di costing del magazzino</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
@@ -40073,50 +40085,6 @@
         </trans-unit>
         <trans-unit id="Enum 4051967908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Detailed Doc Ship-to Type</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 2710901427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Agency Order</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 3263198591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Blanket Order</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 2004364593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Credit Memo</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 821689635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Invoice</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 3055925742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Iss. Invoiced</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 3271873799 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Iss. Shipping</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 146219450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Order</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 3809237070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Quote</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 3893315912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Return Order</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - EnumValue 66664215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Transfer Order</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 4051967908 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Detailed Doc Ship-to Type</source>
           <target>[NAB: SUGGESTION]Tipo indirizzo di spedizione del documento dettagliato</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
@@ -40218,7 +40186,7 @@
         </trans-unit>
         <trans-unit id="Enum 1000474039 - EnumValue 3448339824 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Other</source>
-          <target />
+          <target></target>
         </trans-unit>
         <trans-unit id="Enum 1000474039 - EnumValue 2428424907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Quantity Exceeding Temporary Authorization</source>
@@ -40473,18 +40441,6 @@
         </trans-unit>
         <trans-unit id="Enum 2248506853 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Invoice Transport Cost Type</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 2248506853 - EnumValue 3133801257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Company</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 2248506853 - EnumValue 1994964448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Customer</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 2248506853 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Invoice Transport Cost Type</source>
           <target>[NAB: SUGGESTION]Tipo costo trasporto in fattura</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
@@ -40620,22 +40576,6 @@
         </trans-unit>
         <trans-unit id="Enum 1571281386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Lubricant Contract Increase Type</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1571281386 - EnumValue 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Amount</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1571281386 - EnumValue 3557664220 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Percentage</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1571281386 - EnumValue 3604623149 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Stack ID</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 1571281386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Lubricant Contract Increase Type</source>
           <target>[NAB: SUGGESTION]Tipo incremento contratto lubrificanti</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
@@ -40685,50 +40625,6 @@
           <source>3 - No Merchandise</source>
           <target>3 - Nessuna Merce</target>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Message Type - EnumValue 3-NoMerchandise - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Meter Communication Status</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 3844911025 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Canceled</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 3613047379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Created XML</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 2248886284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Error</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 296292054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Insert Record</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 2177086201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>IUT Received</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 2124034666 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>PDF Not Available</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 1063095443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Received E-Das</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 2712061716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Request Result</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 3500339527 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Request Sent</source>
-          <target />
-        </trans-unit>
-        <trans-unit id="Enum 3437055201 - EnumValue 1100892704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Xml Signed Received</source>
-          <target />
         </trans-unit>
         <trans-unit id="Enum 3437055201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Meter Communication Status</source>
@@ -42100,18 +41996,6 @@
           <note from="Developer" annotates="general" priority="2" />
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Inb. CTD Order Mgt. - NamedType SatisfactoryEadDifferenceErr</note>
         </trans-unit>
-        <trans-unit id="Page 2705504334 - Action 258252707 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Opens receipt validation for the inbound customs travel document.</source>
-          <target>Apre la convalida ricezione del DMF in entrata.</target>
-          <note from="Developer" annotates="general" priority="2" />
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ValidateReceipt - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2705504334 - Action 258252707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Manage CTD Receipt</source>
-          <target>Gestisci ricezione DMF</target>
-          <note from="Developer" annotates="general" priority="2" />
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ValidateReceipt - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Page 16689752 - Action 258252707 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Opens receipt validation for the inbound customs travel document.</source>
           <target>Apre la convalida ricezione del DMF in entrata.</target>
@@ -42561,6 +42445,376 @@
           <target>Ricezione accettata anche se insoddisfacente</target>
           <note from="Developer" annotates="general" priority="2" />
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Receipt Outcome - EnumValue Unsatisfactory - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2837431175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the excise number of the consignor declared in the eDAS.</source>
+          <target>Specifica il numero accisa dello speditore dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorExciseNumber - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2837431175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Excise Number</source>
+          <target>Numero accisa speditore</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorExciseNumber - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1772258932 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the consignor declared in the eDAS.</source>
+          <target>Specifica il nome dello speditore dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1772258932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Name</source>
+          <target>Nome speditore</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2670545262 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the identifier of the dispatch place trader declared in the eDAS.</source>
+          <target>Specifica l'identificativo dell'operatore del luogo di spedizione dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2670545262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Place Trader ID</source>
+          <target>ID operatore luogo di spedizione</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderId - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 58571668 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the dispatch place trader declared in the eDAS.</source>
+          <target>Specifica il nome dell'operatore del luogo di spedizione dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 58571668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Place Trader Name</source>
+          <target>Nome operatore luogo di spedizione</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3249511767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the product code composed of the CPA, combined nomenclature, TARIC and CADD codes.</source>
+          <target>Specifica il codice prodotto composto da CPA, nomenclatura combinata, TARIC e CADD.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ProductCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3249511767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ADM-EDI Product Code</source>
+          <target>Codice prodotto ADM-EDI</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ProductCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 96520237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unit of measure of the linked purchase order line.</source>
+          <target>Specifica l'unità di misura della riga d'ordine di acquisto collegata.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentUnitOfMeasure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 96520237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Unità di misura documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentUnitOfMeasure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3434013401 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity ordered in the unit of measure of the linked purchase order line.</source>
+          <target>Specifica la quantità ordinata nell'unità di misura della riga d'ordine di acquisto collegata.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2705105208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Quantity</source>
+          <target>Quantità dichiarata</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2705105208 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity declared on the original DE801 goods line.</source>
+          <target>Specifica la quantità dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 993854100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Net Weight</source>
+          <target>Peso netto dichiarato</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredNetWeight - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 993854100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the net weight declared on the original DE801 goods line.</source>
+          <target>Specifica il peso netto dichiarato nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredNetWeight - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1236879505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density</source>
+          <target>Densità dichiarata</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1236879505 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density declared on the original DE801 goods line.</source>
+          <target>Specifica la densità dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3160475037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density at 15 C</source>
+          <target>Densità dichiarata a 15 °C</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3160475037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density at 15 degrees Celsius declared on the original DE801 goods line.</source>
+          <target>Specifica la densità a 15 gradi Celsius dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity15 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3527326249 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Volume</source>
+          <target>Volume dichiarato</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredVolume - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3527326249 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the volume declared on the original DE801 goods line.</source>
+          <target>Specifica il volume dichiarato nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredVolume - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 3733003092" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 (batch %2, line %3): %4</source>
+          <target>%1 (batch %2, riga %3): %4</target>
+          <note from="Developer" annotates="general" priority="2">%1 = external reference, %2 = journal batch, %3 = journal line number, %4 = failure reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailureLineLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 4154352018" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No error detail was recorded.</source>
+          <target>Non è stato registrato alcun dettaglio dell'errore.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailureNoDetailLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 131534138" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The following CTD downloads failed:\%1</source>
+          <target>Impossibile scaricare i seguenti DMF:\%1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = failure details by journal line</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailuresMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 350363056" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed. The customs authority accepted the response.</source>
+          <target>Registrazione completata. ADM ha accettato la risposta.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 1734969310" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed with customs authority error: %1</source>
+          <target>Registrazione completata con errore ADM: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = failure reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingFailedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 1702453518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No error detail was recorded.</source>
+          <target>Non è stato registrato alcun dettaglio dell'errore.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingFailureNoDetailLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 3539935337" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed, customs authority result not confirmed.</source>
+          <target>Registrazione completata, esito ADM non confermato.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingNotConfirmedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 4194740930" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed, customs authority result pending.</source>
+          <target>Registrazione completata, esito ADM in attesa.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingPendingMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3434013401 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Quantità documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1178550851 - NamedType 2197364293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>eDAS documents imported: %1/%2. Already present: %3. Invalid: %4.</source>
+          <target>Documenti eDAS importati: %1/%2. Già presenti: %3. Non validi: %4.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = imported count, %2 = total count, %3 = duplicate count, %4 = invalid count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Batch - NamedType EDASImportSummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2903733468 - NamedType 2008036241" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot update purchase order %1, line %2: the original DE801 reference, sequence or dispatch date is missing or inconsistent.</source>
+          <target>Impossibile aggiornare l'ordine di acquisto %1, riga %2: il riferimento, il progressivo o la data di partenza del DE801 originale risultano mancanti o incoerenti.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = purchase order number, %2 = purchase line number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Inb. CTD Jnl.-Post - NamedType MissingDE801IdentityErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2903733468 - NamedType 4237213326" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot update purchase order %1, line %2: the original DE801 goods data is missing.</source>
+          <target>Impossibile aggiornare l'ordine di acquisto %1, riga %2: mancano i dati merce del DE801 originale.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = purchase order number, %2 = purchase line number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Inb. CTD Jnl.-Post - NamedType MissingDE801MeasuresErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1969517659 - Field 3133491120 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Quantità documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Document Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1969517659 - Field 953730804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Unità di misura documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Document Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2837431175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the excise number of the consignor declared in the eDAS.</source>
+          <target>Specifica il numero accisa dello speditore dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorExciseNumber - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2837431175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Excise Number</source>
+          <target>Numero accisa speditore</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorExciseNumber - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1772258932 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the consignor declared in the eDAS.</source>
+          <target>Specifica il nome dello speditore dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1772258932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Name</source>
+          <target>Nome speditore</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1236879505 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density declared on the original DE801 goods line.</source>
+          <target>Specifica la densità dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1236879505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density</source>
+          <target>Densità dichiarata</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3160475037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density at 15 degrees Celsius declared on the original DE801 goods line.</source>
+          <target>Specifica la densità a 15 gradi Celsius dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity15 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3160475037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density at 15 C</source>
+          <target>Densità dichiarata a 15 °C</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 993854100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the net weight declared on the original DE801 goods line.</source>
+          <target>Specifica il peso netto dichiarato nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredNetWeight - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 993854100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Net Weight</source>
+          <target>Peso netto dichiarato</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredNetWeight - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2705105208 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity declared on the original DE801 goods line.</source>
+          <target>Specifica la quantità dichiarata nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2705105208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Quantity</source>
+          <target>Quantità dichiarata</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3527326249 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the volume declared on the original DE801 goods line.</source>
+          <target>Specifica il volume dichiarato nella riga merce originale del DE801.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredVolume - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3527326249 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Volume</source>
+          <target>Volume dichiarato</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredVolume - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2670545262 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the identifier of the dispatch place trader declared in the eDAS.</source>
+          <target>Specifica l'identificativo dell'operatore del luogo di spedizione dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2670545262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Trader ID</source>
+          <target>ID operatore del luogo di spedizione</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderId - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 58571668 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the dispatch place trader declared in the eDAS.</source>
+          <target>Specifica il nome dell'operatore del luogo di spedizione dichiarato nell'eDAS.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 58571668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Trader Name</source>
+          <target>Nome operatore del luogo di spedizione</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3434013401 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the purchase line quantity saved at posting.</source>
+          <target>Specifica la quantità della riga di acquisto salvata al momento della registrazione.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3434013401 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Quantità documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 96520237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unit of measure saved for the purchase line.</source>
+          <target>Specifica l'unità di misura salvata per la riga di acquisto.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentUnitOfMeasure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 96520237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Unità di misura documento</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentUnitOfMeasure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3249511767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the complete ADM-EDI product code of the goods.</source>
+          <target>Specifica il codice prodotto ADM-EDI completo della merce.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ProductCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3249511767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product Code ADM-EDI</source>
+          <target>Codice prodotto ADM-EDI</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ProductCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 258252707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manage CTD Receipt</source>
+          <target>Gestisci ricezione DMF</target>
         </trans-unit>
       </group>
     </body>

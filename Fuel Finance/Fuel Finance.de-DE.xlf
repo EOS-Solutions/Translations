@@ -7008,6 +7008,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Tariff No. - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 3133491120 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Belegmenge</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field Document Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 953730804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Belegeinheit</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field Document Unit of Measure - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1593753621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Inbound CTD Journal Line</source>
           <target>Eingangs-CTD-Buchungsblatzeile</target>
@@ -11877,11 +11889,17 @@
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType NotPostedErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 1084110971" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Change destination document (DE813) created for Entry No. %1.</source>
-          <target>Bestimmungsort-Änderungsdokument (DE813) für Lfd. Nr. %1 erstellt.</target>
-          <note from="Developer" annotates="general" priority="2">%1 = param1</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType ChangeDestCreatedMsg</note>
+        <trans-unit id="Codeunit 1680984637 - Method 3227834788 - NamedType 2145290342" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change destination communication %1 (CTD %2) was created for parent CTD %3. Current status: %4. Open it now?</source>
+          <target>Die Zieländerungsmitteilung %1 (CTD %2) wurde aus dem übergeordneten CTD %3 erstellt. Aktueller Status: %4. Möchten Sie sie jetzt öffnen?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = message code, %2 = new CTD entry no., %3 = parent CTD entry no., %4 = current status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ShowChangeDestinationResult - NamedType CreatedPromptQst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 3227834788 - NamedType 884914171" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change destination communication %1 (CTD %2) was created for parent CTD %3, but processing failed. Current status: %4. Open it to review the log?</source>
+          <target>Die Zieländerungsmitteilung %1 (CTD %2) wurde aus dem übergeordneten CTD %3 erstellt, die Verarbeitung ist jedoch fehlgeschlagen. Aktueller Status: %4. Möchten Sie sie öffnen, um das Protokoll zu prüfen?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = message code, %2 = new CTD entry no., %3 = parent CTD entry no., %4 = current status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ShowChangeDestinationResult - NamedType FailedPromptQst</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 3442838395" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination: the parent document ADM Status must be "e-Das Received" or "Change Locations". Current status: %1.</source>
@@ -11906,12 +11924,6 @@
           <target>Bestimmungsort kann nicht geändert werden (DE813): Für Lfd. Nr. %1 existiert bereits ein Empfangsbericht (DE818). Der DAS-Lebenszyklus ist abgeschlossen.</target>
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType DE818ExistsErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 1297435960 - NamedType 1387564370" size-unit="char" translate="yes" xml:space="preserve">
-          <source>A manual destination cannot be used in the automated 813 flow. Select a customer and ship-to address or a configured location.</source>
-          <target>Ein manueller Bestimmungsort kann im automatisierten 813-Ablauf nicht verwendet werden. Wählen Sie einen Debitor mit Lieferanschrift oder einen eingerichteten Lagerort aus.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType ManualDestinationUnsupportedErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 1022146444" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination: no parent eAD document found with Entry No. %1.</source>
@@ -11942,12 +11954,6 @@
           <target>Das zugehörige Dokument %1 muss gebucht sein (keine gebuchte Lieferung gefunden).</target>
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeEadDestination - NamedType NotPostedErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 1084110971" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Change destination document (IE813) created for Entry No. %1.</source>
-          <target>Bestimmungsort-Änderungsdokument (IE813) für Lfd. Nr. %1 erstellt.</target>
-          <note from="Developer" annotates="general" priority="2">%1 = param1</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeEadDestination - NamedType ChangeDestCreatedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 3442838395" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination (IE813): the parent document ADM Status must be "e-Das Received" or "Change Locations". Current status: %1.</source>
@@ -12070,7 +12076,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialEadErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 2874203187 - NamedType 3386124178" size-unit="char" translate="yes" xml:space="preserve">
-          <source>A change to a deposit destination must include the complete quantity on every source line.</source>
+          <source>A change to a deposit destination must include the complete quantity on every source line. Source line %1 has %2 redirected and %3 available (base units).</source>
           <target>Eine Änderung zu einem Einzahlungsziel muss die vollständige Menge jeder Herkunftszeile enthalten.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialDepositErr</note>
@@ -14713,6 +14719,18 @@
           <note from="Developer" annotates="general" priority="2">%1 = Customer number</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType ReleasedCustomerShipToWriteErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2798390011 - NamedType 2803032793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the reductions for an existing customer before entering a reduction.</source>
+          <target>Öffnen Sie vor dem Erfassen einer Ermäßigung die Ermäßigungen eines bestehenden Debitors.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType CustomerReductionContextErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2798390011 - NamedType 1811107052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reductions cannot be changed for released customers. Reopen the customer first.</source>
+          <target>Ermäßigungen freigegebener Debitoren können nicht geändert werden. Öffnen Sie den Debitor zuerst erneut.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Release Management - NamedType ReleasedCustomerReductionWriteErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 495779719 - Method 2669401678 - NamedType 2465987912" size-unit="char" translate="yes" xml:space="preserve">
           <source>Activate '%1' on %2</source>
           <target>Aktivieren Sie '%1' für %2.</target>
@@ -16871,7 +16889,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control Language2 - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 331094305 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the NetWeight field.</source>
+          <source>Specifies the declared net weight or the measured net weight recorded at receipt.</source>
           <target>Gibt den Wert des Felds NetWeight an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control NetWeight - Property ToolTip</note>
@@ -16931,7 +16949,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control ProducerSize - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 2704404533 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Quantity field.</source>
+          <source>Specifies the declared quantity or, after receipt posting, the received quantity in the confirmed order unit.</source>
           <target>Gibt den Wert des Felds Quantity an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control Quantity - Property ToolTip</note>
@@ -16961,7 +16979,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control Temperature - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 462022577 - Control 1307873908 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Volume field.</source>
+          <source>Specifies the declared volume or the unloaded volume recorded at receipt.</source>
           <target>Gibt den Wert des Felds Volume an.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Item Sub - Control Volume - Property ToolTip</note>
@@ -24981,12 +24999,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType NoBatchSelectedErr</note>
         </trans-unit>
-        <trans-unit id="Page 3161527926 - Method 3420428797 - NamedType 3855131189" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Do you want to post the journal lines?</source>
-          <target>Möchten Sie die Buch.-Blattzeilen buchen?</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Method PostLinesYesNo - NamedType PostJnlLinesQst</note>
-        </trans-unit>
         <trans-unit id="Page 3161527926 - Control 2199989243 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the name of the journal batch being used.</source>
           <target>Gibt den Namen der verwendeten Buchungschargen an.</target>
@@ -25104,7 +25116,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control Source Line No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3161527926 - Control 1882905478 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the value of the Source No. field.</source>
+          <source>Specifies the source document number. Select it to open the purchase or transfer order.</source>
           <target>Gibt den Wert des Felds Quellennr. an.</target>
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control Source No. - Property ToolTip</note>
@@ -25144,6 +25156,36 @@
           <target>CTD-Liste öffnen</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action EOS112OpenCTDList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 2809835729 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exports the PDF attached to the accepted inbound DE801.</source>
+          <target>Exportiert die PDF-Datei, die dem akzeptierten eingehenden DE801 beigefügt ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenAcceptedDE801Pdf - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 2809835729 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Attached PDF</source>
+          <target>Angehängte PDF-Datei exportieren</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenAcceptedDE801Pdf - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 1002197418 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the customs travel document associated with the current journal line.</source>
+          <target>Öffnet das Zollbegleitdokument, das der aktuellen Buch.-Blattzeile zugeordnet ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenCurrentCTD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Action 1002197418 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open CTD</source>
+          <target>CTD öffnen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Action OpenCurrentCTD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Method 4243419113 - NamedType 1061121529" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The accepted PDF for this inbound DE801 is not available.</source>
+          <target>Die akzeptierte PDF-Datei für dieses eingehende DE801 ist nicht verfügbar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Method ExportAcceptedDE801Pdf - NamedType FileNotAvailableErr</note>
         </trans-unit>
         <trans-unit id="Page 3161527926 - Action 1021998513 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Downloads the CTD of the selected lines from the customs authority system.</source>
@@ -42828,54 +42870,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Contract Type - EnumValue Trading - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 3151868727 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Costing Inventory Method</source>
-          <target>Lagerbewertungsmethode</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 1144685116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Average Cost</source>
-          <target>Einstandspreis (durchschn.)</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue Average Cost - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 2358504474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CMP</source>
-          <target>Gewichteter Durchschnitt</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue CMP - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 1597496930 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>FIFO</source>
-          <target>FIFO</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue FIFO - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 4130424291 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Last Purchase</source>
-          <target>Letzter Einkaufspreis</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue Last Purchase - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 3011415368 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>LIFO</source>
-          <target>LIFO</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue LIFO - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 429211767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>LIFO a Scatti</source>
-          <target>LIFO in Stufen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue LIFO a Scatti - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3151868727 - EnumValue 2672704373 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Standard</source>
-          <target>Standard</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Costing Inventory Method - EnumValue Standard - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Enum 294760657 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Costing Unit of Measure</source>
           <target>Bewertungsmaßeinheit</target>
@@ -43512,72 +43506,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Det Contract Price Type - EnumValue PriceList - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 973399169 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Detailed Doc Ship-to Type</source>
-          <target>Lieferadressart des Detailbelegs</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 2710901427 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Agency Order</source>
-          <target>Agenturauftrag</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Agency Order - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 3263198591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Blanket Order</source>
-          <target>Rahmenbestellung</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Blanket Order - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 2004364593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Credit Memo</source>
-          <target>Gutschrift</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Credit Memo - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 821689635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Invoice</source>
-          <target>Fakturieren</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Invoice - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 3055925742 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Iss. Invoiced</source>
-          <target>Geb. Rechnung</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Iss. Invoiced - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 3271873799 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Iss. Shipping</source>
-          <target>Geb. Lieferung</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Iss. Shipping - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 146219450 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Order</source>
-          <target>Bestellen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Order - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 3809237070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Quote</source>
-          <target>Verkaufsangebot</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Quote - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 3893315912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Return Order</source>
-          <target>Retoure</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Return Order - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 973399169 - EnumValue 66664215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Transfer Order</source>
-          <target>Umlagerungsauftrag</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Detailed Doc Ship-to Type - EnumValue Transfer Order - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Enum 1000474039 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Dissatisfaction Reason</source>
           <target>Unzufriedenheitsgrund</target>
@@ -43888,24 +43816,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Guarantor Type - EnumValue Trasportatore - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 2158673630 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Invoice Transport Cost Type</source>
-          <target>Abrechnungsart der Transportkosten</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Invoice Transport Cost Type - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 2158673630 - EnumValue 3133801257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Company</source>
-          <target>Unternehmen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Invoice Transport Cost Type - EnumValue Company - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 2158673630 - EnumValue 1994964448 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Customer</source>
-          <target>Debitor</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Invoice Transport Cost Type - EnumValue Customer - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Enum 3626059158 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Invoice Type</source>
           <target>Rechnungstyp</target>
@@ -44042,30 +43952,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Line Consider. Type - EnumValue Exploded Lines Only - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Enum 2741800919 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Lubricant Contract Increase Type</source>
-          <target>Erhöhungsart des Schmierstoffvertrags</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Lubricant Contract Increase Type - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 2741800919 - EnumValue 636392376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Amount</source>
-          <target>Betrag</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Lubricant Contract Increase Type - EnumValue Amount - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 2741800919 - EnumValue 3557664220 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Percentage</source>
-          <target>Prozentsatz</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Lubricant Contract Increase Type - EnumValue Percentage - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 2741800919 - EnumValue 3604623149 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Stack ID</source>
-          <target>Stapel-ID</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Lubricant Contract Increase Type - EnumValue Stack ID - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Enum 150273716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Message Type</source>
           <target>Nachrichtentyp</target>
@@ -44089,72 +43975,6 @@
           <target>3 - Keine Ware</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Message Type - EnumValue 3-NoMerchandise - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Meter Communication Status</source>
-          <target>Kommunikationsstatus des Zählers</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 3844911025 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Canceled</source>
-          <target>Storniert</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Canceled - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 3613047379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Created XML</source>
-          <target>XML erstellt</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Created XML - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 2248886284 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Error</source>
-          <target>Fehler</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Error - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 296292054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Insert Record</source>
-          <target>Datensatz einfügen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Insert Record - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 2177086201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>IUT Received</source>
-          <target>IUT empfangen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue IUT Received - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 2124034666 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>PDF Not Available</source>
-          <target>PDF nicht verfügbar</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue PDF Not Available - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 1063095443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Received E-Das</source>
-          <target>e-DAS empfangen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Received E-Das - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 2712061716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Request Result</source>
-          <target>Ergebnis der Anforderung</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Request Result - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 3500339527 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Request Sent</source>
-          <target>Anforderung gesendet</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Request Sent - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Enum 3990712664 - EnumValue 1100892704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Xml Signed Received</source>
-          <target>Signiertes XML empfangen</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Enum EOS112 Meter Communication Status - EnumValue Xml Signed Received - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2371452920 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Pre-CTD Issue Area</source>
@@ -45357,6 +45177,372 @@
           <target>EX112 Ben. H.Partner</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PermissionSet EOS112 USR_PTRD - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2837431175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the excise number of the consignor declared in the eDAS.</source>
+          <target>Gibt die im eDAS angegebene Verbrauchsteuernummer des Versenders an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorExciseNumber - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2837431175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Excise Number</source>
+          <target>Verbrauchsteuernummer des Versenders</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorExciseNumber - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1772258932 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the consignor declared in the eDAS.</source>
+          <target>Gibt den im eDAS angegebenen Namen des Versenders an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1772258932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Name</source>
+          <target>Name des Versenders</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ConsignorName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2670545262 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the identifier of the dispatch place trader declared in the eDAS.</source>
+          <target>Gibt die im eDAS angegebene Kennung des Wirtschaftsbeteiligten am Versandort an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2670545262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Place Trader ID</source>
+          <target>Kennung des Beteiligten am Versandort</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderId - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 58571668 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the dispatch place trader declared in the eDAS.</source>
+          <target>Gibt den im eDAS angegebenen Namen des Wirtschaftsbeteiligten am Versandort an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 58571668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Place Trader Name</source>
+          <target>Name des Beteiligten am Versandort</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DispatchTraderName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3249511767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the product code composed of the CPA, combined nomenclature, TARIC and CADD codes.</source>
+          <target>Gibt den Produktcode aus CPA-Code, kombinierter Nomenklatur, TARIC- und CADD-Code an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ProductCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3249511767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ADM-EDI Product Code</source>
+          <target>ADM-EDI-Produktcode</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112ProductCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 96520237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unit of measure of the linked purchase order line.</source>
+          <target>Gibt die Einheit der verknüpften Einkaufsbestellzeile an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentUnitOfMeasure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 96520237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Belegeinheit</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentUnitOfMeasure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3434013401 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity ordered in the unit of measure of the linked purchase order line.</source>
+          <target>Gibt die bestellte Menge in der Einheit der verknüpften Einkaufsbestellzeile an.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2705105208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Quantity</source>
+          <target>Deklarierte Menge</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 2705105208 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity declared on the original DE801 goods line.</source>
+          <target>Gibt die Menge an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 993854100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Net Weight</source>
+          <target>Deklariertes Nettogewicht</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredNetWeight - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 993854100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the net weight declared on the original DE801 goods line.</source>
+          <target>Gibt das Nettogewicht an, das in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredNetWeight - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1236879505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density</source>
+          <target>Deklarierte Dichte</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 1236879505 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density declared on the original DE801 goods line.</source>
+          <target>Gibt die Dichte an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3160475037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density at 15 C</source>
+          <target>Deklarierte Dichte bei 15 °C</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3160475037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density at 15 degrees Celsius declared on the original DE801 goods line.</source>
+          <target>Gibt die Dichte bei 15 Grad Celsius an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredDensity15 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3527326249 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Volume</source>
+          <target>Deklariertes Volumen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredVolume - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3527326249 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the volume declared on the original DE801 goods line.</source>
+          <target>Gibt das Volumen an, das in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredVolume - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 3733003092" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 (batch %2, line %3): %4</source>
+          <target>%1 (Stapel %2, Zeile %3): %4</target>
+          <note from="Developer" annotates="general" priority="2">%1 = external reference, %2 = journal batch, %3 = journal line number, %4 = failure reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailureLineLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 4154352018" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No error detail was recorded.</source>
+          <target>Es wurden keine Fehlerdetails aufgezeichnet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailureNoDetailLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - NamedType 131534138" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The following CTD downloads failed:\%1</source>
+          <target>Die folgenden DMF-Downloads sind fehlgeschlagen:\%1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = failure details by journal line</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - NamedType DownloadFailuresMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 350363056" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed. The customs authority accepted the response.</source>
+          <target>Buchung abgeschlossen. Die Zollbehörde hat die Antwort akzeptiert.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 1734969310" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed with customs authority error: %1</source>
+          <target>Buchung abgeschlossen mit Fehler der Zollbehörde: %1</target>
+          <note from="Developer" annotates="general" priority="2">%1 = failure reason</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingFailedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 1702453518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No error detail was recorded.</source>
+          <target>Es wurden keine Fehlerdetails aufgezeichnet.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingFailureNoDetailLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 3539935337" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed, customs authority result not confirmed.</source>
+          <target>Buchung abgeschlossen. Das Ergebnis der Zollbehörde ist nicht bestätigt.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingNotConfirmedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1054001185 - NamedType 4194740930" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting completed, customs authority result pending.</source>
+          <target>Buchung abgeschlossen. Das Ergebnis der Zollbehörde steht noch aus.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Receipt - NamedType PostingPendingMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 3434013401 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Belegmenge</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DocumentQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1178550851 - NamedType 2197364293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>eDAS documents imported: %1/%2. Already present: %3. Invalid: %4.</source>
+          <target>eDAS-Dokumente importiert: %1/%2. Bereits vorhanden: %3. Ungültig: %4.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = imported count, %2 = total count, %3 = duplicate count, %4 = invalid count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Batch - NamedType EDASImportSummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2903733468 - NamedType 2008036241" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot update purchase order %1, line %2: the original DE801 reference, sequence or dispatch date is missing or inconsistent.</source>
+          <target>Einkaufsbestellung %1, Zeile %2, kann nicht aktualisiert werden: Die Referenz, laufende Nummer oder das Versanddatum des ursprünglichen DE801 fehlt oder ist widersprüchlich.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = purchase order number, %2 = purchase line number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Inb. CTD Jnl.-Post - NamedType MissingDE801IdentityErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2903733468 - NamedType 4237213326" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot update purchase order %1, line %2: the original DE801 goods data is missing.</source>
+          <target>Einkaufsbestellung %1, Zeile %2, kann nicht aktualisiert werden: Die ursprünglichen Warendaten aus dem DE801 fehlen.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = purchase order number, %2 = purchase line number</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Inb. CTD Jnl.-Post - NamedType MissingDE801MeasuresErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1969517659 - Field 3133491120 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Belegmenge</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Document Quantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1969517659 - Field 953730804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Belegeinheit</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Entry - Field Document Unit of Measure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2837431175 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the excise number of the consignor declared in the eDAS.</source>
+          <target>Gibt die im eDAS angegebene Verbrauchsteuernummer des Versenders an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorExciseNumber - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2837431175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Excise Number</source>
+          <target>Verbrauchsteuernummer des Versenders</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorExciseNumber - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1772258932 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the consignor declared in the eDAS.</source>
+          <target>Gibt den im eDAS angegebenen Namen des Versenders an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1772258932 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Consignor Name</source>
+          <target>Name des Versenders</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ConsignorName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1236879505 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density declared on the original DE801 goods line.</source>
+          <target>Gibt die Dichte an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 1236879505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density</source>
+          <target>Deklarierte Dichte</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3160475037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the density at 15 degrees Celsius declared on the original DE801 goods line.</source>
+          <target>Gibt die Dichte bei 15 Grad Celsius an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity15 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3160475037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Density at 15 C</source>
+          <target>Deklarierte Dichte bei 15 °C</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredDensity15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 993854100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the net weight declared on the original DE801 goods line.</source>
+          <target>Gibt das Nettogewicht an, das in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredNetWeight - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 993854100 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Net Weight</source>
+          <target>Deklariertes Nettogewicht</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredNetWeight - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2705105208 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the quantity declared on the original DE801 goods line.</source>
+          <target>Gibt die Menge an, die in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2705105208 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Quantity</source>
+          <target>Deklarierte Menge</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3527326249 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the volume declared on the original DE801 goods line.</source>
+          <target>Gibt das Volumen an, das in der ursprünglichen DE801-Warenzeile deklariert wurde.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredVolume - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3527326249 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Declared Volume</source>
+          <target>Deklariertes Volumen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DeclaredVolume - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2670545262 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the identifier of the dispatch place trader declared in the eDAS.</source>
+          <target>Gibt die im eDAS angegebene Kennung des Wirtschaftsbeteiligten am Versandort an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 2670545262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Trader ID</source>
+          <target>ID des Wirtschaftsbeteiligten am Versandort</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderId - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 58571668 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the dispatch place trader declared in the eDAS.</source>
+          <target>Gibt den im eDAS angegebenen Namen des Wirtschaftsbeteiligten am Versandort an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 58571668 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dispatch Trader Name</source>
+          <target>Name des Wirtschaftsbeteiligten am Versandort</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DispatchTraderName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3434013401 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the purchase line quantity saved at posting.</source>
+          <target>Gibt die beim Buchen gespeicherte Menge der Einkaufszeile an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentQuantity - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3434013401 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Quantity</source>
+          <target>Belegmenge</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentQuantity - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 96520237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unit of measure saved for the purchase line.</source>
+          <target>Gibt die für die Einkaufszeile gespeicherte Einheit an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentUnitOfMeasure - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 96520237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Unit of Measure</source>
+          <target>Belegeinheit</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112DocumentUnitOfMeasure - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3249511767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the complete ADM-EDI product code of the goods.</source>
+          <target>Gibt den vollständigen ADM-EDI-Produktcode der Waren an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ProductCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2386413041 - Control 3249511767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product Code ADM-EDI</source>
+          <target>ADM-EDI-Produktcode</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ProductCode - Property Caption</note>
         </trans-unit>
       </group>
     </body>
