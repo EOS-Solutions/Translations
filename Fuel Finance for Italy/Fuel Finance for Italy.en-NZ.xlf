@@ -2658,10 +2658,45 @@
           <note from="Developer" annotates="general" priority="2">%1 = Date</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoCloseUTFProtocolLine - NamedType EntryDefPrint_Err</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1536097051 - Method 1043804743 - NamedType 344767763" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The UTF protocol line no longer exists.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoOpenUTFProtocolLine - NamedType ProtocolLineNotFound_Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1536097051 - Method 1043804743 - NamedType 1500702812" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Only an open UTF protocol line can be cancelled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoOpenUTFProtocolLine - NamedType ProtocolLineClosed_Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1536097051 - Method 1043804743 - NamedType 380952003" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The opening cannot be cancelled because UTF register %1 has more than one protocol line.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = UTF Register No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoOpenUTFProtocolLine - NamedType MultipleProtocolLines_Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1536097051 - Method 1043804743 - NamedType 998402335" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The opening cannot be cancelled because UTF Register Entries exist for register %1 and start date %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = UTF Register No.; %2 = Protocol Start Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoOpenUTFProtocolLine - NamedType UTFRegisterEntriesExist_Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1536097051 - Method 1043804743 - NamedType 1995200018" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The opening cannot be cancelled because the protocol detail for posting date %1 and sequence %2 contains non-zero values or movement references.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Posting Date; %2 = Sequence No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF OpenClose Protocol - Method CheckUndoOpenUTFProtocolLine - NamedType ProtocolDetailContainsValues_Err</note>
+        </trans-unit>
         <trans-unit id="Codeunit 3371161709 - Method 3466103875 - NamedType 184182953" size-unit="char" translate="yes" xml:space="preserve">
           <source>Warning! Before being able to proceed with the import of inventory movements Utf Register %1 must be Initialized.</source>
           <note from="Developer" annotates="general" priority="2">%1 = Register No.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF Print Detail Mgt - Method CheckUTFProtocolLine - NamedType EmptyProtocolLine_Err</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3371161709 - Method 3573400166 - NamedType 2347427114" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A definitive UTF print already exists through %1. Enabling this option does not change existing prints. Confirm the option, then run UTF extraction from the proposed starting date to create any missing daily details. Do you want to enable Include Empty Days?</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Last definitive print date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF Print Detail Mgt - Method HandleIncludeEmptyDaysChange - NamedType EnableIncludeEmptyDays_Qst</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3371161709 - Method 3573400166 - NamedType 62360531" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This protocol contains daily detail lines without UTF movements. They may include definitive prints. Do you want to delete these empty details?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS113 UTF Print Detail Mgt - Method HandleIncludeEmptyDaysChange - NamedType DeleteEmptyProtocolDetails_Qst</note>
         </trans-unit>
         <trans-unit id="Codeunit 3371161709 - Method 2111028109 - NamedType 742601222" size-unit="char" translate="yes" xml:space="preserve">
           <source>UTF movements already printed in final on date %1</source>
@@ -5733,6 +5768,21 @@
           <note from="Developer" annotates="general" priority="2">%1 = Register No. %2 = Register Description %3 = Date</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS113 UTF Reg. Protocol SubF - Action &amp;Undo Close Register - Method OnAction - NamedType Request_Qst</note>
         </trans-unit>
+        <trans-unit id="Page 846815193 - Action 2960787389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Removes the opening when it is the only protocol line and has no movements or non-zero detail values.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS113 UTF Reg. Protocol SubF - Action &amp;Undo Open Register - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 846815193 - Action 2960787389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&amp;Undo Open Register</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS113 UTF Reg. Protocol SubF - Action &amp;Undo Open Register - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 846815193 - Action 2960787389 - Method 1377591017 - NamedType 2407599532" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you confirm undo opening UTF register %1 dated %2?</source>
+          <note from="Developer" annotates="general" priority="2">%1 = UTF Register No.; %2 = Start Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS113 UTF Reg. Protocol SubF - Action &amp;Undo Open Register - Method OnAction - NamedType Request_Qst</note>
+        </trans-unit>
         <trans-unit id="Page 1745392804 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>UTF Register Card</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -7508,6 +7558,781 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm - Control CtrlRegNo - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Report 1937632059 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PT8 - UTF Commercial Register (New Layout)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - NamedType 3236038984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Provisional</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - NamedType Prov_Txt</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - NamedType 1790596406" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Register No. %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = param1</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - NamedType PT001_Txt</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Method 2346577342 - NamedType 1635736084" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No record found for the selected criteria</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Method EnsureValidProtocolSelection - NamedType NoRecordFound_Err</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Method 2346577342 - NamedType 765419554" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot print as Final: there is at least one prior protocol with "Closed for Inspection" = TRUE and "Closed" = FALSE. Current selection: Register %1, Date %2. Please close the prior protocols first.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = param1, %2 = param2</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Method EnsureValidProtocolSelection - NamedType AntecedentClosedForInspection_Err</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3427294419 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ColumnHeader</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ColumnHeader - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 613905843 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GuarAmountDay</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn GuarAmountDay - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2722094340 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GuarAmountPeriod</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn GuarAmountPeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1382676384 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GuarAmountPrev</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn GuarAmountPrev - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4191390547 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvDayKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvDayKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3983658803 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvDayLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvDayLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4028639741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvIniKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvIniKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3351328285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvIniLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvIniLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1659421535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvProgrKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvProgrKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1014028447 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvProgrLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvProgrLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3248092369 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvTotalLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvTotalLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 734982126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InvTotKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InvTotKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3268596257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1942488910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_EntryID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_EntryID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2508782854 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_GroupNp</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_GroupNp - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2259266101 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_RegisterNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_RegisterNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2849332065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_ShipIniRed_KG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_ShipIniRed_KG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4251377773 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_ShipIniRed_KG15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_ShipIniRed_KG15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1685554429 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_ShipIniRed_LT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_ShipIniRed_LT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2063513633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RBT_ShipIniRed_LT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RBT_ShipIniRed_LT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2646455191 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptDayKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptDayKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 362930551 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptDayLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptDayLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 299975873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptIniKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptIniKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2758688001 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptIniLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptIniLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2160730251 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptProgrKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptProgrKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2021248267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptProgrLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptProgrLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 754623149 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptTotalLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptTotalLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 76911666 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RcptTotKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RcptTotKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3102378985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RegisterDescription</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RegisterDescription - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 676379470 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 948794718 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 358801384 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayRedTaxKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayRedTaxKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3623555060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayRedTaxKG15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayRedTaxKG15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2075230260 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayRedTaxLT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayRedTaxLT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1405838968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipDayRedTaxLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipDayRedTaxLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1830872276 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipIniKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipIniKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3830232132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipIniLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipIniLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3174541424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1863139238 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgRedTaxKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgRedTaxKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 515811178 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgRedTaxKG15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgRedTaxKG15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1603047850 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgRedTaxLT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgRedTaxLT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1955024566 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgRedTaxLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgRedTaxLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3828759770 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipProgrLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipProgrLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3550116520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotalLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotalLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2794138787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1417722817 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotRedTaxKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotRedTaxKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2591101133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotRedTaxKG15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotRedTaxKG15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 212368477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotRedTaxLT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotRedTaxLT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3276678145 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ShipTotRedTaxLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ShipTotRedTaxLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 562656246 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>StateTaxDueDay</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn StateTaxDueDay - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3526077021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>StateTaxDuePeriod</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn StateTaxDuePeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2547229657 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>StateTaxDuePrev</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn StateTaxDuePrev - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2875653627 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxRegDay</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxRegDay - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3696112028 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxRegPeriod</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxRegPeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1972706200 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxRegPrev</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxRegPrev - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1906891616 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxSuspDay</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxSuspDay - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 237543287 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxSuspPeriod</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxSuspPeriod - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2695679707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxSuspPrev</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxSuspPrev - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4151318305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UtfRegisterNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn UtfRegisterNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1856816140 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Country</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn Country - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3192175264 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1594611733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DocumentDate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn DocumentDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3117834186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DocumentNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn DocumentNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 766635545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EmptyRow</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn EmptyRow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 611084881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ExportDocVal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ExportDocVal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3952107161 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ExportFiscalPosition</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ExportFiscalPosition - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 64079953 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ExportValue</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ExportValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 601188250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GroupNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn GroupNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1152843370 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>GuaranteeAmount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn GuaranteeAmount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 269267800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IdentifNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn IdentifNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1319004115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>InterchangeValue</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn InterchangeValue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4112877437 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ItemDescription</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ItemDescription - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 332802016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ItemNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ItemNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1165969121 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LineNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn LineNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2898143332 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Note</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn Note - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2441317567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PackingQty</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn PackingQty - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3112063907 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PackingType</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn PackingType - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 4043143621 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PackingUnitQty</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn PackingUnitQty - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1498129784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductCodeIC</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ProductCodeIC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1443634248 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProgrReceipt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ProgrReceipt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1148238158 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProgrShip</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ProgrShip - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 28006084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>QtyKG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn QtyKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2260328456 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>QtyLT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn QtyLT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1471880212 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>QtyLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn QtyLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1636832756 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>QtyxLT15</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn QtyxLT15 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1608412587 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ReceiveShip</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ReceiveShip - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 3100899964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RegionalTax</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RegionalTax - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 271544308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RegisterNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RegisterNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 45723723 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RegNo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn RegNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 2457000856 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ReturnThirdCopy</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn ReturnThirdCopy - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 379286388 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>StateTaxesDue</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn StateTaxesDue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 647717052 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TaxSusp</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn TaxSusp - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 1077004636 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>txtType</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn txtType - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportColumn 999123617 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VolumeTaxable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportColumn VolumeTaxable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1258767955" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Region. Excise Duty</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel AccReg</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2835843386" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Suspended Excise Duty</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel AccSosp</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2542197126" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PAYABLE</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ADeb</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2608349703" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rcpt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Carico</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 67861184" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LOAD IN KG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel CarKG</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1847840208" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LOAD AT 15°C</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel CarLT15</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2073943764" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry Reas.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel CausMov</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2126138103" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Product Code / Equivalent Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel CodProdEq</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 590979508" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Pack.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ConfNr</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2391563960" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nom. Qty. Conf.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ConfQtaNom</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3901063306" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ConfTipo</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3663852394" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accounting</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Cont</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 166311084" size-unit="char" translate="yes" xml:space="preserve">
+          <source>I/O</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel CS</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1447994436" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Data</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 4006226483" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Accompanying Entry Document</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel DocAcc</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3549130837" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FAMILY - PRODUCT:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel FamProd</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3466366172" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opening Inventory</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel GiacIniz</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3120334844" size-unit="char" translate="yes" xml:space="preserve">
+          <source>INVENTORY IN KG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel GiacKG</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2250898924" size-unit="char" translate="yes" xml:space="preserve">
+          <source>INVENTORY AT 15°C</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel GiacLT15</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2767993336" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Collect. DAS Identif.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel IdentDas</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 282390818" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ambient Liters</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel LTAmb</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1996656182" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sender / Recipient</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel MittDest</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2456552403" size-unit="char" translate="yes" xml:space="preserve">
+          <source> - entry of</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel MovDel</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1416216956" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Movements</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Movim</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 4046088670" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel NoteLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3519373096" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identification Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel NumIdent</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1592898005" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fiscal Pos.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel PosFisc</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1709229073" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Excise Transactions Until Previous Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ProgAccPrec</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3062742684" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Progressive</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Progr</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2529986607" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rec. CT</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ProvDest</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3670618888" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Qta</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1828171484" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel QtaKG</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1884937420" size-unit="char" translate="yes" xml:space="preserve">
+          <source>LT at 15°C</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel QtaLT15</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3112529348" size-unit="char" translate="yes" xml:space="preserve">
+          <source>REGIONAL</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Reg</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 598964089" size-unit="char" translate="yes" xml:space="preserve">
+          <source>EXCISE DUTY MOVEMENT SUMMARY</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel RiepAcc</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3729610486" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel RiepMov</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1892977738" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shpt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Scarico</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1404441689" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UNLOAD IN KG</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ScarKG</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3311885497" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UNLOAD AT 15°C</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ScarLT15</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 1248295569" size-unit="char" translate="yes" xml:space="preserve">
+          <source>SUSPENDED</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Sosp</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2347137388" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Storage</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Stocc</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2883740582" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel Tipo</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2554145952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Excise Duty Transactions of the Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotAccPeriodo</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 4156608899" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End of Day Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotFineGiorno</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2119142981" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Daily Excise Duty Transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotMovAccGio</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2994849931" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Transactions of the Day</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotMovGiorno</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3287935537" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Previous Transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotMovPrec</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3176816877" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Progressive Transactions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TotMovProgr</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 3397827115" size-unit="char" translate="yes" xml:space="preserve">
+          <source>State Taxes Payable</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel TribErar</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 997442379" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Supplies in Zones E-F</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ZonaEF</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - ReportLabel 2075282927" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reduced Excise Supplies at 15°C</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - ReportLabel ZonaEF15</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Control 149079900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Control CtrlPrintType - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Control 149079900 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Provisional,Final,Reprint</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Control CtrlPrintType - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Control 4054226350 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Protocol Detailed Print No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Control CtrlProtocolDetPrintNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1937632059 - Control 2431534204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Register</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report EOS113 UTF Register Comm Print - Control CtrlRegNo - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Report 430702778 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>UTF Register Fiscal</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -9163,10 +9988,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939868 - Control EOS Charges - Property Caption</note>
         </trans-unit>
-        <trans-unit id="PageExtension 195491523 - Control 2900826323 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
+        <trans-unit id="PageExtension 195491523 - Control 131510910 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
           <source>Applies mandatory Fuel charges and lets users select optional charges when supported sales or purchase documents are released.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939868 - Control EOS113 Enable Charge - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939868 - Control EOS113 Enable Charges - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 195491523 - Control 3466212417 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
           <source>Guided Posting</source>
