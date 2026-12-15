@@ -387,6 +387,22 @@
           <source>Debug file import completed.</source>
           <target>Importazione file di debug completata.</target>
         </trans-unit>
+        <trans-unit id="Codeunit 1664016257 - NamedType 3933572532" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Store outbound electronic document XML outside posted document headers</source>
+          <target>Archivia l'XML dei documenti elettronici in uscita in una tabella dedicata</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 1664016257 - NamedType 1694091680" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Enable the EDoc. XML Storage feature flag before migrating XML files.</source>
+          <target>Abilitare il flag della funzionalità di archiviazione XML dei documenti elettronici prima di migrare i file XML.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 1664016257 - NamedType 3847532890" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Table %1 is not supported for outbound EDoc. XML storage.</source>
+          <target>La tabella %1 non è supportata per l'archiviazione XML dei documenti elettronici in uscita.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 1664016257 - NamedType 4142198694" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Could not verify the XML BLOB for document %1 in table %2.</source>
+          <target>Impossibile verificare il BLOB XML del documento %1 nella tabella %2.</target>
+        </trans-unit>
         <trans-unit id="Codeunit 1698483756 - Method 1665861916 - NamedType 6722565" translate="yes" size-unit="char" xml:space="preserve">
           <source>All sheets, Sheet by sheet</source>
           <target>Tutti i fogli, Foglio per foglio</target>
@@ -771,34 +787,6 @@
           <source>Notifica ricevuta consegna</source>
           <target>Notifica ricevuta consegna</target>
         </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 1625896033" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for FTE present! - this report cannot be generated!</source>
-          <target>Nessuna sottoscrizione per FTE presente! Questo report non può essere generato!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 2599441456" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Trial subscription for FTE found - day %1 of %2</source>
-          <target>Trovata versione di prova per FTE - Giorno %1 di %2</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 2929049406" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Trial Version</source>
-          <target>Versione trial</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 3269160490" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for FTE present! - Action not allowed!</source>
-          <target>Nessuna sottoscrizione per FTE presente! Azione non consentita!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 3560163384" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Set up a full subscription</source>
-          <target>Richiedere sottoscrizione completa</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 4128705988" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for FTE present! - this page cannot be edited!</source>
-          <target>Nessuna sottoscrizione per FTE presente! Questa pagina non può essere modificata!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3182023526 - NamedType 4205745040" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Subscribe for a free trial or a full activation</source>
-          <target>Richiedere versione trial gratuita o sottoscrizione completa</target>
-        </trans-unit>
         <trans-unit id="Codeunit 3218389941 - Method 2374715398 - NamedType 3578138118" translate="yes" size-unit="char" xml:space="preserve">
           <source>The file %1 were not found</source>
           <target>File %1 non trovato</target>
@@ -1085,7 +1073,7 @@
         </trans-unit>
         <trans-unit id="Page 1003668526 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inbound Electr. Doc. Vendor Setup</source>
-          <target>Doc. Elettr. in entrata. Setup fornitore</target>
+          <target>Doc. Elettr. in entrata. Setup fornitore (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 1012804018 - Control 1069741117 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the value of the "ProfileUID" field.</source>
@@ -1189,7 +1177,7 @@
         </trans-unit>
         <trans-unit id="Page 106929857 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Related Document Lines Data Card</source>
-          <target>Scheda dati Righe documento correlate</target>
+          <target>Scheda dati Righe documento correlate (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 1434270977 - Action 213040082 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Opens related order document card</source>
@@ -1317,7 +1305,7 @@
         </trans-unit>
         <trans-unit id="Page 1472204961 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inb. Electr. Doc. Cash Type Setup</source>
-          <target>Setup tipi cassa doc. elettronico</target>
+          <target>Setup tipi cassa doc. elettronico (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 1576001757 - Control 1555250174 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Lines VAT Amount</source>
@@ -1401,7 +1389,7 @@
         </trans-unit>
         <trans-unit id="Page 1621779896 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Related Documents Data List</source>
-          <target>Lista dati documenti correlati</target>
+          <target>Lista dati documenti correlati (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 1668318867 - Action 1177426868 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Opens related DatiBeniServizi lines page</source>
@@ -1717,7 +1705,7 @@
         </trans-unit>
         <trans-unit id="Page 1838186892 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Outbound Electr. Doc. Group Setup</source>
-          <target>Gruppi setup doc. elettr. in uscita</target>
+          <target>Gruppi setup doc. elettr. in uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 185956770 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inbound Electr. Document Line Detail</source>
@@ -1770,6 +1758,10 @@
         <trans-unit id="Page 2059407302 - Action 1185541708 - Method 1377591017 - NamedType 1593305248" translate="yes" size-unit="char" xml:space="preserve">
           <source>No Char found to convert</source>
           <target>Nessun Char trovato da convertire</target>
+        </trans-unit>
+        <trans-unit id="Page 1339799731 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Outbound EDoc. XML Files (FTE)</source>
+          <target>File XML dei documenti elettronici in uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2059407302 - Action 1185541708 - Method 1377591017 - NamedType 2596615283" translate="yes" size-unit="char" xml:space="preserve">
           <source>Success! The text has been converted</source>
@@ -1869,7 +1861,7 @@
         </trans-unit>
         <trans-unit id="Page 2074362830 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>IX-FE Outbound Document Lots</source>
-          <target>IX-FE Lotti documento uscita</target>
+          <target>IX-FE Lotti documento uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2089379910 - Control 1149165256 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the document identifier of the related order, contract, agreement, reception or linked invoice.</source>
@@ -1969,7 +1961,7 @@
         </trans-unit>
         <trans-unit id="Page 2089379910 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Related Documents Data Card</source>
-          <target>Scheda Dati documenti correlati</target>
+          <target>Scheda Dati documenti correlati (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2110962134 - Control 2304753904 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the value of the Line No. field.</source>
@@ -2061,7 +2053,7 @@
         </trans-unit>
         <trans-unit id="Page 2393948704 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inbound Electr. Doc. Setup Group List</source>
-          <target>Lista gruppi setup doc. elettr. in entrata</target>
+          <target>Lista gruppi setup doc. elettr. in entrata (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2536233598 - Action 2621406067 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Restore Default Settings. Present values will be overwritten</source>
@@ -2709,7 +2701,7 @@
         </trans-unit>
         <trans-unit id="Page 2712102598 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inbound Electr. Doc. Setup Group Card</source>
-          <target>Scheda gruppo setup doc. elettr. in entrata</target>
+          <target>Scheda gruppo setup doc. elettr. in entrata (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2746095585 - Action 2621406067 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Restore Default Settings. Present values will be overwritten</source>
@@ -3037,7 +3029,7 @@
         </trans-unit>
         <trans-unit id="Page 2883045121 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Inbound Electronic Document Preview Card</source>
-          <target>Scheda di anteprima documento elettronico in entrata</target>
+          <target>Scheda di anteprima documento elettronico in entrata (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2885394655 - Action 1107476520 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Opens the original posted document (invoice, credit memo, etc.) related to this electronic document.</source>
@@ -3197,7 +3189,7 @@
         </trans-unit>
         <trans-unit id="Page 2885394655 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>IX-FE Outbound Documents</source>
-          <target>IX-FE Documenti in uscita</target>
+          <target>IX-FE Documenti in uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2899260716 - Control 2551037976 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies setup group code to use</source>
@@ -3213,7 +3205,7 @@
         </trans-unit>
         <trans-unit id="Page 2899260716 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Outbound Electr. Doc. Customer Setup</source>
-          <target>Setup cliente doc. elettr. in uscita</target>
+          <target>Setup cliente doc. elettr. in uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 2970260562 - Control 2897660500 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Record ID</source>
@@ -3261,7 +3253,7 @@
         </trans-unit>
         <trans-unit id="Page 316601092 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Electr. Document Recipients</source>
-          <target>Elettr. Destinatari del documento</target>
+          <target>Elettr. Destinatari del documento (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 316601092 - Control 3210361224 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies a unique code to identify the electronic document recipient for this customer.</source>
@@ -4713,7 +4705,7 @@
         </trans-unit>
         <trans-unit id="Page 3515265808 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>IX-FE Inbound Documents</source>
-          <target>IX-FE documenti in entrata</target>
+          <target>IX-FE documenti in entrata (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 357018280 - Action 3538210097 - Property 1064389655" translate="yes" size-unit="char" xml:space="preserve">
           <source>Get detailed posting details</source>
@@ -5309,7 +5301,7 @@
         </trans-unit>
         <trans-unit id="Page 4168264400 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Outbound Electronic Documents Status Log</source>
-          <target>Registro di stato dei documenti elettronici in uscita</target>
+          <target>Registro di stato dei documenti elettronici in uscita (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 4260823758 - Control 1149165256 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the unique identifier or number of the related document (e.g., order number, contract number, agreement number).</source>
@@ -5389,7 +5381,7 @@
         </trans-unit>
         <trans-unit id="Page 4260823758 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Related Documents Data List</source>
-          <target>Lista dati documenti correlati</target>
+          <target>Lista dati documenti correlati (FTE)</target>
         </trans-unit>
         <trans-unit id="Page 566909354 - Action 3561412755 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Opens related posted document card</source>
@@ -8122,6 +8114,18 @@
         <trans-unit id="Report 1263763223 - Control 2988211330 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Document Type</source>
           <target>Tipo di documento</target>
+        </trans-unit>
+        <trans-unit id="Report 2799472462 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Migrate EDoc. XML Files</source>
+          <target>Migra i file XML dei documenti elettronici</target>
+        </trans-unit>
+        <trans-unit id="Report 2799472462 - NamedType 1694091680" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Enable the EDoc. XML Storage feature flag before running this report.</source>
+          <target>Abilitare il flag della funzionalità di archiviazione XML dei documenti elettronici prima di eseguire questo report.</target>
+        </trans-unit>
+        <trans-unit id="Report 2799472462 - NamedType 522751077" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Migrating electronic document XML files...\Table: #1########################\Processed for table: #2######## of #3########\Processed overall: #4######## of #5########</source>
+          <target>Migrazione dei file XML dei documenti elettronici in corso...\Tabella: #1########################\Elaborati per la tabella: #2######## di #3########\Elaborati complessivamente: #4######## di #5########</target>
         </trans-unit>
         <trans-unit id="Report 1263763223 - Method 1544076788 - NamedType 175889057" translate="yes" size-unit="char" xml:space="preserve">
           <source>Missing document reference.</source>
@@ -11506,6 +11510,50 @@
         <trans-unit id="Table 2834837684 - Field 2177991256 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>EOS Source</source>
           <target>Origine</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Outbound EDoc. XML File</source>
+          <target>File XML del documento elettronico in uscita</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 486908828 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the number of the document associated with the XML file.</source>
+          <target>Specifica il numero del documento associato al file XML.</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 486908828 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Document No.</source>
+          <target>Nr. documento</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 1394711016 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Contains the XML content of the outbound electronic document.</source>
+          <target>Contiene il contenuto XML del documento elettronico in uscita.</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 1394711016 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>XML File</source>
+          <target>File XML</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 883711285 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the unique entry number of the stored XML file.</source>
+          <target>Specifica il numero univoco della registrazione del file XML archiviato.</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 883711285 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Entry No.</source>
+          <target>Nr. movimento</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 3710982960 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the posting date of the document.</source>
+          <target>Specifica la data di registrazione del documento.</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 3710982960 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Posting Date</source>
+          <target>Data di registrazione</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 3017471043 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the table containing the document associated with the XML file.</source>
+          <target>Specifica la tabella contenente il documento associato al file XML.</target>
+        </trans-unit>
+        <trans-unit id="Table 3537818854 - Field 3017471043 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Table No.</source>
+          <target>Nr. tabella</target>
         </trans-unit>
         <trans-unit id="Table 2834837684 - Field 3681711406 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>EOS CharValue</source>
@@ -15650,6 +15698,18 @@
         <trans-unit id="Report 1439355717 - Control 1746928465 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the ending reference date for selecting documents.</source>
           <target>Specifica la data di riferimento finale per la selezione dei documenti.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2795012453 - Method 2127104666 - NamedType 213748089" translate="yes" size-unit="char" xml:space="preserve">
+          <source>If a document has split payment, the field %1 must be empty.</source>
+          <target>In presenza di un documento in Split Payment il campo %1 deve essere vuoto</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2367081079 - Method 2127104666 - NamedType 213748089" translate="yes" size-unit="char" xml:space="preserve">
+          <source>If a document has split payment, the field %1 must be empty.</source>
+          <target>In presenza di un documento in Split Payment il campo %1 deve essere vuoto</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 3056541074 - NamedType 1060059759" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Test document %1 already exists.</source>
+          <target>Il documento di test %1 esiste già.</target>
         </trans-unit>
       </group>
     </body>
