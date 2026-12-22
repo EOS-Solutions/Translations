@@ -7068,6 +7068,24 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field CTD Type - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 4161572316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE801 IUT</source>
+          <target>DE801-IUT</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field DE801 IUT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 4161572316 - Method 2126772001 - NamedType 3189883896" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The DE801 IUT must contain only letters and digits.</source>
+          <target>Der DE801-IUT darf nur Buchstaben und Ziffern enthalten.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field DE801 IUT - Method OnValidate - NamedType InvalidDE801IUTErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1593753621 - Field 229855358 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE801 IUT Manual</source>
+          <target>Manueller DE801-IUT</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Inb. CTD Jnl. Line - Field DE801 IUT Manual - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1593753621 - Field 3458874137 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Source Line No.</source>
           <target>Herkunftszeilennr.</target>
@@ -12230,6 +12248,12 @@
           <target>Die Reserve-CTD-Nr. %1 befindet sich weiterhin im Status %2.</target>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = CTD status</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Create - Method CreateYesNo - NamedType FallbackInProgressLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2320076451 - Method 3520288153 - NamedType 3442802344" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 is already aborted. No new abort operation was performed.</source>
+          <target>CTD %1 ist bereits abgebrochen. Es wurde kein neuer Abbruch durchgeführt.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Create - Method HandleAlreadyAborted - NamedType AlreadyAbortedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 2320076451 - Method 4126520211 - NamedType 43584267" size-unit="char" translate="yes" xml:space="preserve">
           <source>e-DAS %1 created and sent successfully. The fallback (reserve) procedure was not required.</source>
@@ -45280,6 +45304,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DeclaredNetWeight - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 91606861 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies or overrides the IUT used to retrieve an already requested inbound DE801.</source>
+          <target>Gibt den IUT für den Abruf eines bereits angeforderten eingehenden DE801 an oder überschreibt ihn.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DE801IUT - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3161527926 - Control 91606861 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IUT</source>
+          <target>IUT</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Journal - Control EOS112DE801IUT - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 3161527926 - Control 1236879505 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Declared Density</source>
           <target>Deklarierte Dichte</target>
@@ -45543,6 +45579,54 @@
           <target>ADM-EDI-Produktcode</target>
           <note from="Developer" annotates="general" priority="2" />
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Jnl. Entries - Control EOS112ProductCode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3978784754 - Control 1446677318 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3939293698">
+          <source>Specifies that this deposit profile can be used for manual CTD external references when the fuel deposit type is blank.</source>
+          <target>Gibt an, dass dieses Einzahlungsprofil für manuelle externe CTD-Referenzen verwendet werden kann, wenn der Kraftstoff-Einlagerungstyp leer ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939768 - Control EOS112 Accounting Deposit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1151466013 - Control 2782914058 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3870787835">
+          <source>Specifies whether CTD external reference fields are editable when no deposit profile matches this location and item working code.</source>
+          <target>Gibt an, ob externe CTD-Referenzfelder bearbeitet werden können, wenn für diesen Lagerort und den Artikelverarbeitungscode kein Einzahlungsprofil zugeordnet ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939774 - Control EOS112 CTD Ext. Ref. Editable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1859159558 - Field 2782914058 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3891454143">
+          <source>Specifies whether CTD external reference fields are editable when no deposit profile matches this location and item working code.</source>
+          <target>Gibt an, ob externe CTD-Referenzfelder bearbeitet werden können, wenn für diesen Lagerort und den Artikelverarbeitungscode kein Einzahlungsprofil zugeordnet ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939769 - Field EOS112 CTD Ext. Ref. Editable - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1859159558 - Field 2782914058 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3891454143">
+          <source>Allow CTD External Reference Editing</source>
+          <target>Bearbeitung externer CTD-Referenzen zulassen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939769 - Field EOS112 CTD Ext. Ref. Editable - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1346237314 - Field 1446677318 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3038116774">
+          <source>Specifies that this deposit profile can be used for manual CTD external references when the fuel deposit type is blank.</source>
+          <target>Gibt an, dass dieses Einzahlungsprofil für manuelle externe CTD-Referenzen verwendet werden kann, wenn der Kraftstoff-Einlagerungstyp leer ist.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939774 - Field EOS112 Accounting Deposit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1346237314 - Field 1446677318 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3038116774">
+          <source>Accounting Deposit</source>
+          <target>Buchungsdepot</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939774 - Field EOS112 Accounting Deposit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4254230764 - Action 389576912 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the customs travel document associated with the selected goods.</source>
+          <target>Öffnet das Zollbegleitdokument zur ausgewählten Warenposition.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Order Lines - Action EOS112OpenCTD - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4254230764 - Action 389576912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open CTD</source>
+          <target>CTD öffnen</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Inb. CTD Order Lines - Action EOS112OpenCTD - Property Caption</note>
         </trans-unit>
       </group>
     </body>
