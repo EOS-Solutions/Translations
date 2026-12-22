@@ -1892,6 +1892,12 @@
           <target>Data Rif. Est.</target>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS114 Journey Header - Field Ext. Ref. Date - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2275972366 - Field 3229655969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD FallBack Procedure</source>
+          <target>Procedura di Riserva DMF</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS114 Journey Header - Field EOS114 CTD FallBack Procedure - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2275972366 - Field 3768660809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Ext. Ref. No.</source>
           <target>Nr. Rif. Est.</target>
@@ -2741,6 +2747,24 @@
           <note from="Developer" annotates="general" priority="2">%1 = param1, %2 = param2, %3 = param3</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 DSJ Post Sales Order - Method CheckSalesLineLocation - NamedType WhseMgtNotSupported_Err</note>
         </trans-unit>
+        <trans-unit id="Codeunit 76287058 - Method 3081579513 - NamedType 1372236125" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot post Sales Order %1 from Journey %2: invoice posting is enabled, but Posting No. is blank and no Posting No. Series is specified. Enter the invoice number in the journey import or configure a Posting No. Series.</source>
+          <target>Impossibile registrare l’ordine di vendita %1 dal viaggio %2: la registrazione della fattura è attiva, ma il Nr. registrazione è vuoto e non è specificata alcuna serie di registrazione. Valorizzare il numero fattura nei dati d’importazione tentata vendita oppure configurare una serie di registrazione.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Sales Order No., %2 = Journey No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 DSJ Post Sales Order - Method CheckJourneyPostingNo - NamedType MissingPostingNoSeriesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 76287058 - Method 3081579513 - NamedType 2425300927" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot post Sales Order %1 from Journey %2: invoice posting is enabled, but Posting No. is blank and Posting No. Series %3 does not assign numbers automatically. Enter the invoice number in the journey import or configure an automatic Posting No. Series.</source>
+          <target>Impossibile registrare l’ordine di vendita %1 dal viaggio %2: la registrazione della fattura è attiva, ma il Nr. registrazione è vuoto e la serie %3 non assegna numeri automaticamente. Valorizzare il numero fattura nei dati d’importazione tentata vendita oppure configurare una serie di registrazione automatica.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Sales Order No., %2 = Journey No., %3 = Posting No. Series</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 DSJ Post Sales Order - Method CheckJourneyPostingNo - NamedType NonAutomaticPostingNoSeriesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 76287058 - Method 3081579513 - NamedType 286458353" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot post Sales Order %1 from Journey %2: guided posting operation %3 uses the invoice number as the shipment number, but invoice posting is disabled and Posting No. is blank. Check the journey import posting setup or provide the Posting No. before posting.</source>
+          <target>Impossibile registrare l’ordine di vendita %1 dal viaggio %2: l’operazione guidata %3 usa il numero fattura come numero della spedizione, ma la registrazione della fattura è disattivata e il Nr. registrazione è vuoto. Verificare il setup di posting dell’importazione tentata vendita o valorizzare il Nr. registrazione prima della registrazione.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = Sales Order No., %2 = Journey No., %3 = Guided Posting Operation</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 DSJ Post Sales Order - Method CheckJourneyPostingNo - NamedType InvoiceNoRequiredForShipmentErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 3394714247 - Method 3339784642 - NamedType 884551554" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Location %1 for Transfer Order %2 Line %3 requires Warehouse Management, which is not supported by this process.</source>
           <target>L’ubicazione %1 per l’ordine di trasferimento %2 riga %3 richiede la gestione magazzino, che non è supportata da questo processo.</target>
@@ -2934,6 +2958,12 @@
           <target>La creazione del CTD non è riuscita per la riga (o le righe) del viaggio %1, documento di tipo %2 numero %3: %4</target>
           <note from="Developer" annotates="general" priority="2">%1 = Journey line numbers, %2 = Document Type, %3 = Document No., %4 = Error details.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 Journey CTD Mgt - Method AddCTDCreationError - NamedType CTDCreationFailedJourneyLinesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 805884148 - Method 176411535 - NamedType 1639818052" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The CTD document %1 allocated to journey %2 line %3 was not found.</source>
+          <target>Il documento DMF %1 allocato al viaggio %2, riga %3, non è stato trovato.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD Entry No., %2 = Journey No., %3 = Line No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS114 Journey CTD Mgt - Method GetEffectiveCTDForJourneyLine - NamedType EffectiveCTDNotFoundErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 805884148 - Method 33280357 - NamedType 3148176709" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD creation failed for %1 %2: %3</source>
@@ -5090,6 +5120,12 @@
           <source>Specifies the reserve procedure status for the journey.</source>
           <target>Specifica lo stato della procedura di riserva per il viaggio.</target>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS114 Journey Card - Control CTD_ReserveProcedureStatus - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4014022451 - Control 3284114799 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether the CTD reserve procedure is requested for this journey.</source>
+          <target>Indica se per questo viaggio è richiesta la procedura di riserva DMF.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS114 Journey Card - Control CTD_FallBackProcedure - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 4014022451 - Control 2811607383 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>GAS</source>
