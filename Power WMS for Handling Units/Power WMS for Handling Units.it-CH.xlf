@@ -231,6 +231,14 @@
           <source>Scanner Setup Code for Handling Unit</source>
           <target>Indica il codice setup scanner per la lettura delle unità di carico</target>
         </trans-unit>
+        <trans-unit id="PageExtension 1058216711 - Control 4179511469 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Pick &amp; Pack</source>
+          <target>Pick &amp; Pack</target>
+        </trans-unit>
+        <trans-unit id="PageExtension 1058216711 - Control 256680822 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Check coherence during HU creation by Pick And Pack. If both number and packaging material are provided, an existing handling unit for given number must have the same type as specified.</source>
+          <target>Controllo di coerenza durante la creazione UdC da Pick &amp; Pack. Se sono indicati sia il numero che il materiale di imballaggio, una UdC esistente per quel numero deve essere dello stesso tipo indicato tramite il materiale di imballaggio.</target>
+        </trans-unit>
         <trans-unit id="PageExtension 3534448327 - Control 2599229313 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies the Handling Unit No.</source>
           <target>Indica il nr. unità di carico</target>
@@ -294,6 +302,10 @@
         <trans-unit id="PageExtension 78957275 - Control 1989372108 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Handling Unit No. for Pick &amp; Pack</source>
           <target>Nr. unità di carico per Pick &amp; Pack</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3098922748 - Field 256680822 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Check Handling Unit Coherence in P&amp;P</source>
+          <target>Verifica coerenza UdC in Pick &amp; Pack</target>
         </trans-unit>
         <trans-unit id="PageExtension 78957275 - Control 3801726478 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies if the line is managed with Pick &amp; Pack</source>
@@ -1036,8 +1048,8 @@
           <target>Nr. unità di carico mancante.</target>
         </trans-unit>
         <trans-unit id="Codeunit 470245571 - Method 1983700343 - NamedType 3345041532" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Handling Unit %1 of Type %2 and Packaging Material %3 already exists</source>
-          <target>Unità di carico %1 di tipo %2 e materiale di imballaggio %3 esiste già</target>
+          <source>Handling Unit %1 of Type %2 and Packaging Material %3 already exists. Selected Packaging Material: %4</source>
+          <target>Unità di carico %1 di tipo %2 e materiale di imballaggio %3 esiste già. Materiale di imballaggio selezionato: %4</target>
         </trans-unit>
         <trans-unit id="Codeunit 470245571 - Method 1983700343 - NamedType 617872251" size-unit="char" translate="yes" xml:space="preserve">
           <source>Handling Unit %1 has a different Parent: %2</source>
