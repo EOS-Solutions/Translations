@@ -10563,6 +10563,46 @@
           <note from="Developer" annotates="general" priority="2">%1 = source line no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetCurrentSourceLocation - NamedType UnsupportedSourceErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 666676655" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recovery diagnostics are available only for a failed, accepted, standard DE813 change to a customer.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType DiagnosticsNotAvailableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 561606612" size-unit="char" translate="yes" xml:space="preserve">
+          <source>not created</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType TargetOrderNotCreatedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 373840979" size-unit="char" translate="yes" xml:space="preserve">
+          <source>record not found</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType TargetOrderMissingLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 2032626186" size-unit="char" translate="yes" xml:space="preserve">
+          <source>none</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType RelatedDE801NotFoundLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 1603694561" size-unit="char" translate="yes" xml:space="preserve">
+          <source>could not be checked</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType RelatedDE801NotCheckedLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 3092466062" size-unit="char" translate="yes" xml:space="preserve">
+          <source>available</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType ResumeAvailableLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 798313795" size-unit="char" translate="yes" xml:space="preserve">
+          <source>not available</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType ResumeUnavailableLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 307143589" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE813 %1; flow status %2; last error: %3. Target customer %4, ship-to %5. Target sales order %6 (%7). Related DE801: %8. Local resume: %9.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = status, %3 = failure detail, %4 = target customer, %5 = ship-to code, %6 = target sales order no., %7 = target sales order status, %8 = related DE801 entry no., %9 = resume availability.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetFailedDasCustomerTargetRecoveryDetails - NamedType RecoveryDetailsLbl</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 2856431602 - NamedType 3013264889" size-unit="char" translate="yes" xml:space="preserve">
           <source>Payload line %1 on CTD %2 has no posted source quantity for the no-merchandise document.</source>
           <note from="Developer" annotates="general" priority="2">%1 = payload line no., %2 = CTD entry no.</note>
@@ -10652,6 +10692,16 @@
           <source>No-merchandise CTD %1 is not linked to a completed 813 change destination.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ProcessCompletedNoMerchandise - NamedType NotChangeDestinationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 1789893051 - NamedType 2059524438" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local recovery is not available for DE813 %1. Inspect the recovery details and resolve any existing DE801 or target-order mismatch before retrying.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ResumeFailedDasCustomerTarget - NamedType RecoveryNotAvailableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 1789893051 - NamedType 2241005493" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local recovery started for DE813 %1 and target sales order %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = target sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ResumeFailedDasCustomerTarget - NamedType RecoveryStartedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 640485569 - NamedType 2561848190" size-unit="char" translate="yes" xml:space="preserve">
           <source>No-merchandise CTD %1 is aborted. It must be reviewed before the negative sales correction can be posted.</source>
@@ -14648,6 +14698,31 @@
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ChangeDestination - Method OnAction - NamedType AdmStatusErr</note>
         </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1624225725 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Opens the target sales order created by the accepted DE813. Existing CTD editability and field protections remain active.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112OpenRecoveryTargetOrder - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1624225725 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Recovery Target Order</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112OpenRecoveryTargetOrder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1624225725 - Method 1377591017 - NamedType 1749008583" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 could not be reloaded for recovery.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112OpenRecoveryTargetOrder - Method OnAction - NamedType RecoveryDocumentMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1624225725 - Method 1377591017 - NamedType 104161350" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change information for DE813 %1 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112OpenRecoveryTargetOrder - Method OnAction - NamedType RecoveryChangeInfoMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1624225725 - Method 1377591017 - NamedType 3045352101" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The target sales order for failed DE813 %1 could not be opened. Review Recovery Details and the CTD log.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112OpenRecoveryTargetOrder - Method OnAction - NamedType RecoveryTargetOrderUnavailableErr</note>
+        </trans-unit>
         <trans-unit id="Page 2705504334 - Action 955316189 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>View the files associated with this customs travel document.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -14732,6 +14807,51 @@
           <source>Only a failed DE813 message can be aborted from this action.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action AbortFailed813 - Method OnAction - NamedType FailedDE813Err</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 3796222192 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the failed DE813 status, last error, target customer, target sales order and related DE801.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112RecoveryDiagnostics - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 3796222192 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Recovery Details</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112RecoveryDiagnostics - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 3796222192 - Method 1377591017 - NamedType 1749008583" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 could not be reloaded for recovery.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112RecoveryDiagnostics - Method OnAction - NamedType RecoveryDocumentMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resumes the local completion step of an accepted DE813 customer-target change without resending the DE813.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resume Local Completion</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Method 1377591017 - NamedType 1749008583" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 could not be reloaded for recovery.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Method OnAction - NamedType RecoveryDocumentMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Method 1377591017 - NamedType 104161350" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Change information for DE813 %1 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Method OnAction - NamedType RecoveryChangeInfoMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Method 1377591017 - NamedType 2059524438" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local recovery is no longer available for DE813 %1. Review Recovery Details before retrying.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Method OnAction - NamedType RecoveryNotAvailableErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 834885462 - Method 1377591017 - NamedType 2470994992" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resume local completion for failed DE813 %1 and target sales order %2? The DE813 will not be sent again, but the normal completion may create or process related DE815 and DE801 documents.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = target sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ResumeFailedDE813 - Method OnAction - NamedType ResumeRecoveryQst</note>
         </trans-unit>
         <trans-unit id="Page 2705504334 - Action 258252707 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Opens receipt validation for the inbound customs travel document.</source>
@@ -31093,6 +31213,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD Page Opening Filter - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 790301669 - Control 3551046442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
+          <source>Enables additional diagnostics and guarded local-resume actions for failed DE813 customer-target changes. It does not unlock fields generated by DE813.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD Recovery Actions - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 790301669 - Control 1084394529 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
           <source>When enabled, checks the required CTD information when a supported document is released.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -35602,6 +35727,16 @@
           <source>Prefilter data with Chart rules on Page opening</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Page Opening Filter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 792817649 - Field 3551046442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
+          <source>Enables additional diagnostics and guarded local-resume actions for failed DE813 customer-target changes. It does not unlock fields generated by DE813.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Recovery Actions - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 792817649 - Field 3551046442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
+          <source>CTD Recovery Actions Active</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Recovery Actions - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 792817649 - Field 1084394529 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
           <source>Ctd data validation on Document Release</source>
