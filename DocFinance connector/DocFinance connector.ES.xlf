@@ -39,6 +39,10 @@
           <source>Missing payment method in "%1" record or "%2"</source>
           <target>Falta método de pago en el registro "%1" o "%2"</target>
         </trans-unit>
+        <trans-unit id="Codeunit 2018922889 - Method 1665861916 - NamedType 1964414747" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The %1 must be set to "%2" to run this action.</source>
+          <target>El %1 debe establecerse en "%2" para ejecutar esta acción.</target>
+        </trans-unit>
         <trans-unit id="Codeunit 2283227373 - Method 1040332735 - NamedType 1259361324" translate="yes" size-unit="char" xml:space="preserve">
           <source>Do you want to delete the selected line or lines?</source>
           <target>¿Desea eliminar la línea o líneas seleccionadas?</target>
@@ -67,6 +71,22 @@
           <source>The sum of those batch lines does not equal zero: %1</source>
           <target>La suma de esas líneas de lote no es igual a cero: %1</target>
         </trans-unit>
+        <trans-unit id="Codeunit 1580263792 - Method 1665861916 - NamedType 1964414747" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The %1 must be set to "%2" or "%3" to run this action.</source>
+          <target>El %1 debe establecerse en "%2" o "%3" para ejecutar esta acción.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2771688348 - Method 1665861916 - NamedType 1964414747" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The %1 must be set to "%2" to run this action.</source>
+          <target>El %1 debe establecerse en "%2" para ejecutar esta acción.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2672739686 - Method 1665861916 - NamedType 3255569292" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Retention management is enabled, but no retention period is configured in setup.</source>
+          <target>La gestión de retención está habilitada, pero no se ha configurado ningún periodo de retención.</target>
+        </trans-unit>
+        <trans-unit id="Codeunit 2077446059 - Method 4089338765 - NamedType 1685067840" translate="yes" size-unit="char" xml:space="preserve">
+          <source>If you change %1, the existing sales lines will be deleted and new sales lines based on the new information on the header will be created.\\Do you want to continue?</source>
+          <target>Si cambia %1, las líneas de venta existentes se eliminarán y se crearán nuevas líneas de venta basadas en la nueva información de la cabecera.\\¿Desea continuar?</target>
+        </trans-unit>
         <trans-unit id="Codeunit 302870352 - Method 1638975630 - NamedType 1682172065" translate="yes" size-unit="char" xml:space="preserve">
           <source>The export contains duplicated records: %1</source>
           <target>La exportación contiene registros duplicados: %1</target>
@@ -82,34 +102,6 @@
         <trans-unit id="Codeunit 3506086165 - Method 3728428705 - NamedType 604720679" translate="yes" size-unit="char" xml:space="preserve">
           <source>Are you sure that you want to reject the selected batch?\Batch: %1\Created: %2\\The action is irreversible!</source>
           <target>¿Está seguro de que desea rechazar el lote seleccionado?-Batch: %1-Created: %2-La acción es irreversible!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 1625896033" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for DocFinance present! - this report cannot be generated!</source>
-          <target>¡No hay suscripción para DCF presente! - ¡Este informe no se puede generar!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 2599441456" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Trial subscription for DocFinance found - day %1 of %2</source>
-          <target>Se ha encontrado una suscripción de prueba para DocFinance - día %1 de %2</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 2929049406" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Trial Version</source>
-          <target>Versión de prueba</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 3269160490" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for DocFinance present! - Action not allowed!</source>
-          <target>¡No hay suscripción para DCF presente! - ¡Acción no permitida!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 3560163384" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Set up a full subscription</source>
-          <target>Configurar una suscripción</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 4128705988" translate="yes" size-unit="char" xml:space="preserve">
-          <source>No subscription for DocFinance present! - This page cannot be used!</source>
-          <target>¡No hay suscripción para DCF presente! - ¡Esta página no se puede editar!</target>
-        </trans-unit>
-        <trans-unit id="Codeunit 3600054511 - NamedType 4205745040" translate="yes" size-unit="char" xml:space="preserve">
-          <source>Subscribe for a free trial or a full activation</source>
-          <target>Suscríbete para una activación</target>
         </trans-unit>
         <trans-unit id="Codeunit 3911913361 - Method 142198285 - NamedType 1340729869" translate="yes" size-unit="char" xml:space="preserve">
           <source>Source No. not existing or blocked: %1</source>
@@ -182,6 +174,22 @@
         <trans-unit id="Enum 907481905 - EnumValue 87408810 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Reminder</source>
           <target>Recordatorio</target>
+        </trans-unit>
+        <trans-unit id="Enum 553086793 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Export Mode</source>
+          <target>Modo de exportación</target>
+        </trans-unit>
+        <trans-unit id="Enum 553086793 - EnumValue 3871914047 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Complete Asynchronous</source>
+          <target>Completa asíncrona</target>
+        </trans-unit>
+        <trans-unit id="Enum 553086793 - EnumValue 868009632 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Complete Synchronous</source>
+          <target>Completa sincrónica</target>
+        </trans-unit>
+        <trans-unit id="Enum 553086793 - EnumValue 3788325996 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Incremental Asynchronous</source>
+          <target>Incremental asíncrona</target>
         </trans-unit>
         <trans-unit id="Page 1097547882 - Control 3320823955 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Line No. that express the order the lines has been exported</source>
@@ -355,6 +363,10 @@
           <source>DocFinance Master Data</source>
           <target>DocFinance Master Data</target>
         </trans-unit>
+        <trans-unit id="Page 1932812768 - Method 2101019661 - NamedType 1462547783" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The current export mode is "%1" and no batch is prepared for export.</source>
+          <target>El modo de exportación actual es "%1" y no hay ningún lote preparado para la exportación.</target>
+        </trans-unit>
         <trans-unit id="Page 210430149 - Control 3320823955 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Line No. that express the order the lines has been exported</source>
           <target>Línea No. que expresan el orden en que las líneas se han exportado</target>
@@ -426,6 +438,14 @@
         <trans-unit id="Page 2329955237 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>DocFinance Receivable/Payable</source>
           <target>DocFinance por cobrar/pagar</target>
+        </trans-unit>
+        <trans-unit id="Page 2329955237 - Method 2101019661 - NamedType 1964414747" translate="yes" size-unit="char" xml:space="preserve">
+          <source>This export mode is not available for Receivables/Payables</source>
+          <target>Este modo de exportación no está disponible para cobros/pagos</target>
+        </trans-unit>
+        <trans-unit id="Page 2329955237 - Method 2101019661 - NamedType 1462547783" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The current export mode is "%1" and no batch is prepared for export.</source>
+          <target>El modo de exportación actual es "%1" y no hay ningún lote preparado para la exportación.</target>
         </trans-unit>
         <trans-unit id="Page 2351867756 - Action 58484011 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>View the records related to this batch</source>
@@ -623,9 +643,77 @@
           <source>Clear pending import records</source>
           <target>Borrar registros de importación pendientes</target>
         </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 64030706 - Property 1064389655" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Create MasterData Job Queue</source>
+          <target>Crear cola de proyectos de datos maestros</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 64030706 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a job queue that generates the records for the future DocFinance MasterData export.</source>
+          <target>Crea una cola de proyectos que genera los registros para la futura exportación de datos maestros de DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 64030706 - Property 247559172" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Click here to create the job queue to handle the MasterData export.</source>
+          <target>Haga clic aquí para crear la cola de proyectos que gestiona la exportación de datos maestros.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 64030706 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Job Queue - Export MasterData</source>
+          <target>Cola de proyectos - Exportar datos maestros</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 821077133 - Property 1064389655" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Create Receivables/Payables Job Queue</source>
+          <target>Crear cola de proyectos de cobros/pagos</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 821077133 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Creates a job queue that generates the records for the future DocFinance Receivables/Payables export.</source>
+          <target>Crea una cola de proyectos que genera los registros para la futura exportación de cobros/pagos de DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 821077133 - Property 247559172" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Click here to create the job queue to handle the Receivables/Payables export.</source>
+          <target>Haga clic aquí para crear la cola de proyectos que gestiona la exportación de cobros/pagos.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 821077133 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Job Queue - Export Receivables/Payables</source>
+          <target>Cola de proyectos - Exportar cobros/pagos</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 3930624466 - Property 1064389655" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Create Job Queue</source>
+          <target>Crear cola de trabajos</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 3930624466 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Executes the "Open Retention Job Queue" action</source>
+          <target>Ejecuta la acción "Abrir cola de proyectos de retención"</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 3930624466 - Property 247559172" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Click here to create the job queue to handle the retention.</source>
+          <target>Haga clic aquí para crear la cola de proyectos que gestiona la retención.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 3930624466 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Job Queue - Retention Policy</source>
+          <target>Cola de proyectos - Directiva de retención</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 4172271644 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Runs a benchmark of the DocFinance export performance.</source>
+          <target>Ejecuta una prueba comparativa del rendimiento de la exportación de DocFinance.</target>
+        </trans-unit>
         <trans-unit id="Page 3009369369 - Action 4172271644 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Export Performances Benchmark</source>
           <target>Benchmark de rendimiento de exportación</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 1399700417 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Executes the export as it has been done by docFinance. The records will be loaded for the future DocFinance export.</source>
+          <target>Ejecuta la exportación tal como la realizaba docFinance. Los registros se cargarán para la futura exportación de DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 1399700417 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Export MasterData (Async)</source>
+          <target>Exportar datos maestros (asincrónico)</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 362490905 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Executes the export as it has been done by docFinance. The records will be loaded for the future DocFinance export.</source>
+          <target>Ejecuta la exportación tal como la realizaba docFinance. Los registros se cargarán para la futura exportación de DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Action 362490905 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Export Receiv/Payable (Async)</source>
+          <target>Exportar cobros/pagos (asincrónico)</target>
         </trans-unit>
         <trans-unit id="Page 3009369369 - Control 100511243 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>The G/L Account where losses will be imported</source>
@@ -646,6 +734,14 @@
         <trans-unit id="Page 3009369369 - Control 1061866145 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>The prefix to identify Purchase Receipts</source>
           <target>El prefijo para identificar los recibos de compra</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 1717271313 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The prefix to identify Purchase Return Orders</source>
+          <target>El prefijo utilizado para identificar pedidos de devolución de compra</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 1809979147 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The prefix to identify Purchase Return Shipment</source>
+          <target>El prefijo utilizado para identificar envíos de devolución de compra</target>
         </trans-unit>
         <trans-unit id="Page 3009369369 - Control 1074715950 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Journals</source>
@@ -691,6 +787,18 @@
           <source>Prefix used in front of Vendor Code</source>
           <target>Prefijo utilizado delante del código de proveedor</target>
         </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 2094552352 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Synchronization Mode</source>
+          <target>Modo de sincronización</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 2531314653 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the MasterData Export Mode field.</source>
+          <target>Especifica el valor del campo Modo de exportación de datos maestros.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 688893787 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the Receive/Payable Export Mode field.</source>
+          <target>Especifica el valor del campo Modo de exportación de cobros/pagos.</target>
+        </trans-unit>
         <trans-unit id="Page 3009369369 - Control 1768934958 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Environment Name in SaaS and Service name onPrem</source>
           <target>Nombre del entorno en SaaS y nombre del servicio onPrem</target>
@@ -707,9 +815,33 @@
           <source>Flag to export shipment/receipt</source>
           <target>Bandera para exportar envío/recibo</target>
         </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 1939457226 - Method 2126772001 - NamedType 3373226801" translate="yes" size-unit="char" xml:space="preserve">
+          <source>You must flag "%1" to export detail shipment/receipt</source>
+          <target>Debe marcar "%1" para exportar el detalle de envío/recepción</target>
+        </trans-unit>
         <trans-unit id="Page 3009369369 - Control 2030401322 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Specifies whether to include the DocFinance numerator when building the Document No. in Gen. Journal Lines.</source>
           <target>Especifica si se debe incluir el numerador de DocFinance al crear el número de documento. en Líneas del Diario General.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 3991167028 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Log Retention</source>
+          <target>Retención de registros</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 2955864073 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the Data Deletion Mode field.</source>
+          <target>Especifica el valor del campo Modo de eliminación de datos.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 655597566 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Number of records to delete in each DocFinance table (Import/MasterData/Receiv_Payable) in each exection of the Retention Job Queue. Suggested values is 10000. If empty the value used is 1000 in Full mode and 10000 in chunk mode.</source>
+          <target>Número de registros que se eliminarán en cada tabla DocFinance (Importación/Datos maestros/Cobros_Pagos) en cada ejecución del trabajo de la cola de proyectos de retención. El valor recomendado es 10000. Si está vacío, el valor utilizado es 1000 en el modo completo y 10000 en el modo por bloques.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 1034600144 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the retention period (days) of the export archive.</source>
+          <target>Especifica el valor del periodo de retención (días) del archivo de exportación.</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 3257306999 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies the value of the retention period (days) of the import archive.</source>
+          <target>Especifica el valor del periodo de retención (días) del archivo de importación.</target>
         </trans-unit>
         <trans-unit id="Page 3009369369 - Control 2140072498 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>Commercial Line Code exported</source>
@@ -774,6 +906,14 @@
         <trans-unit id="Page 3009369369 - Control 3370527994 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>The prefix to identify Sales Orders</source>
           <target>El prefijo para identificar pedidos de ventas</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 4236056584 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The prefix to identify Sales Return Orders</source>
+          <target>El prefijo utilizado para identificar pedidos de devolución de venta</target>
+        </trans-unit>
+        <trans-unit id="Page 3009369369 - Control 2261778818 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>The prefix to identify Sales Return Shipments</source>
+          <target>El prefijo utilizado para identificar recepciones de devolución de venta</target>
         </trans-unit>
         <trans-unit id="Page 3009369369 - Control 380228022 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>API Publisher/group/version</source>
@@ -1091,6 +1231,14 @@
           <source>Error Text</source>
           <target>Texto de error</target>
         </trans-unit>
+        <trans-unit id="Query 3415236457 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>DCF Customer Ledger Entry</source>
+          <target>Movimiento de cliente de DCF</target>
+        </trans-unit>
+        <trans-unit id="Query 3226082561 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>DCF Vendor Ledger Entry</source>
+          <target>Movimiento de proveedor de DCF</target>
+        </trans-unit>
         <trans-unit id="Page 480835957 - Control 3511005630 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Error Details</source>
           <target>Detalles del error</target>
@@ -1102,6 +1250,10 @@
         <trans-unit id="Page 84639351 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>DocFinance Import Administration</source>
           <target>Administración de importaciones de DocFinance</target>
+        </trans-unit>
+        <trans-unit id="Page 84639351 - Method 2334447771 - NamedType 6914721" translate="yes" size-unit="char" xml:space="preserve">
+          <source>No subscription for DocFinance present! - Action not allowed!</source>
+          <target>¡No hay suscripción para DCF presente! - ¡Acción no permitida!</target>
         </trans-unit>
         <trans-unit id="PageExtension 107796347 - Control 1832181786 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
           <source>The DCF bank account codified in DocFinance</source>
@@ -1575,6 +1727,10 @@
           <source>Countervalue</source>
           <target>Contravalor</target>
         </trans-unit>
+        <trans-unit id="Table 1691510685 - Field 120638978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CUP</source>
+          <target>CUP</target>
+        </trans-unit>
         <trans-unit id="Table 1691510685 - Field 1573505776 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Financial Item</source>
           <target>Elemento financiero</target>
@@ -1626,6 +1782,10 @@
         <trans-unit id="Table 1691510685 - Field 2437919625 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Chart Of Accounts</source>
           <target>Plan de cuentas</target>
+        </trans-unit>
+        <trans-unit id="Table 1691510685 - Field 572391823 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CIG</source>
+          <target>CIG</target>
         </trans-unit>
         <trans-unit id="Table 1691510685 - Field 2588654952 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Origin</source>
@@ -1714,6 +1874,14 @@
         <trans-unit id="Table 1691510685 - Field 4267346559 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Source Document No.</source>
           <target>Documento de origen No.</target>
+        </trans-unit>
+        <trans-unit id="Table 1691510685 - Field 3627141058 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Source Entry No.</source>
+          <target>Entrada de origen No.</target>
+        </trans-unit>
+        <trans-unit id="Table 1691510685 - Field 646284093 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Source Table</source>
+          <target>Tabla de origen</target>
         </trans-unit>
         <trans-unit id="Table 1691510685 - Field 541734643 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Exchange Rate</source>
@@ -1967,6 +2135,14 @@
           <source>Loss G/L Account No.</source>
           <target>Pérdida de cuenta de mayor No.</target>
         </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 2531314653 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>MasterData Export Mode</source>
+          <target>Modo de exportación de datos maestros</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 2531314653 - Method 2126772001 - NamedType 1290373951" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Changing the export mode will delete existing asynchronous master data batch. Do you want to continue?</source>
+          <target>Si se cambia el modo de exportación, se eliminará el lote asincrónico de datos maestros existente. ¿Desea continuar?</target>
+        </trans-unit>
         <trans-unit id="Table 3009369369 - Field 1020200125 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Transactions Nos.</source>
           <target>Transacciones Nos.</target>
@@ -1979,9 +2155,29 @@
           <source>Purchase Receipt Code</source>
           <target>Prefijo de recibo de compra</target>
         </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 1987017010 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Purchase Return Order Code</source>
+          <target>Código de pedido de devolución de compra</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 456397972 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Purchase Return Shipment Code</source>
+          <target>Código de envío de devolución de compra</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 688893787 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Receive/Payable Export Mode</source>
+          <target>Modo de exportación de cobros/pagos</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 688893787 - Method 2126772001 - NamedType 1290373951" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Changing the export mode will delete existing asynchronous receive/payable data batch. Do you want to continue?</source>
+          <target>Si se cambia el modo de exportación, se eliminará el lote asincrónico de datos de cobros/pagos existente. ¿Desea continuar?</target>
+        </trans-unit>
         <trans-unit id="Table 3009369369 - Field 1117636508 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Expired Installments Rating</source>
           <target>Clasificación de plazos expirado</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 1034600144 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Export Archive Ret. Period</source>
+          <target>Periodo de retención del archivo de exportación</target>
         </trans-unit>
         <trans-unit id="Table 3009369369 - Field 1236823076 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>DocCredit Enabled</source>
@@ -2079,6 +2275,10 @@
           <source>Gen. Jnl. Template</source>
           <target>Plantilla General Jnl.</target>
         </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 3257306999 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Import Archive Ret. Period</source>
+          <target>Periodo de retención del archivo de importación</target>
+        </trans-unit>
         <trans-unit id="Table 3009369369 - Field 3264934532 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Default Customer Rating</source>
           <target>Calificación predeterminada del cliente</target>
@@ -2086,6 +2286,14 @@
         <trans-unit id="Table 3009369369 - Field 3370527994 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Sales Order Code</source>
           <target>Prefijo de pedido de ventas</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 1784761039 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Sales Return Order Code</source>
+          <target>Código de pedido de devolución de venta</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 509644457 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Sales Return Receipt Code</source>
+          <target>Código de recepción de devolución de venta</target>
         </trans-unit>
         <trans-unit id="Table 3009369369 - Field 3461834954 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Description</source>
@@ -2099,6 +2307,10 @@
           <source>Default Vendor Rating</source>
           <target>Clasificación de proveedores predeterminada</target>
         </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 655597566 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Deletion Chunk Size</source>
+          <target>Tamaño del fragmento de eliminación</target>
+        </trans-unit>
         <trans-unit id="Table 3009369369 - Field 554400007 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Dishonored Transitory Account No.</source>
           <target>Cuenta transitoria deshonrada No.</target>
@@ -2110,6 +2322,14 @@
         <trans-unit id="Table 3009369369 - Field 832351836 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Customer Export Prefix</source>
           <target>Prefijo de exportación del cliente</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 2955864073 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Data Deletion Mode</source>
+          <target>Modo de eliminación de datos</target>
+        </trans-unit>
+        <trans-unit id="Table 3009369369 - Field 2955864073 - Property 62802879" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Full,Chunk</source>
+          <target>Lleno,Trozo</target>
         </trans-unit>
         <trans-unit id="Table 3009369369 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>DocFinance Setup</source>
@@ -2351,6 +2571,10 @@
           <source>Countervalue</source>
           <target>Contravalor</target>
         </trans-unit>
+        <trans-unit id="Table 3495355733 - Field 120638978 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CUP</source>
+          <target>CUP</target>
+        </trans-unit>
         <trans-unit id="Table 3495355733 - Field 1573505776 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Financial Item</source>
           <target>Elemento financiero</target>
@@ -2402,6 +2626,10 @@
         <trans-unit id="Table 3495355733 - Field 2437919625 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Chart Of Accounts</source>
           <target>Plan de cuentas</target>
+        </trans-unit>
+        <trans-unit id="Table 3495355733 - Field 572391823 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CIG</source>
+          <target>CIG</target>
         </trans-unit>
         <trans-unit id="Table 3495355733 - Field 2588654952 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Origin</source>
@@ -2494,6 +2722,14 @@
         <trans-unit id="Table 3495355733 - Field 4267346559 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Source Document No.</source>
           <target>Documento de origen No.</target>
+        </trans-unit>
+        <trans-unit id="Table 3495355733 - Field 3627141058 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Source Entry No.</source>
+          <target>Entrada de origen No.</target>
+        </trans-unit>
+        <trans-unit id="Table 3495355733 - Field 646284093 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Source Table</source>
+          <target>Tabla de origen</target>
         </trans-unit>
         <trans-unit id="Table 3495355733 - Field 541734643 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Exchange Rate</source>
@@ -2726,6 +2962,30 @@
         <trans-unit id="TableExtension 3535993458 - Field 1151078226 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Document Total Amount (LCY)</source>
           <target>Importe total del documento (LCY)</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 3535993458 - Field 2016671495 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CG Key of DCF Export</source>
+          <target>Clave CG de exportación DCF</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 516419396 - Field 2016671495 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>CG Key of DCF Export</source>
+          <target>Clave CG de exportación DCF</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 516419396 - Field 114500114 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the payment method linked to this entry is excluded from DocFinance export.</source>
+          <target>Especifica si el método de pago vinculado a este movimiento está excluido de la exportación a DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 516419396 - Field 114500114 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Ignore DocFinance Export</source>
+          <target>Ignorar la exportación de DocFinance</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 516419396 - Field 3745083585 - Property 1295455071" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Specifies whether the customer linked to this entry is excluded from DocFinance export.</source>
+          <target>Especifica si el cliente vinculado a este movimiento está excluido de la exportación a DocFinance.</target>
+        </trans-unit>
+        <trans-unit id="TableExtension 516419396 - Field 3745083585 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
+          <source>Skip DocFinance Export</source>
+          <target>Omitir exportación de DocFinance</target>
         </trans-unit>
         <trans-unit id="TableExtension 4104064487 - Field 2850516095 - Property 2879900210" translate="yes" size-unit="char" xml:space="preserve">
           <source>Skip DocFinance Export</source>
