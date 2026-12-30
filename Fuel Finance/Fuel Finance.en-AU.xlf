@@ -4538,6 +4538,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Customs Travel Document - Field EOS112 Fallback Segment Count - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1188790560 - Field 1759119994 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD Posting Released</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table EOS112 Customs Travel Document - Field EOS112 Posting Released - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 1188790560 - Field 3676003639 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Error Code</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -10083,6 +10088,11 @@
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDasDestination - NamedType DE818ExistsErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 3229768494 - NamedType 2039435380" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A new destination change cannot be started while DE813 %1 has a temporary posting release. Ship the linked correction order first.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = DE813 CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ChangeDestination - NamedType PostingReleaseActiveErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 878691630 - NamedType 1022146444" size-unit="char" translate="yes" xml:space="preserve">
           <source>Cannot change destination: no parent eAD document found with Entry No. %1.</source>
           <note from="Developer" annotates="general" priority="2">%1 = param1</note>
@@ -10148,6 +10158,41 @@
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method EnsureDasPayloadLineNumbers - NamedType PayloadLineMappingInconsistentErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 965471547 - NamedType 1666420495" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The CTD parent chain for entry %1 is invalid. A parent entry must precede its child.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = current CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetInitialDasDocument - NamedType InvalidParentChainErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 965471547 - NamedType 1140436751" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Parent CTD %1 for entry %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = parent CTD entry no., %2 = child CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetInitialDasDocument - NamedType MissingParentErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 965471547 - NamedType 4112968028" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The initial e-DAS header for CTD %1 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = initial CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetInitialDasDocument - NamedType MissingInitialHeaderErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 965471547 - NamedType 711115190" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The initial CTD %1 is not an e-DAS document.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = initial CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetInitialDasDocument - NamedType InvalidInitialTypeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 2546143589 - NamedType 3118066545" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 line %2 is not linked to a Sales Line and cannot create a sales-origin transfer.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = parent CTD entry no., %2 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetSalesSourceLocationCode - NamedType InvalidSourceLineErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 2546143589 - NamedType 3126465739" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales lines for CTD %1 do not all originate from the initial location %2; one target transfer order cannot represent this change.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = parent CTD entry no., %2 = initial location code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetSalesSourceLocationCode - NamedType SourceLocationMismatchErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 2546143589 - NamedType 3037256104" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The initial CTD %1 has no source location, so a target transfer order cannot be created.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = initial CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method GetSalesSourceLocationCode - NamedType NoSourceLocationErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 3749048190 - NamedType 184935897" size-unit="char" translate="yes" xml:space="preserve">
           <source>Select either a customer and ship-to address or a location, not both.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -10172,6 +10217,11 @@
           <source>No deposit profile could be resolved for destination location %1.</source>
           <note from="Developer" annotates="general" priority="2">%1 = location code</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method PopulateDasDestination - NamedType DepositProfileNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 316273744 - NamedType 2628038904" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The initial CTD %1 has no deposit profile for its dispatch location.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = initial CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method PopulateDasDestination - NamedType InitialDepositProfileMissingErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 316273744 - NamedType 91480327" size-unit="char" translate="yes" xml:space="preserve">
           <source>Complete the destination type, consignee and delivery place details for a manual destination.</source>
@@ -10243,10 +10293,25 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialEadErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 1680984637 - Method 2874203187 - NamedType 3386124178" size-unit="char" translate="yes" xml:space="preserve">
-          <source>A change to a deposit destination must include the complete quantity on every source line. Source line %1 has %2 redirected and %3 available (base units).</source>
+        <trans-unit id="Codeunit 1680984637 - Method 2874203187 - NamedType 4283573926" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A partial DE813 is not allowed because the first destination in the CTD chain does not permit partial discharge. Source line %1 has %2 redirected and %3 available (base units).</source>
           <note from="Developer" annotates="general" priority="2">%1 = source line no., %2 = redirected base quantity, %3 = available base quantity</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialDepositErr</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType PartialDestinationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 2874203187 - NamedType 1338686085" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A DE813 based on a transfer order cannot change the available quantity. Source line %1 has %2 redirected and %3 available (base units).</source>
+          <note from="Developer" annotates="general" priority="2">%1 = source line no., %2 = redirected base quantity, %3 = available base quantity</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateChangeRequest - NamedType TransferQuantityChangeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 3990511932 - NamedType 3306836038" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Parent CTD %1 could not be found while validating the DE813 destination.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = parent CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateDasChangeInfo - NamedType ParentNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 3990511932 - NamedType 580885464" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A DE813 return to the initial location is not allowed when that location is a tax warehouse.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateDasChangeInfo - NamedType ReturnToTaxWarehouseErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1680984637 - Method 3990511932 - NamedType 3272394761" size-unit="char" translate="yes" xml:space="preserve">
           <source>The DE813 journey duration must be between 1 and 18 hours.</source>
@@ -10267,6 +10332,11 @@
           <source>Parent CTD %1 could not be found while validating the DE813 request.</source>
           <note from="Developer" annotates="general" priority="2">%1 = parent CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateDasChangeRequest - NamedType MissingParentErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1680984637 - Method 660882497 - NamedType 3126465739" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The DE813 return location does not match the source location recorded on the original sales lines.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD - Change Dest. - Method ValidateDasChangeRequest - NamedType SourceLocationMismatchErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2320076451 - Method 2562244598 - NamedType 3187666393" size-unit="char" translate="yes" xml:space="preserve">
           <source>A DE813 can only be cancelled through the rollback action after an explicit customs rejection and when no linked sales artifacts exist.</source>
@@ -10478,6 +10548,11 @@
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method BuildEadChangeLines - NamedType NoPostedLinesErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 1674511152 - NamedType 4073537004" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Temporary posting release on CTD %1 cleared after successful shipment %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = shipment no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ClearPostingReleaseAfterShipment - NamedType PostingReleaseClearedMsg</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 396702737 - NamedType 1068886661" size-unit="char" translate="yes" xml:space="preserve">
           <source>No residual item quantities were found for no-merchandise CTD %1.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
@@ -10498,31 +10573,6 @@
           <note from="Developer" annotates="general" priority="2">%1 = sales order no., %2 = CTD entry no., %3 = source line no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetSalesLine - NamedType QuantityMismatchErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 1352342427 - NamedType 3588603433" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Source transfer order %1 for CTD %2 could not be found.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetTransferHeader - NamedType MissingSourceTransferErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 1352342427 - NamedType 1110826631" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Select a destination location before creating the target transfer order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetTransferHeader - NamedType MissingDestinationErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 819649428 - NamedType 1248011112" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Target transfer order %1 is no longer open and is missing source line %2.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetTransferLine - NamedType TransferLineMissingErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 819649428 - NamedType 822536433" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The quantity for CTD %1 source line %2 must be greater than zero before creating its target transfer order.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetTransferLine - NamedType InvalidQuantityErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 819649428 - NamedType 2443249374" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Target transfer order %1 line for CTD %2 source line %3 has a different quantity than the accepted CTD change.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no., %3 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method CreateTargetTransferLine - NamedType QuantityMismatchErr</note>
-        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 844905179 - NamedType 3405131314" size-unit="char" translate="yes" xml:space="preserve">
           <source>No-merchandise CTD %1 is linked to a different change destination.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
@@ -10537,31 +10587,6 @@
           <source>Target sales order %1 recorded for CTD %2 could not be found.</source>
           <note from="Developer" annotates="general" priority="2">%1 = sales order no., %2 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method EnsureTargetSalesOrderEad - NamedType TargetOrderMissingErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 2350958796 - NamedType 3548273818" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Target transfer order %1 recorded for CTD %2 could not be found.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method EnsureTargetTransferOrderDas - NamedType TargetOrderMissingErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 486953418 - NamedType 3548273818" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Target transfer order %1 recorded for CTD %2 could not be found.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method EnsureTargetTransferOrderEad - NamedType TargetOrderMissingErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 2086857144 - NamedType 2838958216" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD %1 source line %2 has no posted line link for destination document creation.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method FindParentSourceLink - NamedType MissingSourceLinkErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 3942127465 - NamedType 2263356878" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Source transfer order %1 for CTD line %2 could not be found.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetCurrentSourceLocation - NamedType MissingTransferErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 3942127465 - NamedType 1105599607" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD source line %1 has an unsupported source type for destination sales order creation.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetCurrentSourceLocation - NamedType UnsupportedSourceErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 3889877057 - NamedType 666676655" size-unit="char" translate="yes" xml:space="preserve">
           <source>Recovery diagnostics are available only for a failed, accepted, standard DE813 change to a customer.</source>
@@ -10613,16 +10638,6 @@
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = payload line no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetResidualRatio - NamedType InvalidResidualQuantityErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 3684102619 - NamedType 4177727705" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Posted sales shipment %1, line %2 could not be found while creating a target document.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = shipment no., %2 = line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetSourceVariantCode - NamedType MissingSalesShipmentLineErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 3684102619 - NamedType 4277172312" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Posted transfer shipment %1, line %2 could not be found while creating a target document.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = shipment no., %2 = line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method GetSourceVariantCode - NamedType MissingTransferShipmentLineErr</note>
-        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 3302122161 - NamedType 2443249374" size-unit="char" translate="yes" xml:space="preserve">
           <source>Redirected quantity on CTD %1 exceeds the quantity posted for source line %2.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no.</note>
@@ -10653,6 +10668,11 @@
           <note from="Developer" annotates="general" priority="2">%1 = sales order no., %2 = CTD entry no., %3 = error text</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method PostTargetSalesOrder - NamedType PostingFailedErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3043786714 - NamedType 2896179589" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automatic shipment of target sales order %1 was deferred by the temporary posting release on DE813 %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales order no., %2 = DE813 CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ProcessCompletedDasChange - NamedType TargetPostingDeferredMsg</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 3043786714 - NamedType 737641779" size-unit="char" translate="yes" xml:space="preserve">
           <source>Change information for DE813 CTD %1 could not be found.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
@@ -10667,6 +10687,11 @@
           <source>A manual destination cannot be used in the automated DE813 flow. Select a customer and ship-to address or a configured location.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ProcessCompletedDasChange - NamedType ManualDestinationUnsupportedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 3043786714 - NamedType 1105599607" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE813 CTD %1 has an unsupported source document type for the selected destination.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ProcessCompletedDasChange - NamedType UnsupportedSourceErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 305085180 - NamedType 737641779" size-unit="char" translate="yes" xml:space="preserve">
           <source>Change information for IE813 CTD %1 could not be found.</source>
@@ -10693,6 +10718,16 @@
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ProcessCompletedNoMerchandise - NamedType NotChangeDestinationErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 1408104409 - NamedType 2167995324" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The temporary posting release is not available for CTD %1. Verify the recovery setup, CTD relationship, and unshipped linked sales lines.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ReleaseCorrectionPosting - NamedType PostingReleaseNotAvailableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2745260290 - Method 1408104409 - NamedType 2588234983" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Temporary posting release enabled for CTD %1. Its related automatic sales posting will be deferred until a shipment is posted.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method ReleaseCorrectionPosting - NamedType PostingReleaseEnabledMsg</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 1789893051 - NamedType 2059524438" size-unit="char" translate="yes" xml:space="preserve">
           <source>Local recovery is not available for DE813 %1. Inspect the recovery details and resolve any existing DE801 or target-order mismatch before retrying.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
@@ -10707,16 +10742,6 @@
           <source>No-merchandise CTD %1 is aborted. It must be reviewed before the negative sales correction can be posted.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method SendNoMerchandiseDocument - NamedType NoMerchandiseAbortedErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 2070625517 - NamedType 4207118755" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No CTD allocation was found for CTD %1 source document %2, line %3.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source no., %3 = source line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method SetAllocationPayloadLineNo - NamedType AllocationMissingErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2745260290 - Method 2070625517 - NamedType 4212858891" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD %1 source line %2 is already mapped to payload line %3 and cannot be remapped to line %4.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no., %3 = existing payload line no., %4 = new payload line no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Change Dest. Mgt. - Method SetAllocationPayloadLineNo - NamedType PayloadLineMismatchErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2745260290 - Method 3949255248 - NamedType 1092930795" size-unit="char" translate="yes" xml:space="preserve">
           <source>The sales correction for CTD %1 has not been created, so the change destination source document cannot be updated.</source>
@@ -10763,6 +10788,11 @@
           <note from="Developer" annotates="general" priority="2">%1 = shipment no., %2 = line no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method CreateCorrectionFromPostedLink - NamedType MissingShipmentLineErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2615911010 - Method 1497822592 - NamedType 3660926374" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Existing DE813 correction line %1 on order %2 has location %3; expected source location %4. The existing line was not changed.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no., %3 = current location, %4 = expected location</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method CreateCorrectionSalesLine - NamedType CorrectionLocationMismatchErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2615911010 - Method 3526619477 - NamedType 2677202379" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD correction sales order %1, line %2 has no negative shipped quantity available for credit.</source>
           <note from="Developer" annotates="general" priority="2">%1 = sales order no., %2 = line no.</note>
@@ -10808,10 +10838,25 @@
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method Finalize813SalesCorrections - NamedType MultipleCorrectionOrdersErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 2615911010 - Method 4045959287 - NamedType 3303888950" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automatic posting of negative DE813 correction order %1 was deferred by the temporary CTD posting release.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method Finalize813SalesCorrections - NamedType PostingDeferredMsg</note>
+        </trans-unit>
         <trans-unit id="Codeunit 2615911010 - Method 1952248450 - NamedType 1859433228" size-unit="char" translate="yes" xml:space="preserve">
           <source>The sales order for CTD correction %1 could not be found after creation.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method GetOrCreateCorrectionHeader - NamedType MissingCorrectionHeaderErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2615911010 - Method 1952248450 - NamedType 2271175699" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The correction for CTD %1 is already linked to sales order %2 instead of its required source order %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = existing sales order no., %3 = required source order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method GetOrCreateCorrectionHeader - NamedType CorrectionOnDifferentOrderErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2615911010 - Method 1952248450 - NamedType 1861251342" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source sales order %1 for CTD correction %2 no longer exists. This destination change requires the original order.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = source sales order no., %2 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Correction Mgt. - Method GetOrCreateCorrectionHeader - NamedType MissingSourceOrderErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2615911010 - Method 3225373320 - NamedType 223890739" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fuel Setup must be configured before importing CTD correction lines.</source>
@@ -11093,6 +11138,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method ConfirmDasSequence - NamedType PostingAbortedErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 3508115552 - NamedType 168584808" size-unit="char" translate="yes" xml:space="preserve">
+          <source>A new CTD cannot be created from sales order %1 while a temporary CTD posting release is active. Post the released shipment first.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method EnsureNoSalesOrderPostingRelease - NamedType PostingReleaseBlocksCtdCreationErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1569786186 - Method 3911291875 - NamedType 224476217" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales order %1 cannot be deleted because it contains lines generated by DE813.</source>
           <note from="Developer" annotates="general" priority="2">%1 = sales order no.</note>
@@ -11113,15 +11163,45 @@
           <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeDelete - NamedType CannotDeleteDE813LineErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 3444073396 - NamedType 2994880338" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DE813-generated line %1 on order %2 cannot be deleted while its temporary posting release is active.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeDelete - NamedType CannotDeleteReleasedCorrectionErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1569786186 - Method 1554461851 - NamedType 3215286883" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales line %1 on order %2 was generated by DE813 and cannot be modified.</source>
           <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeModify - NamedType CannotModifyDE813LineErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 1554461851 - NamedType 1491599339" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The CTD linkage on DE813-generated line %1 of order %2 cannot be changed during posting recovery.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeModify - NamedType CannotChangeDE813LinkErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 1554461851 - NamedType 3286320661" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The quantity and quantity to ship on DE813 sales line %1 of order %2 must keep their existing signs while the temporary posting release is active.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeModify - NamedType CorrectionQuantitySignErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1569786186 - Method 1096270315 - NamedType 3750917075" size-unit="char" translate="yes" xml:space="preserve">
           <source>Sales line %1 on order %2 was generated by DE813 and cannot be renumbered.</source>
           <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeRename - NamedType CannotRenameDE813LineErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 3111545934 - NamedType 3286320661" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The quantity to ship on DE813 sales line %1 of order %2 must keep its existing sign while the temporary posting release is active.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeValidateQtyToShip - NamedType CorrectionQuantitySignErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 3667996880 - NamedType 3286320661" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The quantity on DE813 sales line %1 of order %2 must keep its existing sign while the temporary posting release is active.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales line no., %2 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesLine_OnBeforeValidateQuantity - NamedType CorrectionQuantitySignErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1569786186 - Method 537637489 - NamedType 759482113" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales order %1 has a temporary CTD posting release. Select shipment only and post only the released DE813 lines; invoicing and unrelated quantities are not allowed.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sales order no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Document Blocking - Method SalesPost_OnBeforePostSalesDoc - NamedType CorrectionPostingShipmentOnlyErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 2044773125 - NamedType 3614864877" size-unit="char" translate="yes" xml:space="preserve">
           <source>The document cannot be modified. Reason: %1 Blocking CTD entries: %2.</source>
@@ -11223,11 +11303,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Flow Step Runner - Method ChangeFlowStatus - NamedType AbortedByUserErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 1461319956 - NamedType 354729348" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The received quantity or net weight is zero or blank. Do you want to release the goods anyway?</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Item Tests - NamedType ZeroReceiptValuesQst</note>
-        </trans-unit>
         <trans-unit id="Codeunit 510670001 - NamedType 1212617794" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD %1 for source document %2, line %3 has not completed its workflow. Complete the CTD before posting.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source document no., %3 = source line no.</note>
@@ -11287,6 +11362,111 @@
           <source>Fallback DAS entry no. %1 has invalid item range %2-%3.</source>
           <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = first item no., %3 = last item no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Line Detail Mgt. - Method MakeFallbackCtdEffective - NamedType InvalidFallbackSegmentErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 1352342427 - NamedType 3588603433" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source transfer order %1 for CTD %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeader - NamedType MissingSourceTransferErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 4076373155 - NamedType 2065181027" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a source location before creating the target transfer order.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromLocations - NamedType MissingSourceLocationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 4076373155 - NamedType 1110826631" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a destination location before creating the target transfer order.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromLocations - NamedType MissingDestinationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 4076373155 - NamedType 1284383314" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The source and destination locations for the target transfer order must be different.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromLocations - NamedType SameSourceDestinationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2530226793 - NamedType 4092608528" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fuel Setup must be configured before creating an internal transfer from a DE813 sales change.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromSales - NamedType MissingFuelSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2530226793 - NamedType 3290821301" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure the CTD In-Transit Location in Fuel Setup before creating the target transfer order.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromSales - NamedType MissingTransitLocationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2530226793 - NamedType 2130622395" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The CTD in-transit location %1 cannot be the source or destination of the target transfer order.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transit location code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferHeaderFromSales - NamedType TransitLocationConflictErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 819649428 - NamedType 1248011112" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 is no longer open and is missing source line %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferLine - NamedType TransferLineMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 819649428 - NamedType 822536433" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The quantity for CTD %1 source line %2 must be greater than zero before creating its target transfer order.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferLine - NamedType InvalidQuantityErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 819649428 - NamedType 2443249374" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 line for CTD %2 source line %3 has a different quantity than the accepted CTD change.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no., %3 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method CreateTargetTransferLine - NamedType QuantityMismatchErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2350958796 - NamedType 3548273818" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 recorded for CTD %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method EnsureTargetTransferOrderDas - NamedType TargetOrderMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 486953418 - NamedType 3548273818" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 recorded for CTD %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method EnsureTargetTransferOrderEad - NamedType TargetOrderMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2972832642 - NamedType 3548273818" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 recorded for CTD %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method EnsureTargetTransferOrderFromSalesDas - NamedType TargetOrderMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2972832642 - NamedType 4012155322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target transfer order %1 for CTD %2 must transfer from location %3 to location %4.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = CTD entry no., %3 = source location, %4 = destination location</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method EnsureTargetTransferOrderFromSalesDas - NamedType TargetOrderMismatchErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2086857144 - NamedType 2838958216" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 source line %2 has no posted line link for destination document creation.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method FindParentSourceLink - NamedType MissingSourceLinkErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 3942127465 - NamedType 2263356878" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source transfer order %1 for CTD line %2 could not be found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = transfer order no., %2 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method GetCurrentSourceLocation - NamedType MissingTransferErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 3942127465 - NamedType 1105599607" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD source line %1 has an unsupported source type for destination document creation.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method GetCurrentSourceLocation - NamedType UnsupportedSourceErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 3684102619 - NamedType 4177727705" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted sales shipment %1, line %2 could not be found while creating a target document.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = shipment no., %2 = line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method GetSourceVariantCode - NamedType MissingSalesShipmentLineErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 3684102619 - NamedType 4277172312" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted transfer shipment %1, line %2 could not be found while creating a target document.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = shipment no., %2 = line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method GetSourceVariantCode - NamedType MissingTransferShipmentLineErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2070625517 - NamedType 4207118755" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No CTD allocation was found for CTD %1 source document %2, line %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source no., %3 = source line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method SetAllocationPayloadLineNo - NamedType AllocationMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2791992205 - Method 2070625517 - NamedType 4212858891" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CTD %1 source line %2 is already mapped to payload line %3 and cannot be remapped to line %4.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = CTD entry no., %2 = source line no., %3 = existing payload line no., %4 = new payload line no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 CTD Transfer Mgt. - Method SetAllocationPayloadLineNo - NamedType PayloadLineMismatchErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3393346730 - NamedType 2215195864" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD creation failed for %1 %2.</source>
@@ -11677,101 +11857,6 @@
           <source>The IE810 response does not contain a recognized acceptance result. The correction was not started.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 eAD 810 - Method TryHandleIE810Response - NamedType UnrecognizedResponseErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 545459256" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Certificate Files (*.pfx;*.p12)|*.pfx;*.p12|All Files (*.*)|*.*</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType CertFileFilterLbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 4036820363" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Select the ADM certificate file (.pfx / .p12)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType CertUploadDialogLbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 4012344453" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Certificate uploaded successfully: %1</source>
-          <note from="Developer" annotates="general" priority="2">%1=File Name</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType CertUploadedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 2083611022" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD/EAD created from Sales Order %1.\CTD Entry No.: %2\Type: %3\Status: %4</source>
-          <note from="Developer" annotates="general" priority="2">%1=Order No., %2=Entry No., %3=Type, %4=Status</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType CtdCreatedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 1857367767" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test environment has been cleaned up. All setup data has been removed.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType EnvCleanedUpMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 2563560353" size-unit="char" translate="yes" xml:space="preserve">
-          <source>All EAD 815 test data has been cleaned up.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType MockDataCleanedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 2021645317" size-unit="char" translate="yes" xml:space="preserve">
-          <source>EAD 815 test data created successfully.\Sales Order: %1\Customer: %2\Item: %3\Location: %4</source>
-          <note from="Developer" annotates="general" priority="2">%1=Order No., %2=Customer No., %3=Item No., %4=Location Code</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType MockDataCreatedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 3086248115" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No CTD document found for Sales Order %1.</source>
-          <note from="Developer" annotates="general" priority="2">%1=Order No.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType NoCtdFoundErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 3203099930" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No test data found. Please generate test data first.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType NoMockDataErr</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 4150713841" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order %1 status: %2. Must be Released before creating CTD.</source>
-          <note from="Developer" annotates="general" priority="2">%1=Order No., %2=Status</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType OrderNotReleasedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 3103172710" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order %1 released successfully.</source>
-          <note from="Developer" annotates="general" priority="2">%1=Order No.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType OrderReleasedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 469809907" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Real test environment configured with ADM SOAP Test transport. Certificate uploaded. You can now run the EAD test flow.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType RealEnvSetupMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 1991702174" size-unit="char" translate="yes" xml:space="preserve">
-          <source>HandleResponse result: Success=%1, ARC=%2, SeqNo=%3</source>
-          <note from="Developer" annotates="general" priority="2">%1=Success, %2=ARC No., %3=Sequence No.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType ResponseMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 3566830967" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD Flow Step advanced. Current status: %1</source>
-          <note from="Developer" annotates="general" priority="2">%1=Status</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType StepAdvancedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 2873187275" size-unit="char" translate="yes" xml:space="preserve">
-          <source>HandleTokenResponse result: Success=%1, IUT=%2</source>
-          <note from="Developer" annotates="general" priority="2">%1=Success, %2=IUT</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType TokenResponseMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 50789343" size-unit="char" translate="yes" xml:space="preserve">
-          <source>IE815 XML generated and downloaded successfully.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType XmlDownloadedMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - NamedType 3242831402" size-unit="char" translate="yes" xml:space="preserve">
-          <source>XML content generated. Size: %1 bytes.</source>
-          <note from="Developer" annotates="general" priority="2">%1=Size</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - NamedType XmlValidMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - Method 1331909299 - NamedType 2019215114" size-unit="char" translate="yes" xml:space="preserve">
-          <source>GetSchema result: Found=%1, Schema size=%2 bytes</source>
-          <note from="Developer" annotates="general" priority="2">%1=Found, %2=Size</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - Method TestGetSchema - NamedType SchemaFoundMsg</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 3224539801 - Method 4202101669 - NamedType 1257772195" size-unit="char" translate="yes" xml:space="preserve">
-          <source>GetTransportServiceId returns: %1</source>
-          <note from="Developer" annotates="general" priority="2">%1=Service ID</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 EAD 815 Test Mgt - Method TestGetTransportServiceId - NamedType ServiceIdMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 3892123997 - Method 2040107929 - NamedType 1639018069" size-unit="char" translate="yes" xml:space="preserve">
           <source>ADM Error %1: %2</source>
@@ -12372,11 +12457,6 @@
           <source>Meter Liter Entry #1##################\Progress @2@@@@@@@@@@@@@@@@@@@@@@@@@</source>
           <note from="Developer" annotates="general" priority="2">%1 = entry number, %2 = progress bar</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Meter Liter Management - Method UpdateMLEntriesAmountsFromPostedInvoice - NamedType ProcessLbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2366703262 - NamedType 16567166" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Mock: DE815 XML payload replaced with known-working version (DE815_63449_1).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Mock Transport - NamedType MockXmlReplacedMsg</note>
         </trans-unit>
         <trans-unit id="Codeunit 3230865453 - NamedType 499173098" size-unit="char" translate="yes" xml:space="preserve">
           <source>Verify the field value complies with EAD/EDAS requirements.</source>
@@ -13213,41 +13293,6 @@
           <note from="Developer" annotates="general" priority="2">%1 = Tax Manufacture Code, %2 = Starging Date, %3 = Currency Code</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Tax Manuf. Management - Method GetTaxManufactureRows - NamedType EmptyTaxManufRow_Err</note>
         </trans-unit>
-        <trans-unit id="Codeunit 1282128155 - NamedType 3692121872" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creating</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Inv. Valuation - NamedType Creating_Lbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1282128155 - NamedType 4202296303" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Posting</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Inv. Valuation - NamedType Posting_Lbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1282128155 - Method 359261301 - NamedType 2568225563" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Inventory Valuation disabled in Petroliferous Setup</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Inv. Valuation - Method CheckInventoryValuationActive - NamedType ValuationDisabled_Err</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 520616556 - NamedType 3692121872" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creating</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Invoice 15 - NamedType Creating_Lbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 520616556 - NamedType 4202296303" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Posting</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Invoice 15 - NamedType Posting_Lbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 520616556 - NamedType 1634366168" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Release</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Invoice 15 - NamedType Release_Lbl</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 520616556 - NamedType 542370130" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Reopen</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit EOS112 Test Invoice 15 - NamedType Reopen_Lbl</note>
-        </trans-unit>
         <trans-unit id="Page 1268616096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>ADM-EDI Reason Codes</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -13884,7 +13929,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD Change Dest. Card - Control EOS112 Target Customer No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2774538534 - Control 3641402902 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies whether the new destination is a customer or a location. Manual destinations are not supported in this flow.</source>
+          <source>Specifies whether the new destination is a customer or a location. For a sales source, the initial location means return; another location creates an internal transfer. Manual destinations are not supported.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD Change Dest. Card - Control EOS112 Target Kind - Property ToolTip</note>
         </trans-unit>
@@ -13894,7 +13939,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD Change Dest. Card - Control EOS112 Target Kind - Method OnValidate - NamedType ManualDestinationUnsupportedErr</note>
         </trans-unit>
         <trans-unit id="Page 2774538534 - Control 4208106958 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the location for the new destination.</source>
+          <source>Select the initial location to return goods or another location to create an internal transfer from the source warehouse.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD Change Dest. Card - Control EOS112 Target Location Code - Property ToolTip</note>
         </trans-unit>
@@ -14862,6 +14907,31 @@
           <source>Manage CTD Receipt</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action EOS112ValidateReceipt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1408104409 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Temporarily defers the automatic sales shipment associated with this DE813 or no-merchandise DE815 so an authorized user can correct and post the linked order manually. The release is cleared after a successful shipment.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ReleaseCorrectionPosting - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1408104409 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Release CTD Posting</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ReleaseCorrectionPosting - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1408104409 - Method 1377591017 - NamedType 2190815793" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Enable a temporary posting release for CTD %1? Its automatic sales shipment will be skipped until you correct and manually ship the linked order.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = selected CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ReleaseCorrectionPosting - Method OnAction - NamedType PostingReleaseQst</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1408104409 - Method 1377591017 - NamedType 1932986087" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Temporary posting release enabled for CTD %1. Correct the linked sales order and post only its shipment; the release will then be cleared.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = selected CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ReleaseCorrectionPosting - Method OnAction - NamedType PostingReleaseActivatedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2705504334 - Action 1408104409 - Method 1377591017 - NamedType 824486002" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The posting release is no longer available for CTD %1. Refresh the page and review the related correction order.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = selected CTD entry no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 CTD DAS Card - Action ReleaseCorrectionPosting - Method OnAction - NamedType PostingReleaseUnavailableErr</note>
         </trans-unit>
         <trans-unit id="Page 2705504334 - Action 1750912344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Assigns a new DAS number from the number series and restarts the DAS cycle. Only available for completed DAS documents when the associated e-DAS has not yet been completed and no shipment has been posted.</source>
@@ -21672,526 +21742,6 @@
           <source>Dimensions</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 Driver List - Action Dimensions - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>EAD 815 Test Console</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3992534069 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>EAD Header (after CTD creation)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control DasHeaderDetails - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3409358591 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The consignor excise number populated from Deposit Profile.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control ConsignorExcise - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3409358591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Consignor Excise No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control ConsignorExcise - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2002734761 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Name of the dispatching trader from Company Information.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control DispatchName - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2002734761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dispatch Trader</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control DispatchName - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 970547019 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Driver name populated by event subscriber.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control DriverName - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 970547019 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Driver</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control DriverName - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 309813033 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Guarantor type for the movement guarantee.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control GuarantorType - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 309813033 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Guarantor Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control GuarantorType - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1925137652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Transport mode set on the Sales Order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control TransportMode - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1925137652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Transport Mode</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control TransportMode - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3643250056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Mock Response Settings</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control MockResponseSettings - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2740551636 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Enter the password for the .pfx/.p12 certificate file before using Upload Certificate or Setup Real Environment actions.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CertificatePasswordField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2740551636 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Certificate Password</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CertificatePasswordField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1016498954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Controls the mock RetrieveResult outcome. ON = Esito 200: processing completed successfully (returns ARC and PDF). OFF = Esito 502: document rejected by customs authorities.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control RetrieveResponsePositive - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1016498954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Mock: Accept Retrieve Result</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control RetrieveResponsePositive - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1323255784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Controls the mock SendDocument outcome. ON = Esito 20: request accepted for async processing (returns IUT token). OFF = Esito 99: validation error, document rejected.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SendResponsePositive - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1323255784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Mock: Accept Send Request</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SendResponsePositive - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 608540918 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the Service Configuration code with Aruba signing credentials. Set together with Use Real Signing to sign the EAD XML with a real Aruba digital signature.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SignProviderConfigField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 608540918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sign. Provider Config.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SignProviderConfigField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2256234924 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>When enabled, uses the Aruba signing provider with the specified Service Configuration. Can be used with mock transport to test signing independently.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control UseRealSigningField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2256234924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Use Real Signing (Aruba)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control UseRealSigningField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3385643924 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>When enabled, uses the real ADM SOAP Test endpoint instead of Mock. Enable only if you have real ADM test credentials configured in CTD Setup.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control UseRealTransportField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3385643924 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Use Real Transport (ADM SOAP Test)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control UseRealTransportField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3399340224 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order Details</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SalesOrderDetails - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3689535207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The customer used in the test Sales Order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CustomerNo - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3689535207 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Customer No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CustomerNo - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 332802016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The fuel item used in the test Sales Order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control ItemNo - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 332802016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Item No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control ItemNo - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 39415292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The warehouse location used for the shipment.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control LocationCode - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 39415292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Location Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control LocationCode - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3430512774 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The responsibility center with CTD Setup.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control RespCenterCode - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3430512774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Responsibility Center</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control RespCenterCode - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 472626167 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The vehicle assigned to the Sales Order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control VehicleCode - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 472626167 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Vehicle</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control VehicleCode - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 583923399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Log</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control TestLogGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 166774738 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows the last test execution output.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control LogField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 166774738 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Output</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control LogField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3692365350 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Status</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control TestStatus - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3955722840 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The Entry No. of the created CTD/EAD document.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdEntryNoField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3955722840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD Entry No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdEntryNoField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2522154287 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Current flow step of the CTD document.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdStatusField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2522154287 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD Flow Status</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdStatusField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 573443811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The type of the created CTD document (should be E-AD).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdTypeField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 573443811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>CTD Type</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control CtdTypeField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3426627628 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Indicates if mock test data is currently loaded.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control HasDataField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 3426627628 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Data Available</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control HasDataField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2579675396 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Current status of the Sales Order (must be Released before CTD creation).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control OrderStatusField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 2579675396 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Order Status</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control OrderStatusField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1583619111 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>The Sales Order number created for testing.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SalesOrderNoField - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Control 1583619111 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Sales Order No.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Control SalesOrderNoField - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3633869752 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Response Testing</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action ResponseGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 170934095 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tests HandleResponse with a mock response containing ARC number, sequence, and PDF.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestArcResponse - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 170934095 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test ARC Response</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestArcResponse - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 277072764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tests HandleTokenResponse with a mock error SOAP response (esito 99).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTokenErr - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 277072764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Token Response (Error)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTokenErr - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1560530875 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tests HandleTokenResponse with a mock successful SOAP response (esito 20).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTokenOk - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1560530875 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Token Response (OK)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTokenOk - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1125777186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>0. Real Test Setup</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action Step0_RealTestGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2205446767 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Removes all setup data created for testing: CTD Setup, Deposit Profile, Fuel Setup flags, and test data.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CleanupEnvironment - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2205446767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Cleanup Test Env.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CleanupEnvironment - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3977572788 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates all test data, switches transport to ADM SOAP Test, and prompts you to upload the .pfx certificate. Enter the certificate password in the field above before running this action.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action SetupRealEnvironment - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3977572788 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Setup Real Test Env.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action SetupRealEnvironment - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1416426252 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Uploads a .pfx/.p12 certificate to the global CTD Setup for real ADM SOAP communication. Enter the certificate password in the field above before running this action.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action UploadCertificateAction - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1416426252 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Upload Certificate</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action UploadCertificateAction - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 727404968 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>1. Setup</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action Step1_SetupGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1652112876 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Deletes all test data (CTD, DAS records, etc.). Sales Order remains.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CleanupData - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1652112876 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Cleanup All Data</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CleanupData - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 897577811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates Customer, Item (OLIMOP deposit for E-AD), Sales Order with all required setup data.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action GenerateMockData - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 897577811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>1. Generate Test Data</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action GenerateMockData - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2967517294 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Opens the Sales Order page to inspect or modify it before proceeding.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenSalesOrder - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2967517294 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Open Sales Order</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenSalesOrder - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 328238763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>2. Release</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action Step2_ReleaseGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1165982305 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Releases the Sales Order. Required before CTD creation.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action ReleaseOrder - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1165982305 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>2. Release Sales Order</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action ReleaseOrder - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1932418702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>3. Create CTD</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action Step3_CtdGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3784343905 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates the CTD/EAD from the Sales Order. Uses the same production code as the "Create Transport Document" action. Since the Deposit Profile is OLIMOP, it creates an E-AD document.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CreateCtd - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3784343905 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>3. Create CTD (E-AD)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action CreateCtd - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 820079687 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Opens the list of CTD documents linked to this Sales Order.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenCtdEntries - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 820079687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>View CTD Entries</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenCtdEntries - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1371820764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Opens the EAD Card page for the created CTD document.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenEadCard - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1371820764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Open EAD Card</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action OpenEadCard - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1685588272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>4. Flow Steps</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action Step4_FlowGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2999552355 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Aborts the current CTD document, moving it from Error (or any status) to Aborted. No confirmation dialog is shown.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action AbortCtd - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2999552355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Abort CTD</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action AbortCtd - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1780219300 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Advances the CTD to the next flow step (one step at a time for debugging).</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action AdvanceStep - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1780219300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Advance One Step</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action AdvanceStep - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1732968774 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Runs the complete test: generates data → releases order → creates CTD → runs full flow. Uses mock response settings to simulate positive or negative responses.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action RunEndToEnd - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1732968774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Run End-to-End (All Steps)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action RunEndToEnd - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 747695652 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Runs the full CTD flow with auto-continue: Data Uploaded → XML Generated → ... → Completed. Uses the production UpdateStatus method.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action RunFullFlow - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 747695652 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Run Full Flow (Auto)</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action RunFullFlow - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3239558297 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Utilities</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action UtilityGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3597963681 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows a detailed summary of all test data.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action ShowSummary - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3597963681 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Show Summary</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action ShowSummary - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 354180273 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tests that GetSchema loads the ie815 XSD schema.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestSchema - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 354180273 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Schema Loading</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestSchema - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3167948863 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Tests that GetTransportServiceId returns invioIE815.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTransportServiceId - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 3167948863 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Test Transport Service ID</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action TestTransportServiceId - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2538548858 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>XML</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action XmlGroup - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2894793807 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Generates the CD815A XML and downloads it as a file.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action DownloadXml - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 2894793807 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Download XML</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action DownloadXml - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1350251741 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Generates the CD815A XML and shows a size summary.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action PreviewXml - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 2801478795 - Action 1350251741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Preview XML</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page EOS112 EAD 815 Test - Action PreviewXml - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 1752430792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>CTD eAD Item Sub-Details (FUF)</source>
@@ -31208,13 +30758,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD Dashboard Days - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 790301669 - Control 2241621700 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
+          <source>In-transit location used for DE813 internal transfer orders created from a sales order. The selected location must be marked Use As In-Transit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD In-Transit Location - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 790301669 - Control 3180022625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
           <source>Applies the dashboard period and chart selection as filters to pages opened from the CTD dashboard.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD Page Opening Filter - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 790301669 - Control 3551046442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3810498576">
-          <source>Enables additional diagnostics and guarded local-resume actions for failed DE813 customer-target changes. It does not unlock fields generated by DE813.</source>
+          <source>Enables guarded CTD diagnostics, local recovery, and a temporary release for negative DE813 correction posting. The release skips automatic posting, permits controlled sales line repair, blocks deletion, new CTD creation and a positive quantity sign, and clears after shipment.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939765 - Control EOS112 CTD Recovery Actions - Property ToolTip</note>
         </trans-unit>
@@ -32042,6 +31597,16 @@
           <source>Specifies the value of the Tax Manufacture field.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939775 - Control EOSTax Manufacture Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1789162630 - Control 3706968351 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4267428450">
+          <source>Specifies the language of the product brand name.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939775 - Control EOS112 Brand Name Language - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1789162630 - Control 372104783 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4267428450">
+          <source>Specifies the brand name of the product.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension EOS PageExt70939775 - Control EOS112 Brand Name of Product - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 1789162630 - Control 1045777893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4267428450">
           <source>Specifies the value of the CTD Format Type field.</source>
@@ -34423,6 +33988,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939772 - NamedType CTDRequiredOnReceiptOnlyElectronicErr</note>
         </trans-unit>
+        <trans-unit id="TableExtension 2621630548 - Field 3706968351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 192585990">
+          <source>Brand Name Language</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939772 - Field EOS112 Brand Name Language - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2621630548 - Field 372104783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 192585990">
+          <source>Brand Name of Product</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939772 - Field EOS112 Brand Name of Product - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 2621630548 - Field 1045777893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 192585990">
           <source>CTD Format Type</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -35718,6 +35293,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Editability Mgt - Property Caption</note>
         </trans-unit>
+        <trans-unit id="TableExtension 792817649 - Field 2241621700 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
+          <source>Specifies the in-transit location used when a DE813 from a sales order creates an internal transfer order.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD In-Transit Location - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 792817649 - Field 2241621700 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
+          <source>CTD Transfer In-Transit Location</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD In-Transit Location - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 792817649 - Field 3180022625 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
           <source>Specifies whether pages opened from the CTD dashboard are prefiltered using the dashboard period and the same chart selection rules.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -35729,7 +35314,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Page Opening Filter - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 792817649 - Field 3551046442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3810498576">
-          <source>Enables additional diagnostics and guarded local-resume actions for failed DE813 customer-target changes. It does not unlock fields generated by DE813.</source>
+          <source>Enables guarded CTD diagnostics, local recovery, and a temporary release for negative DE813 correction posting. The release skips automatic posting, permits controlled sales line repair, blocks deletion, new CTD creation and a positive quantity sign, and clears after shipment.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension EOS TableExt70939793 - Field EOS112 CTD Recovery Actions - Property ToolTip</note>
         </trans-unit>
